@@ -1,0 +1,249 @@
+1. Group structure and company information
+Major information gap
+We have a preliminary list of seven entities, but we do not have a verified group structure.
+ID	Missing requirement	What we need
+G01	Complete company list	All companies associated with the owner
+G02	Legal company names	Exact registered names
+G03	Ownership structure	Shareholding and ownership relationships
+G04	Management structure	Directors, managers and reporting hierarchy
+G05	Business activities	Actual products and services of each company
+G06	Company locations	Offices, factories, warehouses and branches
+G07	Operating status	Active, inactive or newly established
+G08	Employee strength	Employees by company and department
+G09	Business relationships	Transactions and shared functions between companies
+G10	Group structure	Which companies are managed together
+
+Why we need this: We cannot design a reliable group-level analytics system without knowing which entities belong in it and how they interact.
+2. Business operations and workflow information
+We have proposed business workflows, but we don't yet have verified internal process documentation.
+ID	Missing requirement	What we need
+B01	Business workflow	Complete process from enquiry to delivery
+B02	Department structure	Sales, production, finance, procurement, service, etc.
+B03	Operational processes	How each department performs its work
+B04	Reporting process	How reports are prepared currently
+B05	Decision-making process	Who makes which business decisions
+B06	Operational challenges	Problems currently experienced
+B07	Performance indicators	KPIs currently tracked
+B08	Manual activities	Processes involving repetitive Excel work
+B09	Business bottlenecks	Activities causing delays or additional costs
+B10	Existing automation	Software and automated workflows already in use
+
+3. Financial and accounting data
+Essential for group dashboard
+This is one of the most important data categories.
+ID	Missing dataset / requirement	Required information
+F01	Sales Register	Invoice ID, date, customer, product, quantity, revenue
+F02	Purchase Register	Vendor, purchase date, product, quantity, purchase value
+F03	Profit and Loss	Revenue, expenses and profitability
+F04	Balance Sheet	Assets, liabilities and equity
+F05	Accounts Receivable	Outstanding customer payments
+F06	Accounts Payable	Outstanding supplier payments
+F07	Customer Payments	Invoice dates, due dates and received dates
+F08	Expense Records	Salaries, rent, utilities, transport and other expenses
+F09	Tax and GST Records	Relevant tax records and reporting data
+F10	Cash Flow	Cash inflows and outflows
+F11	Cost Centre Data	Costs by department, project or business unit
+F12	Intercompany Transactions	Transactions between group companies
+F13	Product/Service Costing	Direct and indirect costs
+F14	Budget vs Actual	Planned and actual financial performance
+F15	Currency Information	Currency and conversion details for international transactions
+
+Analytics we could develop from these records:
+- Revenue and profitability analysis.
+- Gross margin analysis.
+- DSO and overdue payment analysis.
+- Working capital analysis.
+- Expense analysis.
+- Cash-flow forecasting.
+- Intercompany transaction analysis.
+4. Sales and customer data
+ID	Missing dataset / requirement	Required information
+S01	Customer Master	Customer ID, segment and region
+S02	Product Master	Product IDs, categories and specifications
+S03	Sales History	At least 12–24 months where available
+S04	Sales Orders	Order date, quantity, value and status
+S05	Quotation Records	Quoted prices and customer enquiries
+S06	Sales Pipeline	Leads, opportunities and deal stages
+S07	Customer Returns	Returned products and reasons
+S08	Customer Complaints	Complaint dates and categories
+S09	Customer Retention	Repeat purchases and inactive customers
+S10	Sales Targets	Targets versus actual performance
+S11	Salesperson Performance	Orders, conversions and revenue
+S12	Customer Credit Terms	Payment terms and credit limits
+
+Analytics opportunities: Demand forecasting, customer segmentation, sales performance, lead analysis and customer retention.
+5. Inventory and procurement data
+Essential for inventory analytics
+ID	Missing dataset / requirement	Required information
+I01	Inventory Master	SKU, product name and category
+I02	Opening Stock	Starting inventory quantity and value
+I03	Closing Stock	Current inventory quantity and value
+I04	Stock Transactions	Receipts, issues, transfers and adjustments
+I05	Purchase Orders	Ordered quantity, cost and date
+I06	Supplier Master	Supplier ID, location and category
+I07	Supplier Lead Times	Order-to-delivery duration
+I08	Stockout Records	Dates and quantities of shortages
+I09	Inventory Valuation	Value of stock by SKU
+I10	Reorder Levels	Existing reorder points and safety stock
+I11	Damaged Stock	Damaged, rejected or unusable inventory
+I12	Expiry Records	Manufacturing date and expiry date, where relevant
+I13	Warehouse Locations	Stock by warehouse or location
+I14	Supplier Quality	Rejection rates and quality records
+I15	Procurement History	Historical supplier prices and purchases
+
+Analytics opportunities:
+- ABC-XYZ classification.
+- Demand forecasting.
+- Inventory optimisation.
+- Expiry-risk monitoring.
+- Supplier performance.
+- Purchase price variance.
+- Reorder recommendations.
+6. Manufacturing-specific requirements
+Applicable primarily to Aureole Pharma, Aureole Process Equipment and Mackea Protech, subject to confirming their activities.
+ID	Missing dataset / requirement	Required information
+M01	Product Manufacturing Master	Product ID, model and specifications
+M02	Production Orders	Order ID, product and quantity
+M03	Production Schedule	Planned production dates
+M04	Production Output	Actual completed quantity
+M05	Raw Material Consumption	Material, quantity and cost
+M06	Bill of Materials	Components required per product
+M07	Labour Records	Labour hours and production cost
+M08	Machine Records	Machine ID and operating details
+M09	Machine Downtime	Downtime duration and reasons
+M10	Quality Inspection	Inspection results
+M11	Defect Records	Defect type and quantity
+M12	Rework Records	Rework time and cost
+M13	Rejection Records	Rejected products and reasons
+M14	FAT Records	Factory Acceptance Testing results
+M15	Production Delays	Delay reasons and duration
+M16	Maintenance Records	Machine maintenance history
+M17	Energy Consumption	Electricity, steam and utility usage, if monitored
+M18	Production Capacity	Available versus utilised capacity
+
+Analytics opportunities: Production efficiency, manufacturing cost optimisation, quality analytics, bottleneck analysis and capacity planning.
+7. Equipment predictive maintenance requirements
+Detailed requirements already identified in our research
+This category is especially relevant to the original Aureole Process project.
+ID	Missing dataset / requirement	Required information
+PM01	Installed Base Register	All supplied equipment and unique unit IDs
+PM02	Equipment Model Master	Equipment type and specifications
+PM03	Installation Records	Installation dates and locations
+PM04	Warranty Records	Warranty start and end dates
+PM05	AMC Records	Contract status, revenue and renewal history
+PM06	Service Tickets	Breakdown and complaint history
+PM07	Failure Mode	Failed component and root cause
+PM08	Downtime Records	Equipment downtime
+PM09	Repair Records	Repair activity and resolution
+PM10	Repeat Visit Records	Repeat service incidents
+PM11	Engineer Records	Technician time and travel expenses
+PM12	Spare Parts Usage	Parts replaced during service
+PM13	Component Replacement History	Replacement dates and cumulative cycles
+PM14	PLC Cycle Logs	Operating temperature, pressure and alarms
+PM15	Equipment Cycle Count	Number of operating cycles
+PM16	Maintenance Schedule	Planned versus actual maintenance
+PM17	Healthy Operating History	Periods when equipment operated without failure
+PM18	Failure Timestamps	Accurate failure occurrence dates
+PM19	Customer Site Conditions	Relevant operating and environmental factors
+PM20	Service Contract Economics	AMC revenue versus actual servicing cost
+
+These requirements are already partly defined in your original research. Pasted text.txt
+
+
+Analytics opportunities: MTBF, MTTR, failure Pareto, warranty cost analysis, Weibull reliability, survival analysis and failure-risk prediction.
+
+Important: PLC records, healthy operating periods and reliable failure timestamps are particularly important for building a meaningful predictive model.
+8. Pharmaceutical and veterinary-specific requirements
+Applicable to Mack Auraa and other confirmed pharmaceutical businesses.
+ID	Missing dataset / requirement	Required information
+P01	Product Catalogue	Product name, SKU and category
+P02	Batch Master	Batch number and product ID
+P03	Manufacturing Records	Production dates and quantities
+P04	Expiry Records	Expiry dates
+P05	Batch Quality Records	Quality test results
+P06	Batch Rejection	Rejection quantity and reason
+P07	Distributor Master	Distributor information
+P08	Distributor Sales	Distributor-wise sales
+P09	Product Returns	Return quantity and reason
+P10	Regional Demand	Region-wise sales history
+P11	Regulatory Records	Relevant quality and regulatory documentation
+P12	R&D Experiment Records	Experiment inputs and outcomes, if applicable
+P13	Raw Material Records	Material consumption and costs
+P14	Product Shelf Life	Approved shelf-life information
+
+Analytics opportunities: Expiry-risk analysis, regional demand forecasting, distributor analytics, batch quality analysis and inventory optimisation.
+
+Sensitive production and regulated quality records should be accessed only with appropriate authorisation.
+9. Agriculture and food-specific requirements
+Applicable to Adyukta, once its actual operations are confirmed.
+ID	Missing dataset / requirement	Required information
+A01	Commodity Master	Commodity names and grades
+A02	Supplier/Farmer Master	Supplier information
+A03	Procurement History	Quantity, date and purchase price
+A04	Mandi Price History	Historical market prices
+A05	Seasonal Records	Seasonal procurement and demand
+A06	Quality Records	Product quality and grading
+A07	Storage Records	Storage location and duration
+A08	Spoilage Records	Quantity lost and reasons
+A09	Sales Records	Product-wise sales
+A10	Transport Costs	Procurement and distribution expenses
+A11	Product Returns	Returned or rejected quantities
+A12	Commodity Margins	Selling price versus total procurement and operating cost
+
+Analytics opportunities: Commodity price analysis, procurement planning, supplier quality, spoilage analytics and gross margin optimisation.
+10. Export and international trade requirements
+Applicable to Horus International, subject to confirmation.
+ID	Missing dataset / requirement	Required information
+E01	Export Customer Master	International customer and destination
+E02	Export Orders	Order values and dates
+E03	Shipping Bills	Export shipment documentation
+E04	Shipment Records	Shipment dates and status
+E05	Freight Invoices	Shipping and logistics costs
+E06	Customs Charges	Applicable clearance costs
+E07	Currency Records	Transaction currency
+E08	Exchange Rates	Transaction-date exchange rates
+E09	Payment Records	Invoice and receipt dates
+E10	Delivery Records	Expected versus actual delivery
+E11	Country-wise Sales	Sales by destination
+E12	Shipment Profitability	Revenue less all relevant shipment costs
+E13	Insurance Records	Shipment insurance expenses
+E14	Port and Route Records	Origin, destination and route details
+
+Analytics opportunities: Landed-cost analysis, export profitability, freight optimisation, delivery-delay analysis and FX exposure monitoring.
+11. Software, technology and infrastructure requirements
+This category is easy to overlook. Data Science implementation is not only about datasets.
+ID	Missing requirement	What we need
+T01	Accounting Software	Tally, ERP or other systems used
+T02	ERP Information	ERP name and available modules
+T03	Database Information	Existing databases and database types
+T04	Excel Reporting	Existing Excel templates
+T05	CRM Information	Customer and lead management system
+T06	Inventory Software	Stock management system
+T07	Data Export Capability	CSV, Excel, SQL or API access
+T08	System Integration	Available APIs and integration methods
+T09	PLC Connectivity	Whether operating logs can be exported
+T10	Data Storage	Existing servers, cloud or local storage
+T11	Power BI Environment	Licensing and workspace availability
+T12	Backup System	Data backup and recovery process
+T13	User Access	Roles and access permissions
+T14	IT Security	Security and network restrictions
+T15	Data Retention	How long historical records are retained
+
+12. Management, business and implementation requirements
+These are not datasets, but we cannot deploy anything responsibly without them.
+ID	Missing requirement	Why we need it
+R01	Management Sponsor	Person approving the project
+R02	Department Contacts	People explaining business workflows
+R03	Data Owner	Person authorising data access
+R04	Project Objective	Business outcome management wants
+R05	Pilot Company	Company selected for the first implementation
+R06	Pilot Department	Department involved in testing
+R07	Project Budget	Infrastructure and implementation budget
+R08	Timeline	Expected completion and evaluation dates
+R09	Confidentiality Approval	Permission to use company information
+R10	Data Sharing Agreement	Conditions for accessing and processing records
+R11	Success Criteria	KPIs used to evaluate the pilot
+R12	Existing Baseline	Current business performance before implementation
+R13	User Feedback	Feedback from employees using the solution
+R14	Deployment Approval	Permission to use the system operationally
+R15	Maintenance Responsibility	Who will maintain the system after deployment
