@@ -1,0 +1,28 @@
+kpi,requirement,year,orders,order_value,paid_on_time_pct,invoices,unpaid_invoices,outstanding_amount,on_time_pct,reject_pct,pos,first_pass_yield_pct,inspections,late_work_orders_pct,avg_delay_days,work_orders,coverage_type,tickets,avg_resolution_hours,avg_response_hours,warranty_covered_spare_cost,consumption_lines,amc_contracts,amc_attach_pct,contract_value,item_wh_below_reorder,channel,leads,converted,conversion_pct,service_engineers,tickets_per_engineer,category,total_cost
+K01_revenue_by_year,Sales performance,2023,213.0,804943500.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+K01_revenue_by_year,Sales performance,2024,193.0,642789000.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+K01_revenue_by_year,Sales performance,2025,151.0,481675000.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+K02_collection_on_time_pct,Revenue / finance,,,,6.9,474.0,84.0,285794000.0,,,,,,,,,,,,,,,,,,,,,,,,,,
+K03_supplier_on_time_pct,Procurement / supplier performance,,,,,,,,77.3,0.18,400.0,,,,,,,,,,,,,,,,,,,,,,,
+K04_qc_first_pass_yield,Quality,,,,,,,,,,,94.5,867.0,,,,,,,,,,,,,,,,,,,,,
+K05_manufacturing_late_pct,Manufacturing,,,,,,,,,,,,,41.1,1.81,867.0,,,,,,,,,,,,,,,,,,
+K06_service_by_coverage,Service operations / warranty / AMC,,,,,,,,,,,,,,,,AMC,230.0,21.9,11.9,,,,,,,,,,,,,,
+K06_service_by_coverage,Service operations / warranty / AMC,,,,,,,,,,,,,,,,Chargeable,370.0,21.9,12.0,,,,,,,,,,,,,,
+K06_service_by_coverage,Service operations / warranty / AMC,,,,,,,,,,,,,,,,Warranty,1480.0,21.6,12.5,,,,,,,,,,,,,,
+K07_warranty_spare_cost,Warranty,,,,,,,,,,,,,,,,,,,,5400967.14,1665.0,,,,,,,,,,,,
+K08_amc_attach_and_revenue,AMC,,,,,,,,,,,,,,,,,,,,,,203.0,23.4,43208390.0,,,,,,,,,
+K09_inventory_below_reorder,Inventory,,,,,,,,,,,,,,,,,,,,,,,,,39.0,,,,,,,,
+K10_lead_conversion_by_channel,Marketing,,,,,,,,,,,,,,,,,,,,,,,,,,Digital Ads,205.0,55.0,26.8,,,,
+K10_lead_conversion_by_channel,Marketing,,,,,,,,,,,,,,,,,,,,,,,,,,Email,121.0,38.0,31.4,,,,
+K10_lead_conversion_by_channel,Marketing,,,,,,,,,,,,,,,,,,,,,,,,,,Referral,175.0,42.0,24.0,,,,
+K10_lead_conversion_by_channel,Marketing,,,,,,,,,,,,,,,,,,,,,,,,,,Trade Show,83.0,26.0,31.3,,,,
+K10_lead_conversion_by_channel,Marketing,,,,,,,,,,,,,,,,,,,,,,,,,,Webinar,216.0,46.0,21.3,,,,
+K11_tickets_per_service_engineer,Workforce,,,,,,,,,,,,,,,,,2080.0,,,,,,,,,,,,,24.0,86.7,,
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Materials,202573643.24
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Logistics,198203656.86
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Utilities,193595771.37
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Salaries,187590508.17
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Service Ops,187417474.99
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Marketing,185690354.71
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R&D,183984321.72
+K12_cost_by_category,Expenses,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,IT,181999189.71

@@ -1,0 +1,218 @@
+{
+ "K01_revenue_by_year": {
+  "requirement": "Sales performance",
+  "sql": "SELECT substr(o.order_date,1,4) AS year, COUNT(DISTINCT o.sales_order_id) AS orders, ROUND(SUM(l.quantity*l.unit_price),2) AS order_value FROM sales_orders o JOIN sales_order_lines l USING(sales_order_id) WHERE o.status<>'Cancelled' GROUP BY 1 ORDER BY 1;",
+  "result": [
+   {
+    "year": "2023",
+    "orders": 213,
+    "order_value": 804943500.0
+   },
+   {
+    "year": "2024",
+    "orders": 193,
+    "order_value": 642789000.0
+   },
+   {
+    "year": "2025",
+    "orders": 151,
+    "order_value": 481675000.0
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K02_collection_on_time_pct": {
+  "requirement": "Revenue / finance",
+  "sql": "SELECT ROUND(100.0*SUM(CASE WHEN paid_on<=due_date THEN 1 ELSE 0 END)/COUNT(paid_on),1) AS paid_on_time_pct, COUNT(*) AS invoices, SUM(CASE WHEN paid_on IS NULL THEN 1 ELSE 0 END) AS unpaid_invoices, ROUND(SUM(CASE WHEN paid_on IS NULL THEN invoice_amount ELSE 0 END),2) AS outstanding_amount FROM ar_invoices;",
+  "result": [
+   {
+    "paid_on_time_pct": 6.9,
+    "invoices": 474,
+    "unpaid_invoices": 84,
+    "outstanding_amount": 285794000.0
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K03_supplier_on_time_pct": {
+  "requirement": "Procurement / supplier performance",
+  "sql": "SELECT ROUND(100.0*SUM(CASE WHEN received_date<=promised_date THEN 1 ELSE 0 END)/COUNT(*),1) AS on_time_pct, ROUND(100.0*SUM(rejected_qty)/SUM(quantity),2) AS reject_pct, COUNT(*) AS pos FROM purchase_orders;",
+  "result": [
+   {
+    "on_time_pct": 77.3,
+    "reject_pct": 0.18,
+    "pos": 400
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K04_qc_first_pass_yield": {
+  "requirement": "Quality",
+  "sql": "SELECT ROUND(100.0*SUM(CASE WHEN result='Pass' THEN 1 ELSE 0 END)/COUNT(*),1) AS first_pass_yield_pct, COUNT(*) AS inspections FROM qc_inspections;",
+  "result": [
+   {
+    "first_pass_yield_pct": 94.5,
+    "inspections": 867
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K05_manufacturing_late_pct": {
+  "requirement": "Manufacturing",
+  "sql": "SELECT ROUND(100.0*SUM(CASE WHEN actual_end>planned_end THEN 1 ELSE 0 END)/COUNT(*),1) AS late_work_orders_pct, ROUND(AVG(julianday(actual_end)-julianday(planned_end)),2) AS avg_delay_days, COUNT(*) AS work_orders FROM work_orders;",
+  "result": [
+   {
+    "late_work_orders_pct": 41.1,
+    "avg_delay_days": 1.81,
+    "work_orders": 867
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K06_service_by_coverage": {
+  "requirement": "Service operations / warranty / AMC",
+  "sql": "SELECT coverage_type, COUNT(*) AS tickets, ROUND(AVG(resolution_hours),1) AS avg_resolution_hours, ROUND(AVG(response_hours),1) AS avg_response_hours FROM service_tickets GROUP BY 1 ORDER BY 1;",
+  "result": [
+   {
+    "coverage_type": "AMC",
+    "tickets": 230,
+    "avg_resolution_hours": 21.9,
+    "avg_response_hours": 11.9
+   },
+   {
+    "coverage_type": "Chargeable",
+    "tickets": 370,
+    "avg_resolution_hours": 21.9,
+    "avg_response_hours": 12.0
+   },
+   {
+    "coverage_type": "Warranty",
+    "tickets": 1480,
+    "avg_resolution_hours": 21.6,
+    "avg_response_hours": 12.5
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K07_warranty_spare_cost": {
+  "requirement": "Warranty",
+  "sql": "SELECT ROUND(SUM(c.cost),2) AS warranty_covered_spare_cost, COUNT(*) AS consumption_lines FROM spare_part_consumption c JOIN service_tickets t USING(ticket_id) WHERE t.coverage_type='Warranty';",
+  "result": [
+   {
+    "warranty_covered_spare_cost": 5400967.14,
+    "consumption_lines": 1665
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K08_amc_attach_and_revenue": {
+  "requirement": "AMC",
+  "sql": "SELECT COUNT(*) AS amc_contracts, ROUND(100.0*COUNT(*)/(SELECT COUNT(*) FROM equipment_master),1) AS amc_attach_pct, ROUND(SUM(annual_fee*term_months/12.0),2) AS contract_value FROM amc_register;",
+  "result": [
+   {
+    "amc_contracts": 203,
+    "amc_attach_pct": 23.4,
+    "contract_value": 43208390.0
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K09_inventory_below_reorder": {
+  "requirement": "Inventory",
+  "sql": "SELECT COUNT(*) AS item_wh_below_reorder FROM inventory_balance b JOIN items i USING(item_id) WHERE b.qty_on_hand<i.reorder_level;",
+  "result": [
+   {
+    "item_wh_below_reorder": 39
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K10_lead_conversion_by_channel": {
+  "requirement": "Marketing",
+  "sql": "SELECT c.channel, COUNT(*) AS leads, SUM(CASE WHEN l.converted_customer_id IS NOT NULL THEN 1 ELSE 0 END) AS converted, ROUND(100.0*SUM(CASE WHEN l.converted_customer_id IS NOT NULL THEN 1 ELSE 0 END)/COUNT(*),1) AS conversion_pct FROM marketing_leads l JOIN marketing_campaigns c USING(campaign_id) GROUP BY 1 ORDER BY 1;",
+  "result": [
+   {
+    "channel": "Digital Ads",
+    "leads": 205,
+    "converted": 55,
+    "conversion_pct": 26.8
+   },
+   {
+    "channel": "Email",
+    "leads": 121,
+    "converted": 38,
+    "conversion_pct": 31.4
+   },
+   {
+    "channel": "Referral",
+    "leads": 175,
+    "converted": 42,
+    "conversion_pct": 24.0
+   },
+   {
+    "channel": "Trade Show",
+    "leads": 83,
+    "converted": 26,
+    "conversion_pct": 31.3
+   },
+   {
+    "channel": "Webinar",
+    "leads": 216,
+    "converted": 46,
+    "conversion_pct": 21.3
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K11_tickets_per_service_engineer": {
+  "requirement": "Workforce",
+  "sql": "SELECT COUNT(DISTINCT e.employee_id) AS service_engineers, COUNT(t.ticket_id) AS tickets, ROUND(1.0*COUNT(t.ticket_id)/COUNT(DISTINCT e.employee_id),1) AS tickets_per_engineer FROM employees e LEFT JOIN service_tickets t ON t.engineer_id=e.employee_id WHERE e.role='Service Engineer';",
+  "result": [
+   {
+    "service_engineers": 24,
+    "tickets": 2080,
+    "tickets_per_engineer": 86.7
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ },
+ "K12_cost_by_category": {
+  "requirement": "Expenses",
+  "sql": "SELECT category, ROUND(SUM(amount),2) AS total_cost FROM finance_cost_ledger GROUP BY 1 ORDER BY 2 DESC;",
+  "result": [
+   {
+    "category": "Materials",
+    "total_cost": 202573643.24
+   },
+   {
+    "category": "Logistics",
+    "total_cost": 198203656.86
+   },
+   {
+    "category": "Utilities",
+    "total_cost": 193595771.37
+   },
+   {
+    "category": "Salaries",
+    "total_cost": 187590508.17
+   },
+   {
+    "category": "Service Ops",
+    "total_cost": 187417474.99
+   },
+   {
+    "category": "Marketing",
+    "total_cost": 185690354.71
+   },
+   {
+    "category": "R&D",
+    "total_cost": 183984321.72
+   },
+   {
+    "category": "IT",
+    "total_cost": 181999189.71
+   }
+  ],
+  "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+ }
+}

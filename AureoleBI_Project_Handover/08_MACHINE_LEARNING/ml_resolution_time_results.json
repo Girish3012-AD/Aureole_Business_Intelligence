@@ -1,0 +1,24 @@
+{
+ "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA",
+ "target": "resolution_hours (closed tickets)",
+ "train_rows": 1648,
+ "test_rows": 413,
+ "split": "time-ordered 80/20",
+ "baseline_global_mean": {
+  "MAE": 12.99
+ },
+ "baseline_priority_mean": {
+  "MAE": 9.72,
+  "R2": 0.339
+ },
+ "gradient_boosting": {
+  "MAE": 10.63,
+  "R2": 0.261
+ },
+ "decision": "Model does not materially beat the priority-mean baseline; no further development justified on synthetic data. Re-assess with real ticket history (parts, symptoms, engineer skill, site).",
+ "limitations": [
+  "Resolution hours were generated from priority only, so signal beyond priority is absent by construction.",
+  "Single time split; no confidence intervals.",
+  "Not evidence of real predictive performance."
+ ]
+}

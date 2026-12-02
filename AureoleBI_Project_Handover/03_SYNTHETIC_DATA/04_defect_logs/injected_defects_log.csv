@@ -1,0 +1,1108 @@
+defect_id,raw_file,record_key,column,defect_type,original_value,injected_value
+DEF00001,PM01_equipment_master,EQP00005,commissioning_date,inconsistent_date_format,2023-04-10,10/04/2023
+DEF00002,PM01_equipment_master,EQP00597,commissioning_date,inconsistent_date_format,2025-01-15,15/01/2025
+DEF00003,PM01_equipment_master,EQP00031,commissioning_date,inconsistent_date_format,2023-04-21,21/04/2023
+DEF00004,PM01_equipment_master,EQP00469,commissioning_date,inconsistent_date_format,2024-08-13,13/08/2024
+DEF00005,PM01_equipment_master,EQP00046,commissioning_date,inconsistent_date_format,2023-05-05,05-May-2023
+DEF00006,PM01_equipment_master,EQP00834,commissioning_date,inconsistent_date_format,2025-11-08,08/11/2025
+DEF00007,PM01_equipment_master,EQP00391,commissioning_date,inconsistent_date_format,2024-04-19,19-Apr-2024
+DEF00008,PM01_equipment_master,EQP00185,commissioning_date,inconsistent_date_format,2023-09-10,10-Sep-2023
+DEF00009,PM01_equipment_master,EQP00475,commissioning_date,inconsistent_date_format,2024-09-04,04-Sep-2024
+DEF00010,PM01_equipment_master,EQP00560,commissioning_date,inconsistent_date_format,2024-11-30,30-Nov-2024
+DEF00011,PM01_equipment_master,EQP00511,commissioning_date,inconsistent_date_format,2024-09-14,14-Sep-2024
+DEF00012,PM01_equipment_master,EQP00637,commissioning_date,inconsistent_date_format,2025-03-11,11/03/2025
+DEF00013,PM01_equipment_master,EQP00215,commissioning_date,inconsistent_date_format,2023-10-15,15/10/2023
+DEF00014,PM01_equipment_master,EQP00404,commissioning_date,inconsistent_date_format,2024-04-30,30/04/2024
+DEF00015,PM01_equipment_master,EQP00528,commissioning_date,inconsistent_date_format,2024-11-08,08/11/2024
+DEF00016,PM01_equipment_master,EQP00493,commissioning_date,inconsistent_date_format,2024-09-03,03/09/2024
+DEF00017,PM01_equipment_master,EQP00846,commissioning_date,inconsistent_date_format,2025-11-17,17-Nov-2025
+DEF00018,PM01_equipment_master,EQP00110,commissioning_date,inconsistent_date_format,2023-07-30,30/07/2023
+DEF00019,PM01_equipment_master,EQP00248,commissioning_date,inconsistent_date_format,2023-12-06,06-Dec-2023
+DEF00020,PM01_equipment_master,EQP00675,commissioning_date,inconsistent_date_format,2025-04-07,07/04/2025
+DEF00021,PM01_equipment_master,EQP00100,commissioning_date,inconsistent_date_format,2023-07-23,23-Jul-2023
+DEF00022,PM01_equipment_master,EQP00726,commissioning_date,inconsistent_date_format,2025-07-24,24-Jul-2025
+DEF00023,PM01_equipment_master,EQP00433,commissioning_date,inconsistent_date_format,2024-06-27,27/06/2024
+DEF00024,PM01_equipment_master,EQP00756,commissioning_date,inconsistent_date_format,2025-07-26,26-Jul-2025
+DEF00025,PM01_equipment_master,EQP00531,commissioning_date,inconsistent_date_format,2024-10-13,13-Oct-2024
+DEF00026,PM01_equipment_master,EQP00376,commissioning_date,inconsistent_date_format,2024-04-06,06-Apr-2024
+DEF00027,PM01_equipment_master,EQP00287,commissioning_date,inconsistent_date_format,2024-01-15,15-Jan-2024
+DEF00028,PM01_equipment_master,EQP00664,commissioning_date,inconsistent_date_format,2025-04-16,16/04/2025
+DEF00029,PM01_equipment_master,EQP00292,commissioning_date,inconsistent_date_format,2024-02-10,10/02/2024
+DEF00030,PM01_equipment_master,EQP00415,commissioning_date,inconsistent_date_format,2024-06-06,06-Jun-2024
+DEF00031,PM01_equipment_master,EQP00138,commissioning_date,inconsistent_date_format,2023-07-24,24-Jul-2023
+DEF00032,PM01_equipment_master,EQP00385,commissioning_date,inconsistent_date_format,2024-04-16,16/04/2024
+DEF00033,PM01_equipment_master,EQP00686,commissioning_date,inconsistent_date_format,2025-05-07,07-May-2025
+DEF00034,PM01_equipment_master,EQP00099,commissioning_date,inconsistent_date_format,2023-06-17,17-Jun-2023
+DEF00035,PM01_equipment_master,EQP00605,commissioning_date,inconsistent_date_format,2025-01-05,05-Jan-2025
+DEF00036,PM01_equipment_master,EQP00687,commissioning_date,inconsistent_date_format,2025-04-16,16/04/2025
+DEF00037,PM01_equipment_master,EQP00186,commissioning_date,inconsistent_date_format,2023-10-04,04/10/2023
+DEF00038,PM01_equipment_master,EQP00735,commissioning_date,inconsistent_date_format,2025-07-07,07/07/2025
+DEF00039,PM01_equipment_master,EQP00772,commissioning_date,inconsistent_date_format,2025-08-11,11/08/2025
+DEF00040,PM01_equipment_master,EQP00038,commissioning_date,inconsistent_date_format,2023-05-03,03-May-2023
+DEF00041,PM01_equipment_master,EQP00236,commissioning_date,inconsistent_date_format,2023-11-27,27/11/2023
+DEF00042,PM01_equipment_master,EQP00683,commissioning_date,inconsistent_date_format,2025-04-24,24-Apr-2025
+DEF00043,PM01_equipment_master,EQP00254,commissioning_date,inconsistent_date_format,2023-12-20,20/12/2023
+DEF00044,PM01_equipment_master,EQP00723,commissioning_date,inconsistent_date_format,2025-06-13,13-Jun-2025
+DEF00045,PM01_equipment_master,EQP00447,commissioning_date,inconsistent_date_format,2024-06-27,27/06/2024
+DEF00046,PM01_equipment_master,EQP00836,commissioning_date,inconsistent_date_format,2025-11-10,10/11/2025
+DEF00047,PM01_equipment_master,EQP00427,commissioning_date,inconsistent_date_format,2024-06-03,03/06/2024
+DEF00048,PM01_equipment_master,EQP00855,commissioning_date,inconsistent_date_format,2025-11-12,12/11/2025
+DEF00049,PM01_equipment_master,EQP00738,commissioning_date,inconsistent_date_format,2025-07-22,22-Jul-2025
+DEF00050,PM01_equipment_master,EQP00400,commissioning_date,inconsistent_date_format,2024-04-23,23-Apr-2024
+DEF00051,PM01_equipment_master,EQP00234,commissioning_date,inconsistent_date_format,2023-11-06,06/11/2023
+DEF00052,PM01_equipment_master,EQP00123,commissioning_date,inconsistent_date_format,2023-08-11,11-Aug-2023
+DEF00053,PM01_equipment_master,EQP00494,serial_no,whitespace,SN2024000494, SN2024000494  
+DEF00054,PM01_equipment_master,EQP00833,serial_no,whitespace,SN2024000833, SN2024000833  
+DEF00055,PM01_equipment_master,EQP00640,serial_no,whitespace,SN2023000640, SN2023000640  
+DEF00056,PM01_equipment_master,EQP00789,serial_no,whitespace,SN2025000789, SN2025000789  
+DEF00057,PM01_equipment_master,EQP00358,serial_no,whitespace,SN2023000358, SN2023000358  
+DEF00058,PM01_equipment_master,EQP00643,serial_no,whitespace,SN2023000643, SN2023000643  
+DEF00059,PM01_equipment_master,EQP00699,serial_no,whitespace,SN2025000699, SN2025000699  
+DEF00060,PM01_equipment_master,EQP00128,serial_no,whitespace,SN2024000128, SN2024000128  
+DEF00061,PM01_equipment_master,EQP00632,serial_no,whitespace,SN2024000632, SN2024000632  
+DEF00062,PM01_equipment_master,EQP00489,serial_no,whitespace,SN2025000489, SN2025000489  
+DEF00063,PM01_equipment_master,EQP00685,serial_no,whitespace,SN2023000685, SN2023000685  
+DEF00064,PM01_equipment_master,EQP00663,serial_no,whitespace,SN2025000663, SN2025000663  
+DEF00065,PM01_equipment_master,EQP00724,serial_no,whitespace,SN2023000724, SN2023000724  
+DEF00066,PM01_equipment_master,EQP00435,serial_no,whitespace,SN2025000435, SN2025000435  
+DEF00067,PM01_equipment_master,EQP00013,serial_no,whitespace,SN2023000013, SN2023000013  
+DEF00068,PM01_equipment_master,EQP00570,serial_no,whitespace,SN2025000570, SN2025000570  
+DEF00069,PM01_equipment_master,EQP00765,serial_no,whitespace,SN2025000765, SN2025000765  
+DEF00070,PM01_equipment_master,EQP00261,serial_no,whitespace,SN2025000261, SN2025000261  
+DEF00071,PM01_equipment_master,EQP00726,serial_no,whitespace,SN2025000726, SN2025000726  
+DEF00072,PM01_equipment_master,EQP00349,serial_no,whitespace,SN2023000349, SN2023000349  
+DEF00073,PM01_equipment_master,EQP00286,serial_no,whitespace,SN2023000286, SN2023000286  
+DEF00074,PM01_equipment_master,EQP00549,serial_no,whitespace,SN2025000549, SN2025000549  
+DEF00075,PM01_equipment_master,EQP00049,serial_no,whitespace,SN2023000049, SN2023000049  
+DEF00076,PM01_equipment_master,EQP00005,serial_no,whitespace,SN2024000005, SN2024000005  
+DEF00077,PM01_equipment_master,EQP00722,serial_no,whitespace,SN2024000722, SN2024000722  
+DEF00078,PM01_equipment_master,EQP00823,serial_no,whitespace,SN2023000823, SN2023000823  
+DEF00079,PM01_equipment_master,EQP00542,serial_no,whitespace,SN2024000542, SN2024000542  
+DEF00080,PM01_equipment_master,EQP00076,serial_no,whitespace,SN2023000076, SN2023000076  
+DEF00081,PM01_equipment_master,EQP00117,serial_no,whitespace,SN2025000117, SN2025000117  
+DEF00082,PM01_equipment_master,EQP00842,serial_no,whitespace,SN2024000842, SN2024000842  
+DEF00083,PM01_equipment_master,EQP00690,serial_no,whitespace,SN2025000690, SN2025000690  
+DEF00084,PM01_equipment_master,EQP00359,serial_no,whitespace,SN2024000359, SN2024000359  
+DEF00085,PM01_equipment_master,EQP00297,serial_no,whitespace,SN2025000297, SN2025000297  
+DEF00086,PM01_equipment_master,EQP00756,serial_no,whitespace,SN2025000756, SN2025000756  
+DEF00087,PM01_equipment_master,EQP00419,serial_no,whitespace,SN2024000419, SN2024000419  
+DEF00088,PM01_equipment_master,EQP00491,serial_no,whitespace,SN2024000491, SN2024000491  
+DEF00089,PM01_equipment_master,EQP00565,serial_no,whitespace,SN2023000565, SN2023000565  
+DEF00090,PM01_equipment_master,EQP00445,serial_no,whitespace,SN2023000445, SN2023000445  
+DEF00091,PM01_equipment_master,EQP00745,serial_no,whitespace,SN2023000745, SN2023000745  
+DEF00092,PM01_equipment_master,EQP00444,serial_no,whitespace,SN2025000444, SN2025000444  
+DEF00093,PM01_equipment_master,EQP00233,serial_no,whitespace,SN2024000233, SN2024000233  
+DEF00094,PM01_equipment_master,EQP00630,serial_no,whitespace,SN2025000630, SN2025000630  
+DEF00095,PM01_equipment_master,EQP00721,serial_no,whitespace,SN2023000721, SN2023000721  
+DEF00096,PM01_equipment_master,EQP00357,status,inconsistent_naming_case,Active,ACTIVE
+DEF00097,PM01_equipment_master,EQP00792,status,inconsistent_naming_case,Active,ACTIVE
+DEF00098,PM01_equipment_master,EQP00135,status,inconsistent_naming_case,Active,active
+DEF00099,PM01_equipment_master,EQP00721,status,inconsistent_naming_case,Active,ACTIVE
+DEF00100,PM01_equipment_master,EQP00450,status,inconsistent_naming_case,Active,active
+DEF00101,PM01_equipment_master,EQP00785,status,inconsistent_naming_case,Active,ACTIVE
+DEF00102,PM01_equipment_master,EQP00173,status,inconsistent_naming_case,Active,active
+DEF00103,PM01_equipment_master,EQP00182,status,inconsistent_naming_case,Active,ACTIVE
+DEF00104,PM01_equipment_master,EQP00210,status,inconsistent_naming_case,Active,ACTIVE
+DEF00105,PM01_equipment_master,EQP00097,status,inconsistent_naming_case,Active,active
+DEF00106,PM01_equipment_master,EQP00257,status,inconsistent_naming_case,Active,active
+DEF00107,PM01_equipment_master,EQP00567,status,inconsistent_naming_case,Active,active
+DEF00108,PM01_equipment_master,EQP00643,status,inconsistent_naming_case,Active,active
+DEF00109,PM01_equipment_master,EQP00657,status,inconsistent_naming_case,Active,active
+DEF00110,PM01_equipment_master,EQP00150,status,inconsistent_naming_case,Active,ACTIVE
+DEF00111,PM01_equipment_master,EQP00144,status,inconsistent_naming_case,Active,active
+DEF00112,PM01_equipment_master,EQP00698,status,inconsistent_naming_case,Active,ACTIVE
+DEF00113,PM01_equipment_master,EQP00510,status,inconsistent_naming_case,Active,active
+DEF00114,PM01_equipment_master,EQP00784,status,inconsistent_naming_case,Active,active
+DEF00115,PM01_equipment_master,EQP00338,status,inconsistent_naming_case,Active,active
+DEF00116,PM01_equipment_master,EQP00515,status,inconsistent_naming_case,Active,ACTIVE
+DEF00117,PM01_equipment_master,EQP00621,status,inconsistent_naming_case,Active,ACTIVE
+DEF00118,PM01_equipment_master,EQP00044,status,inconsistent_naming_case,Active,ACTIVE
+DEF00119,PM01_equipment_master,EQP00114,status,inconsistent_naming_case,Active,ACTIVE
+DEF00120,PM01_equipment_master,EQP00820,status,inconsistent_naming_case,Active,active
+DEF00121,PM01_equipment_master,EQP00080,status,inconsistent_naming_case,Active,active
+DEF00122,PM01_equipment_master,EQP00674,status,inconsistent_naming_case,Active,ACTIVE
+DEF00123,PM01_equipment_master,EQP00777,status,inconsistent_naming_case,Active,active
+DEF00124,PM01_equipment_master,EQP00057,status,inconsistent_naming_case,Active,active
+DEF00125,PM01_equipment_master,EQP00525,status,inconsistent_naming_case,Active,ACTIVE
+DEF00126,PM01_equipment_master,EQP00415,status,inconsistent_naming_case,Active,active
+DEF00127,PM01_equipment_master,EQP00206,status,inconsistent_naming_case,Active,active
+DEF00128,PM01_equipment_master,EQP00252,status,inconsistent_naming_case,Active,ACTIVE
+DEF00129,PM01_equipment_master,EQP00261,status,inconsistent_naming_case,Active,active
+DEF00130,PM01_equipment_master,EQP00282,status,inconsistent_naming_case,Active,active
+DEF00131,PM01_equipment_master,EQP00622,status,inconsistent_naming_case,Active,active
+DEF00132,PM01_equipment_master,EQP00531,status,inconsistent_naming_case,Active,ACTIVE
+DEF00133,PM01_equipment_master,EQP00396,status,inconsistent_naming_case,Active,active
+DEF00134,PM01_equipment_master,EQP00521,status,inconsistent_naming_case,Active,active
+DEF00135,PM01_equipment_master,EQP00432,status,inconsistent_naming_case,Active,active
+DEF00136,PM01_equipment_master,EQP00570,status,inconsistent_naming_case,Active,active
+DEF00137,PM01_equipment_master,EQP00603,status,inconsistent_naming_case,Active,ACTIVE
+DEF00138,PM01_equipment_master,EQP00401,status,inconsistent_naming_case,Active,active
+DEF00139,PM01_equipment_master,EQP00859,site_city,missing_value,Bengaluru,
+DEF00140,PM01_equipment_master,EQP00213,site_city,missing_value,Jaipur,
+DEF00141,PM01_equipment_master,EQP00555,site_city,missing_value,Chennai,
+DEF00142,PM01_equipment_master,EQP00395,site_city,missing_value,Pune,
+DEF00143,PM01_equipment_master,EQP00770,site_city,missing_value,Mumbai,
+DEF00144,PM01_equipment_master,EQP00327,site_city,missing_value,Bengaluru,
+DEF00145,PM01_equipment_master,EQP00295,site_city,missing_value,Bengaluru,
+DEF00146,PM01_equipment_master,EQP00266,site_city,missing_value,Pune,
+DEF00147,PM01_equipment_master,EQP00565,site_city,missing_value,Bengaluru,
+DEF00148,PM01_equipment_master,EQP00761,site_city,missing_value,Chennai,
+DEF00149,PM01_equipment_master,EQP00394,site_city,missing_value,Kolkata,
+DEF00150,PM01_equipment_master,EQP00543,site_city,missing_value,Kolkata,
+DEF00151,PM01_equipment_master,EQP00811,site_city,missing_value,Nashik,
+DEF00152,PM01_equipment_master,EQP00118,site_city,missing_value,Bengaluru,
+DEF00153,PM01_equipment_master,EQP00218,site_city,missing_value,Hyderabad,
+DEF00154,PM01_equipment_master,EQP00137,site_city,missing_value,Kolkata,
+DEF00155,PM01_equipment_master,EQP00023,site_city,missing_value,Jaipur,
+DEF00156,PM01_equipment_master,EQP00570,site_city,missing_value,Hyderabad,
+DEF00157,PM01_equipment_master,EQP00184,site_city,missing_value,Chennai,
+DEF00158,PM01_equipment_master,EQP00141,site_city,missing_value,Pune,
+DEF00159,PM01_equipment_master,EQP00756,site_city,missing_value,Pune,
+DEF00160,PM01_equipment_master,EQP00516,site_city,missing_value,Jaipur,
+DEF00161,PM01_equipment_master,EQP00140,site_city,missing_value,Mumbai,
+DEF00162,PM01_equipment_master,EQP00419,site_city,missing_value,Bengaluru,
+DEF00163,PM01_equipment_master,EQP00483,site_city,missing_value,Kolkata,
+DEF00164,PM01_equipment_master,EQP00732,site_city,missing_value,Pune,
+DEF00165,PM01_equipment_master,EQP00660,*,duplicate_row,EQP00660,EQP00660
+DEF00166,PM01_equipment_master,EQP00172,*,duplicate_row,EQP00172,EQP00172
+DEF00167,PM01_equipment_master,EQP00556,*,duplicate_row,EQP00556,EQP00556
+DEF00168,PM01_equipment_master,EQP00141,*,duplicate_row,EQP00141,EQP00141
+DEF00169,PM01_equipment_master,EQP00294,*,duplicate_row,EQP00294,EQP00294
+DEF00170,PM01_equipment_master,EQP00257,*,duplicate_row,EQP00257,EQP00257
+DEF00171,PM01_equipment_master,EQP00750,*,duplicate_row,EQP00750,EQP00750
+DEF00172,PM01_equipment_master,EQP00114,*,duplicate_row,EQP00114,EQP00114
+DEF00173,PM01_equipment_master,EQP00657,*,duplicate_row,EQP00657,EQP00657
+DEF00174,PM01_equipment_master,EQP00067,*,duplicate_row,EQP00067,EQP00067
+DEF00175,PM01_equipment_master,EQP00434,*,duplicate_row,EQP00434,EQP00434
+DEF00176,PM01_equipment_master,EQP00731,*,duplicate_row,EQP00731,EQP00731
+DEF00177,PM01_equipment_master,EQP00495,*,duplicate_row,EQP00495,EQP00495
+DEF00178,PM01_equipment_master,EQP00779,*,duplicate_row,EQP00779,EQP00779
+DEF00179,PM01_equipment_master,EQP00116,*,duplicate_row,EQP00116,EQP00116
+DEF00180,PM01_equipment_master,EQP00113,*,duplicate_row,EQP00113,EQP00113
+DEF00181,PM01_equipment_master,EQP00642,*,duplicate_row,EQP00642,EQP00642
+DEF00182,PM04_warranty_terms,WAR00157,start_date,inconsistent_date_format,2023-09-02,02/09/2023
+DEF00183,PM04_warranty_terms,WAR00757,start_date,inconsistent_date_format,2025-07-28,28/07/2025
+DEF00184,PM04_warranty_terms,WAR00546,start_date,inconsistent_date_format,2024-10-25,25-Oct-2024
+DEF00185,PM04_warranty_terms,WAR00253,start_date,inconsistent_date_format,2023-12-11,11/12/2023
+DEF00186,PM04_warranty_terms,WAR00683,start_date,inconsistent_date_format,2025-04-24,24/04/2025
+DEF00187,PM04_warranty_terms,WAR00054,start_date,inconsistent_date_format,2023-06-16,16-Jun-2023
+DEF00188,PM04_warranty_terms,WAR00453,start_date,inconsistent_date_format,2024-06-22,22/06/2024
+DEF00189,PM04_warranty_terms,WAR00790,start_date,inconsistent_date_format,2025-08-26,26-Aug-2025
+DEF00190,PM04_warranty_terms,WAR00810,start_date,inconsistent_date_format,2025-10-10,10/10/2025
+DEF00191,PM04_warranty_terms,WAR00236,start_date,inconsistent_date_format,2023-11-27,27-Nov-2023
+DEF00192,PM04_warranty_terms,WAR00541,start_date,inconsistent_date_format,2024-11-17,17/11/2024
+DEF00193,PM04_warranty_terms,WAR00729,start_date,inconsistent_date_format,2025-06-13,13-Jun-2025
+DEF00194,PM04_warranty_terms,WAR00524,start_date,inconsistent_date_format,2024-10-26,26/10/2024
+DEF00195,PM04_warranty_terms,WAR00349,start_date,inconsistent_date_format,2024-02-14,14/02/2024
+DEF00196,PM04_warranty_terms,WAR00077,start_date,inconsistent_date_format,2023-05-24,24/05/2023
+DEF00197,PM04_warranty_terms,WAR00635,start_date,inconsistent_date_format,2025-03-12,12/03/2025
+DEF00198,PM04_warranty_terms,WAR00080,start_date,inconsistent_date_format,2023-07-04,04/07/2023
+DEF00199,PM04_warranty_terms,WAR00193,start_date,inconsistent_date_format,2023-10-08,08-Oct-2023
+DEF00200,PM04_warranty_terms,WAR00583,start_date,inconsistent_date_format,2025-02-05,05/02/2025
+DEF00201,PM04_warranty_terms,WAR00179,start_date,inconsistent_date_format,2023-09-15,15/09/2023
+DEF00202,PM04_warranty_terms,WAR00161,start_date,inconsistent_date_format,2023-09-04,04-Sep-2023
+DEF00203,PM04_warranty_terms,WAR00552,start_date,inconsistent_date_format,2024-12-02,02-Dec-2024
+DEF00204,PM04_warranty_terms,WAR00685,start_date,inconsistent_date_format,2025-04-17,17-Apr-2025
+DEF00205,PM04_warranty_terms,WAR00386,start_date,inconsistent_date_format,2024-03-27,27/03/2024
+DEF00206,PM04_warranty_terms,WAR00722,start_date,inconsistent_date_format,2025-06-20,20/06/2025
+DEF00207,PM04_warranty_terms,WAR00047,start_date,inconsistent_date_format,2023-05-05,05/05/2023
+DEF00208,PM04_warranty_terms,WAR00858,start_date,inconsistent_date_format,2025-12-23,23/12/2025
+DEF00209,PM04_warranty_terms,WAR00642,start_date,inconsistent_date_format,2025-02-16,16/02/2025
+DEF00210,PM04_warranty_terms,WAR00308,start_date,inconsistent_date_format,2024-02-08,08-Feb-2024
+DEF00211,PM04_warranty_terms,WAR00548,start_date,inconsistent_date_format,2024-10-27,27/10/2024
+DEF00212,PM04_warranty_terms,WAR00619,start_date,inconsistent_date_format,2025-02-19,19/02/2025
+DEF00213,PM04_warranty_terms,WAR00632,start_date,inconsistent_date_format,2025-02-09,09-Feb-2025
+DEF00214,PM04_warranty_terms,WAR00442,start_date,inconsistent_date_format,2024-06-16,16/06/2024
+DEF00215,PM04_warranty_terms,WAR00709,start_date,inconsistent_date_format,2025-05-22,22/05/2025
+DEF00216,PM04_warranty_terms,WAR00309,start_date,inconsistent_date_format,2024-01-16,16-Jan-2024
+DEF00217,PM04_warranty_terms,WAR00673,start_date,inconsistent_date_format,2025-04-21,21/04/2025
+DEF00218,PM04_warranty_terms,WAR00684,start_date,inconsistent_date_format,2025-04-27,27-Apr-2025
+DEF00219,PM04_warranty_terms,WAR00560,start_date,inconsistent_date_format,2024-11-30,30/11/2024
+DEF00220,PM04_warranty_terms,WAR00373,start_date,inconsistent_date_format,2024-04-10,10-Apr-2024
+DEF00221,PM04_warranty_terms,WAR00604,start_date,inconsistent_date_format,2025-01-24,24-Jan-2025
+DEF00222,PM04_warranty_terms,WAR00863,start_date,inconsistent_date_format,2025-12-05,05-Dec-2025
+DEF00223,PM04_warranty_terms,WAR00634,start_date,inconsistent_date_format,2025-02-15,15/02/2025
+DEF00224,PM04_warranty_terms,WAR00705,start_date,inconsistent_date_format,2025-05-03,03-May-2025
+DEF00225,PM04_warranty_terms,WAR00475,start_date,inconsistent_date_format,2024-09-04,04-Sep-2024
+DEF00226,PM04_warranty_terms,WAR00225,start_date,inconsistent_date_format,2023-11-27,27/11/2023
+DEF00227,PM04_warranty_terms,WAR00107,start_date,inconsistent_date_format,2023-06-21,21/06/2023
+DEF00228,PM04_warranty_terms,WAR00112,start_date,inconsistent_date_format,2023-07-23,23/07/2023
+DEF00229,PM04_warranty_terms,WAR00600,start_date,inconsistent_date_format,2025-02-16,16-Feb-2025
+DEF00230,PM04_warranty_terms,WAR00058,start_date,inconsistent_date_format,2023-06-20,20-Jun-2023
+DEF00231,PM04_warranty_terms,WAR00761,start_date,inconsistent_date_format,2025-08-27,27/08/2025
+DEF00232,PM04_warranty_terms,WAR00278,start_date,inconsistent_date_format,2024-01-26,26-Jan-2024
+DEF00233,PM04_warranty_terms,WAR00434,start_date,inconsistent_date_format,2024-06-11,11/06/2024
+DEF00234,PM04_warranty_terms,WAR00761,end_date,inconsistent_date_format,2027-08-27,27-Aug-2027
+DEF00235,PM04_warranty_terms,WAR00279,end_date,inconsistent_date_format,2025-02-01,01-Feb-2025
+DEF00236,PM04_warranty_terms,WAR00280,end_date,inconsistent_date_format,2026-01-23,23/01/2026
+DEF00237,PM04_warranty_terms,WAR00593,end_date,inconsistent_date_format,2026-01-11,11-Jan-2026
+DEF00238,PM04_warranty_terms,WAR00362,end_date,inconsistent_date_format,2025-03-18,18-Mar-2025
+DEF00239,PM04_warranty_terms,WAR00857,end_date,inconsistent_date_format,2026-11-24,24-Nov-2026
+DEF00240,PM04_warranty_terms,WAR00720,end_date,inconsistent_date_format,2027-05-30,30/05/2027
+DEF00241,PM04_warranty_terms,WAR00752,end_date,inconsistent_date_format,2026-08-13,13/08/2026
+DEF00242,PM04_warranty_terms,WAR00257,end_date,inconsistent_date_format,2025-12-11,11-Dec-2025
+DEF00243,PM04_warranty_terms,WAR00339,end_date,inconsistent_date_format,2026-02-21,21-Feb-2026
+DEF00244,PM04_warranty_terms,WAR00830,end_date,inconsistent_date_format,2026-10-25,25/10/2026
+DEF00245,PM04_warranty_terms,WAR00135,end_date,inconsistent_date_format,2024-08-17,17-Aug-2024
+DEF00246,PM04_warranty_terms,WAR00647,end_date,inconsistent_date_format,2026-03-30,30/03/2026
+DEF00247,PM04_warranty_terms,WAR00414,end_date,inconsistent_date_format,2025-05-05,05/05/2025
+DEF00248,PM04_warranty_terms,WAR00671,end_date,inconsistent_date_format,2027-04-02,02-Apr-2027
+DEF00249,PM04_warranty_terms,WAR00790,end_date,inconsistent_date_format,2026-08-26,26/08/2026
+DEF00250,PM04_warranty_terms,WAR00637,end_date,inconsistent_date_format,2026-03-11,11/03/2026
+DEF00251,PM04_warranty_terms,WAR00625,end_date,inconsistent_date_format,2026-02-26,26-Feb-2026
+DEF00252,PM04_warranty_terms,WAR00408,end_date,inconsistent_date_format,2026-06-05,05-Jun-2026
+DEF00253,PM04_warranty_terms,WAR00285,end_date,inconsistent_date_format,2024-12-09,09-Dec-2024
+DEF00254,PM04_warranty_terms,WAR00427,end_date,inconsistent_date_format,2025-06-03,03-Jun-2025
+DEF00255,PM04_warranty_terms,WAR00261,end_date,inconsistent_date_format,2025-12-24,24/12/2025
+DEF00256,PM04_warranty_terms,WAR00034,end_date,inconsistent_date_format,2024-04-26,26-Apr-2024
+DEF00257,PM04_warranty_terms,WAR00143,end_date,inconsistent_date_format,2025-08-09,09-Aug-2025
+DEF00258,PM04_warranty_terms,WAR00084,end_date,inconsistent_date_format,2025-06-26,26-Jun-2025
+DEF00259,PM04_warranty_terms,WAR00718,end_date,inconsistent_date_format,2027-06-08,08-Jun-2027
+DEF00260,PM04_warranty_terms,WAR00714,end_date,inconsistent_date_format,2027-05-13,13/05/2027
+DEF00261,PM04_warranty_terms,WAR00601,end_date,inconsistent_date_format,2025-12-28,28-Dec-2025
+DEF00262,PM04_warranty_terms,WAR00815,end_date,inconsistent_date_format,2026-09-16,16/09/2026
+DEF00263,PM04_warranty_terms,WAR00826,end_date,inconsistent_date_format,2026-10-11,11-Oct-2026
+DEF00264,PM04_warranty_terms,WAR00811,end_date,inconsistent_date_format,2026-11-06,06/11/2026
+DEF00265,PM04_warranty_terms,WAR00652,end_date,inconsistent_date_format,2027-02-16,16/02/2027
+DEF00266,PM04_warranty_terms,WAR00070,end_date,inconsistent_date_format,2024-07-06,06-Jul-2024
+DEF00267,PM04_warranty_terms,WAR00597,end_date,inconsistent_date_format,2027-01-15,15-Jan-2027
+DEF00268,PM04_warranty_terms,WAR00663,end_date,inconsistent_date_format,2026-05-02,02/05/2026
+DEF00269,PM04_warranty_terms,WAR00250,end_date,inconsistent_date_format,2024-11-09,09-Nov-2024
+DEF00270,PM04_warranty_terms,WAR00866,end_date,inconsistent_date_format,2026-12-14,14/12/2026
+DEF00271,PM04_warranty_terms,WAR00838,end_date,inconsistent_date_format,2026-10-29,29-Oct-2026
+DEF00272,PM04_warranty_terms,WAR00578,end_date,inconsistent_date_format,2025-12-31,31-Dec-2025
+DEF00273,PM04_warranty_terms,WAR00696,end_date,inconsistent_date_format,2026-05-10,10/05/2026
+DEF00274,PM04_warranty_terms,WAR00497,end_date,inconsistent_date_format,2026-09-02,02-Sep-2026
+DEF00275,PM04_warranty_terms,WAR00730,end_date,inconsistent_date_format,2026-07-12,12/07/2026
+DEF00276,PM04_warranty_terms,WAR00289,end_date,inconsistent_date_format,2025-12-29,29/12/2025
+DEF00277,PM04_warranty_terms,WAR00736,end_date,inconsistent_date_format,2026-06-24,24-Jun-2026
+DEF00278,PM04_warranty_terms,WAR00641,end_date,inconsistent_date_format,2026-03-20,20-Mar-2026
+DEF00279,PM04_warranty_terms,WAR00388,end_date,inconsistent_date_format,2025-04-24,24-Apr-2025
+DEF00280,PM04_warranty_terms,WAR00514,end_date,inconsistent_date_format,2026-09-23,23-Sep-2026
+DEF00281,PM04_warranty_terms,WAR00629,end_date,inconsistent_date_format,2027-03-08,08-Mar-2027
+DEF00282,PM04_warranty_terms,WAR00448,end_date,inconsistent_date_format,2026-07-25,25-Jul-2026
+DEF00283,PM04_warranty_terms,WAR00056,end_date,inconsistent_date_format,2025-05-10,10/05/2025
+DEF00284,PM04_warranty_terms,WAR00702,end_date,inconsistent_date_format,2026-05-01,01/05/2026
+DEF00285,PM04_warranty_terms,WAR00197,end_date,inconsistent_date_format,2024-10-18,18/10/2024
+DEF00286,PM04_warranty_terms,WAR00358,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00287,PM04_warranty_terms,WAR00421,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00288,PM04_warranty_terms,WAR00270,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00289,PM04_warranty_terms,WAR00241,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00290,PM04_warranty_terms,WAR00195,coverage,whitespace,Parts Only, Parts Only  
+DEF00291,PM04_warranty_terms,WAR00374,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00292,PM04_warranty_terms,WAR00063,coverage,whitespace,Parts Only, Parts Only  
+DEF00293,PM04_warranty_terms,WAR00472,coverage,whitespace,Parts Only, Parts Only  
+DEF00294,PM04_warranty_terms,WAR00171,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00295,PM04_warranty_terms,WAR00243,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00296,PM04_warranty_terms,WAR00066,coverage,whitespace,Parts Only, Parts Only  
+DEF00297,PM04_warranty_terms,WAR00465,coverage,whitespace,Parts Only, Parts Only  
+DEF00298,PM04_warranty_terms,WAR00743,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00299,PM04_warranty_terms,WAR00595,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00300,PM04_warranty_terms,WAR00751,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00301,PM04_warranty_terms,WAR00425,coverage,whitespace,Parts Only, Parts Only  
+DEF00302,PM04_warranty_terms,WAR00797,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00303,PM04_warranty_terms,WAR00722,coverage,whitespace,Parts Only, Parts Only  
+DEF00304,PM04_warranty_terms,WAR00227,coverage,whitespace,Parts Only, Parts Only  
+DEF00305,PM04_warranty_terms,WAR00488,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00306,PM04_warranty_terms,WAR00206,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00307,PM04_warranty_terms,WAR00526,coverage,whitespace,Parts Only, Parts Only  
+DEF00308,PM04_warranty_terms,WAR00775,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00309,PM04_warranty_terms,WAR00426,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00310,PM04_warranty_terms,WAR00718,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00311,PM04_warranty_terms,WAR00860,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00312,PM04_warranty_terms,WAR00207,coverage,whitespace,Parts Only, Parts Only  
+DEF00313,PM04_warranty_terms,WAR00294,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00314,PM04_warranty_terms,WAR00650,coverage,whitespace,Parts Only, Parts Only  
+DEF00315,PM04_warranty_terms,WAR00364,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00316,PM04_warranty_terms,WAR00269,coverage,whitespace,Parts Only, Parts Only  
+DEF00317,PM04_warranty_terms,WAR00237,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00318,PM04_warranty_terms,WAR00284,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00319,PM04_warranty_terms,WAR00312,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00320,PM04_warranty_terms,WAR00585,coverage,whitespace,Parts Only, Parts Only  
+DEF00321,PM04_warranty_terms,WAR00798,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00322,PM04_warranty_terms,WAR00265,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00323,PM04_warranty_terms,WAR00112,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00324,PM04_warranty_terms,WAR00192,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00325,PM04_warranty_terms,WAR00750,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00326,PM04_warranty_terms,WAR00831,coverage,whitespace,Comprehensive, Comprehensive  
+DEF00327,PM04_warranty_terms,WAR00859,coverage,whitespace,Parts Only, Parts Only  
+DEF00328,PM04_warranty_terms,WAR00319,coverage,whitespace,Parts Only, Parts Only  
+DEF00329,PM04_warranty_terms,WAR00658,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00330,PM04_warranty_terms,WAR00170,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00331,PM04_warranty_terms,WAR00275,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00332,PM04_warranty_terms,WAR00343,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00333,PM04_warranty_terms,WAR00513,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00334,PM04_warranty_terms,WAR00803,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00335,PM04_warranty_terms,WAR00357,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00336,PM04_warranty_terms,WAR00394,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00337,PM04_warranty_terms,WAR00216,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00338,PM04_warranty_terms,WAR00602,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00339,PM04_warranty_terms,WAR00117,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00340,PM04_warranty_terms,WAR00242,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00341,PM04_warranty_terms,WAR00695,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00342,PM04_warranty_terms,WAR00167,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00343,PM04_warranty_terms,WAR00419,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00344,PM04_warranty_terms,WAR00326,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00345,PM04_warranty_terms,WAR00039,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00346,PM04_warranty_terms,WAR00566,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00347,PM04_warranty_terms,WAR00524,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00348,PM04_warranty_terms,WAR00821,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00349,PM04_warranty_terms,WAR00685,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00350,PM04_warranty_terms,WAR00537,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00351,PM04_warranty_terms,WAR00136,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00352,PM04_warranty_terms,WAR00653,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00353,PM04_warranty_terms,WAR00435,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00354,PM04_warranty_terms,WAR00679,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00355,PM04_warranty_terms,WAR00541,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00356,PM04_warranty_terms,WAR00137,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00357,PM04_warranty_terms,WAR00257,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00358,PM04_warranty_terms,WAR00719,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00359,PM04_warranty_terms,WAR00734,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00360,PM04_warranty_terms,WAR00794,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00361,PM04_warranty_terms,WAR00057,coverage,inconsistent_naming_case,Parts Only,parts only
+DEF00362,PM04_warranty_terms,WAR00665,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00363,PM04_warranty_terms,WAR00334,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00364,PM04_warranty_terms,WAR00660,coverage,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00365,PM04_warranty_terms,WAR00289,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00366,PM04_warranty_terms,WAR00064,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00367,PM04_warranty_terms,WAR00196,coverage,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00368,PM04_warranty_terms,WAR00158,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00369,PM04_warranty_terms,WAR00324,coverage,inconsistent_naming_case,Parts Only,PARTS ONLY
+DEF00370,PM04_warranty_terms,WAR00470,warranty_months,missing_value,12,
+DEF00371,PM04_warranty_terms,WAR00212,warranty_months,missing_value,12,
+DEF00372,PM04_warranty_terms,WAR00580,warranty_months,missing_value,12,
+DEF00373,PM04_warranty_terms,WAR00361,warranty_months,missing_value,12,
+DEF00374,PM04_warranty_terms,WAR00693,warranty_months,missing_value,24,
+DEF00375,PM04_warranty_terms,WAR00668,warranty_months,missing_value,12,
+DEF00376,PM04_warranty_terms,WAR00378,warranty_months,missing_value,24,
+DEF00377,PM04_warranty_terms,WAR00003,warranty_months,missing_value,12,
+DEF00378,PM04_warranty_terms,WAR00764,warranty_months,missing_value,24,
+DEF00379,PM04_warranty_terms,WAR00160,warranty_months,missing_value,24,
+DEF00380,PM04_warranty_terms,WAR00067,warranty_months,missing_value,12,
+DEF00381,PM04_warranty_terms,WAR00615,warranty_months,missing_value,24,
+DEF00382,PM04_warranty_terms,WAR00043,warranty_months,missing_value,24,
+DEF00383,PM04_warranty_terms,WAR00821,warranty_months,missing_value,12,
+DEF00384,PM04_warranty_terms,WAR00237,warranty_months,missing_value,24,
+DEF00385,PM04_warranty_terms,WAR00323,warranty_months,missing_value,12,
+DEF00386,PM04_warranty_terms,WAR00729,warranty_months,missing_value,12,
+DEF00387,PM04_warranty_terms,WAR00786,warranty_months,missing_value,12,
+DEF00388,PM04_warranty_terms,WAR00346,warranty_months,missing_value,12,
+DEF00389,PM04_warranty_terms,WAR00677,warranty_months,missing_value,12,
+DEF00390,PM04_warranty_terms,WAR00306,warranty_months,missing_value,12,
+DEF00391,PM04_warranty_terms,WAR00124,warranty_months,missing_value,12,
+DEF00392,PM04_warranty_terms,WAR00051,warranty_months,missing_value,12,
+DEF00393,PM04_warranty_terms,WAR00012,warranty_months,missing_value,12,
+DEF00394,PM04_warranty_terms,WAR00813,warranty_months,missing_value,12,
+DEF00395,PM04_warranty_terms,WAR00079,warranty_months,missing_value,12,
+DEF00396,PM04_warranty_terms,WAR00611,*,duplicate_row,WAR00611,WAR00611
+DEF00397,PM04_warranty_terms,WAR00800,*,duplicate_row,WAR00800,WAR00800
+DEF00398,PM04_warranty_terms,WAR00704,*,duplicate_row,WAR00704,WAR00704
+DEF00399,PM04_warranty_terms,WAR00429,*,duplicate_row,WAR00429,WAR00429
+DEF00400,PM04_warranty_terms,WAR00522,*,duplicate_row,WAR00522,WAR00522
+DEF00401,PM04_warranty_terms,WAR00270,*,duplicate_row,WAR00270,WAR00270
+DEF00402,PM04_warranty_terms,WAR00655,*,duplicate_row,WAR00655,WAR00655
+DEF00403,PM04_warranty_terms,WAR00502,*,duplicate_row,WAR00502,WAR00502
+DEF00404,PM04_warranty_terms,WAR00235,*,duplicate_row,WAR00235,WAR00235
+DEF00405,PM04_warranty_terms,WAR00072,*,duplicate_row,WAR00072,WAR00072
+DEF00406,PM04_warranty_terms,WAR00318,*,duplicate_row,WAR00318,WAR00318
+DEF00407,PM04_warranty_terms,WAR00167,*,duplicate_row,WAR00167,WAR00167
+DEF00408,PM04_warranty_terms,WAR00782,*,duplicate_row,WAR00782,WAR00782
+DEF00409,PM04_warranty_terms,WAR00393,*,duplicate_row,WAR00393,WAR00393
+DEF00410,PM04_warranty_terms,WAR00747,*,duplicate_row,WAR00747,WAR00747
+DEF00411,PM04_warranty_terms,WAR00543,*,duplicate_row,WAR00543,WAR00543
+DEF00412,PM04_warranty_terms,WAR00642,*,duplicate_row,WAR00642,WAR00642
+DEF00413,PM05_amc_register,AMC00041,start_date,inconsistent_date_format,2024-07-17,17/07/2024
+DEF00414,PM05_amc_register,AMC00057,start_date,inconsistent_date_format,2025-07-25,25/07/2025
+DEF00415,PM05_amc_register,AMC00140,start_date,inconsistent_date_format,2025-03-28,28/03/2025
+DEF00416,PM05_amc_register,AMC00175,start_date,inconsistent_date_format,2025-09-16,16/09/2025
+DEF00417,PM05_amc_register,AMC00181,start_date,inconsistent_date_format,2025-10-14,14/10/2025
+DEF00418,PM05_amc_register,AMC00063,start_date,inconsistent_date_format,2025-08-16,16/08/2025
+DEF00419,PM05_amc_register,AMC00187,start_date,inconsistent_date_format,2025-10-14,14-Oct-2025
+DEF00420,PM05_amc_register,AMC00099,start_date,inconsistent_date_format,2025-12-17,17-Dec-2025
+DEF00421,PM05_amc_register,AMC00110,start_date,inconsistent_date_format,2025-12-27,27/12/2025
+DEF00422,PM05_amc_register,AMC00147,start_date,inconsistent_date_format,2025-05-01,01-May-2025
+DEF00423,PM05_amc_register,AMC00006,start_date,inconsistent_date_format,2024-03-27,27-Mar-2024
+DEF00424,PM05_amc_register,AMC00046,start_date,inconsistent_date_format,2024-07-02,02/07/2024
+DEF00425,PM05_amc_register,AMC00173,end_date,inconsistent_date_format,2026-07-06,06/07/2026
+DEF00426,PM05_amc_register,AMC00162,end_date,inconsistent_date_format,2026-08-03,03/08/2026
+DEF00427,PM05_amc_register,AMC00025,end_date,inconsistent_date_format,2026-06-23,23-Jun-2026
+DEF00428,PM05_amc_register,AMC00159,end_date,inconsistent_date_format,2026-07-01,01/07/2026
+DEF00429,PM05_amc_register,AMC00121,end_date,inconsistent_date_format,2026-02-11,11/02/2026
+DEF00430,PM05_amc_register,AMC00166,end_date,inconsistent_date_format,2026-07-17,17-Jul-2026
+DEF00431,PM05_amc_register,AMC00070,end_date,inconsistent_date_format,2026-09-17,17/09/2026
+DEF00432,PM05_amc_register,AMC00076,end_date,inconsistent_date_format,2025-09-29,29/09/2025
+DEF00433,PM05_amc_register,AMC00161,end_date,inconsistent_date_format,2026-07-28,28/07/2026
+DEF00434,PM05_amc_register,AMC00171,end_date,inconsistent_date_format,2027-08-13,13/08/2027
+DEF00435,PM05_amc_register,AMC00014,end_date,inconsistent_date_format,2026-05-10,10/05/2026
+DEF00436,PM05_amc_register,AMC00094,end_date,inconsistent_date_format,2025-11-10,10-Nov-2025
+DEF00437,PM05_amc_register,AMC00115,amc_type,whitespace,Non-Comprehensive, Non-Comprehensive  
+DEF00438,PM05_amc_register,AMC00046,amc_type,whitespace,Comprehensive, Comprehensive  
+DEF00439,PM05_amc_register,AMC00187,amc_type,whitespace,Non-Comprehensive, Non-Comprehensive  
+DEF00440,PM05_amc_register,AMC00158,amc_type,whitespace,Comprehensive, Comprehensive  
+DEF00441,PM05_amc_register,AMC00148,amc_type,whitespace,Non-Comprehensive, Non-Comprehensive  
+DEF00442,PM05_amc_register,AMC00113,amc_type,whitespace,Comprehensive, Comprehensive  
+DEF00443,PM05_amc_register,AMC00125,amc_type,whitespace,Non-Comprehensive, Non-Comprehensive  
+DEF00444,PM05_amc_register,AMC00066,amc_type,whitespace,Comprehensive, Comprehensive  
+DEF00445,PM05_amc_register,AMC00130,amc_type,whitespace,Non-Comprehensive, Non-Comprehensive  
+DEF00446,PM05_amc_register,AMC00105,amc_type,whitespace,Non-Comprehensive, Non-Comprehensive  
+DEF00447,PM05_amc_register,AMC00039,amc_type,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00448,PM05_amc_register,AMC00037,amc_type,inconsistent_naming_case,Comprehensive,COMPREHENSIVE
+DEF00449,PM05_amc_register,AMC00098,amc_type,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00450,PM05_amc_register,AMC00090,amc_type,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00451,PM05_amc_register,AMC00126,amc_type,inconsistent_naming_case,Non-Comprehensive,non-comprehensive
+DEF00452,PM05_amc_register,AMC00086,amc_type,inconsistent_naming_case,Non-Comprehensive,NON-COMPREHENSIVE
+DEF00453,PM05_amc_register,AMC00154,amc_type,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00454,PM05_amc_register,AMC00034,amc_type,inconsistent_naming_case,Comprehensive,comprehensive
+DEF00455,PM05_amc_register,AMC00108,amc_type,inconsistent_naming_case,Non-Comprehensive,NON-COMPREHENSIVE
+DEF00456,PM05_amc_register,AMC00077,term_months,missing_value,24,
+DEF00457,PM05_amc_register,AMC00036,term_months,missing_value,12,
+DEF00458,PM05_amc_register,AMC00050,term_months,missing_value,12,
+DEF00459,PM05_amc_register,AMC00146,term_months,missing_value,24,
+DEF00460,PM05_amc_register,AMC00080,term_months,missing_value,24,
+DEF00461,PM05_amc_register,AMC00123,term_months,missing_value,24,
+DEF00462,PM05_amc_register,AMC00039,annual_fee,incorrect_format_currency_prefix,217280.0,INR 217280.0
+DEF00463,PM05_amc_register,AMC00139,annual_fee,incorrect_format_currency_prefix,42000.0,INR 42000.0
+DEF00464,PM05_amc_register,AMC00066,annual_fee,incorrect_format_currency_prefix,54320.0,INR 54320.0
+DEF00465,PM05_amc_register,AMC00095,annual_fee,incorrect_format_currency_prefix,56000.0,INR 56000.0
+DEF00466,PM05_amc_register,AMC00101,annual_fee,incorrect_format_currency_prefix,302640.0,INR 302640.0
+DEF00467,PM05_amc_register,AMC00099,annual_fee,incorrect_format_currency_prefix,228000.0,INR 228000.0
+DEF00468,PM05_amc_register,AMC00105,annual_fee,incorrect_format_currency_prefix,161920.0,INR 161920.0
+DEF00469,PM05_amc_register,AMC00188,annual_fee,incorrect_format_currency_prefix,102600.0,INR 102600.0
+DEF00470,PM05_amc_register,AMC00097,*,duplicate_row,AMC00097,AMC00097
+DEF00471,PM05_amc_register,AMC00105,*,duplicate_row,AMC00105,AMC00105
+DEF00472,PM05_amc_register,AMC00151,*,duplicate_row,AMC00151,AMC00151
+DEF00473,PM05_amc_register,AMC00118,*,duplicate_row,AMC00118,AMC00118
+DEF00474,PM06_service_tickets,TKT002102,opened_on,inconsistent_date_format,2025-12-08,08/12/2025
+DEF00475,PM06_service_tickets,TKT001018,opened_on,inconsistent_date_format,2025-04-28,28-Apr-2025
+DEF00476,PM06_service_tickets,TKT000439,opened_on,inconsistent_date_format,2025-11-01,01/11/2025
+DEF00477,PM06_service_tickets,TKT001816,opened_on,inconsistent_date_format,2025-06-27,27/06/2025
+DEF00478,PM06_service_tickets,TKT000124,opened_on,inconsistent_date_format,2024-08-27,27/08/2024
+DEF00479,PM06_service_tickets,TKT001882,opened_on,inconsistent_date_format,2025-05-28,28/05/2025
+DEF00480,PM06_service_tickets,TKT001242,opened_on,inconsistent_date_format,2025-07-16,16/07/2025
+DEF00481,PM06_service_tickets,TKT002017,opened_on,inconsistent_date_format,2025-11-27,27-Nov-2025
+DEF00482,PM06_service_tickets,TKT000522,opened_on,inconsistent_date_format,2025-01-04,04/01/2025
+DEF00483,PM06_service_tickets,TKT000438,opened_on,inconsistent_date_format,2025-02-09,09/02/2025
+DEF00484,PM06_service_tickets,TKT001940,opened_on,inconsistent_date_format,2025-08-13,13-Aug-2025
+DEF00485,PM06_service_tickets,TKT001920,opened_on,inconsistent_date_format,2025-11-08,08/11/2025
+DEF00486,PM06_service_tickets,TKT000910,opened_on,inconsistent_date_format,2025-11-16,16/11/2025
+DEF00487,PM06_service_tickets,TKT001939,opened_on,inconsistent_date_format,2025-10-28,28-Oct-2025
+DEF00488,PM06_service_tickets,TKT001031,opened_on,inconsistent_date_format,2025-08-14,14-Aug-2025
+DEF00489,PM06_service_tickets,TKT000232,opened_on,inconsistent_date_format,2025-11-25,25-Nov-2025
+DEF00490,PM06_service_tickets,TKT000919,opened_on,inconsistent_date_format,2023-12-25,25/12/2023
+DEF00491,PM06_service_tickets,TKT001748,opened_on,inconsistent_date_format,2025-09-27,27/09/2025
+DEF00492,PM06_service_tickets,TKT001490,opened_on,inconsistent_date_format,2024-07-26,26/07/2024
+DEF00493,PM06_service_tickets,TKT000674,opened_on,inconsistent_date_format,2024-05-07,07/05/2024
+DEF00494,PM06_service_tickets,TKT002039,opened_on,inconsistent_date_format,2025-11-24,24/11/2025
+DEF00495,PM06_service_tickets,TKT001444,opened_on,inconsistent_date_format,2025-01-15,15/01/2025
+DEF00496,PM06_service_tickets,TKT001999,opened_on,inconsistent_date_format,2025-09-06,06-Sep-2025
+DEF00497,PM06_service_tickets,TKT001518,opened_on,inconsistent_date_format,2025-03-14,14/03/2025
+DEF00498,PM06_service_tickets,TKT001005,opened_on,inconsistent_date_format,2024-04-10,10/04/2024
+DEF00499,PM06_service_tickets,TKT001708,opened_on,inconsistent_date_format,2025-07-05,05-Jul-2025
+DEF00500,PM06_service_tickets,TKT001759,opened_on,inconsistent_date_format,2025-01-25,25/01/2025
+DEF00501,PM06_service_tickets,TKT000712,opened_on,inconsistent_date_format,2025-07-06,06/07/2025
+DEF00502,PM06_service_tickets,TKT001770,opened_on,inconsistent_date_format,2025-09-25,25/09/2025
+DEF00503,PM06_service_tickets,TKT001551,opened_on,inconsistent_date_format,2024-10-13,13-Oct-2024
+DEF00504,PM06_service_tickets,TKT002089,opened_on,inconsistent_date_format,2025-10-26,26-Oct-2025
+DEF00505,PM06_service_tickets,TKT000331,opened_on,inconsistent_date_format,2024-01-24,24-Jan-2024
+DEF00506,PM06_service_tickets,TKT001171,opened_on,inconsistent_date_format,2025-12-24,24-Dec-2025
+DEF00507,PM06_service_tickets,TKT000441,opened_on,inconsistent_date_format,2025-06-11,11/06/2025
+DEF00508,PM06_service_tickets,TKT000302,opened_on,inconsistent_date_format,2024-12-08,08/12/2024
+DEF00509,PM06_service_tickets,TKT000692,opened_on,inconsistent_date_format,2025-11-08,08-Nov-2025
+DEF00510,PM06_service_tickets,TKT000408,opened_on,inconsistent_date_format,2024-11-17,17-Nov-2024
+DEF00511,PM06_service_tickets,TKT000571,opened_on,inconsistent_date_format,2025-09-29,29-Sep-2025
+DEF00512,PM06_service_tickets,TKT001330,opened_on,inconsistent_date_format,2025-10-25,25-Oct-2025
+DEF00513,PM06_service_tickets,TKT001473,opened_on,inconsistent_date_format,2025-03-13,13-Mar-2025
+DEF00514,PM06_service_tickets,TKT000492,opened_on,inconsistent_date_format,2025-08-03,03/08/2025
+DEF00515,PM06_service_tickets,TKT002080,opened_on,inconsistent_date_format,2025-11-09,09-Nov-2025
+DEF00516,PM06_service_tickets,TKT000501,opened_on,inconsistent_date_format,2025-12-20,20/12/2025
+DEF00517,PM06_service_tickets,TKT000281,opened_on,inconsistent_date_format,2025-07-11,11/07/2025
+DEF00518,PM06_service_tickets,TKT001099,opened_on,inconsistent_date_format,2025-07-29,29-Jul-2025
+DEF00519,PM06_service_tickets,TKT001764,opened_on,inconsistent_date_format,2025-09-25,25-Sep-2025
+DEF00520,PM06_service_tickets,TKT000333,opened_on,inconsistent_date_format,2023-09-04,04-Sep-2023
+DEF00521,PM06_service_tickets,TKT000873,opened_on,inconsistent_date_format,2025-10-23,23/10/2025
+DEF00522,PM06_service_tickets,TKT000326,opened_on,inconsistent_date_format,2024-12-08,08/12/2024
+DEF00523,PM06_service_tickets,TKT000287,opened_on,inconsistent_date_format,2024-11-02,02/11/2024
+DEF00524,PM06_service_tickets,TKT000703,opened_on,inconsistent_date_format,2024-03-30,30-Mar-2024
+DEF00525,PM06_service_tickets,TKT000964,opened_on,inconsistent_date_format,2024-05-25,25-May-2024
+DEF00526,PM06_service_tickets,TKT000268,opened_on,inconsistent_date_format,2024-10-12,12/10/2024
+DEF00527,PM06_service_tickets,TKT000987,opened_on,inconsistent_date_format,2025-02-16,16-Feb-2025
+DEF00528,PM06_service_tickets,TKT000967,opened_on,inconsistent_date_format,2025-01-21,21/01/2025
+DEF00529,PM06_service_tickets,TKT001746,opened_on,inconsistent_date_format,2025-05-20,20/05/2025
+DEF00530,PM06_service_tickets,TKT001270,opened_on,inconsistent_date_format,2024-12-22,22-Dec-2024
+DEF00531,PM06_service_tickets,TKT001613,opened_on,inconsistent_date_format,2025-10-24,24/10/2025
+DEF00532,PM06_service_tickets,TKT000865,opened_on,inconsistent_date_format,2025-07-04,04/07/2025
+DEF00533,PM06_service_tickets,TKT000832,opened_on,inconsistent_date_format,2025-01-12,12/01/2025
+DEF00534,PM06_service_tickets,TKT001625,opened_on,inconsistent_date_format,2025-11-20,20-Nov-2025
+DEF00535,PM06_service_tickets,TKT000026,opened_on,inconsistent_date_format,2025-01-31,31-Jan-2025
+DEF00536,PM06_service_tickets,TKT001884,opened_on,inconsistent_date_format,2025-11-04,04-Nov-2025
+DEF00537,PM06_service_tickets,TKT001644,opened_on,inconsistent_date_format,2025-02-14,14-Feb-2025
+DEF00538,PM06_service_tickets,TKT000723,opened_on,inconsistent_date_format,2025-09-05,05/09/2025
+DEF00539,PM06_service_tickets,TKT000141,opened_on,inconsistent_date_format,2023-06-01,01/06/2023
+DEF00540,PM06_service_tickets,TKT000915,opened_on,inconsistent_date_format,2025-12-16,16-Dec-2025
+DEF00541,PM06_service_tickets,TKT000106,opened_on,inconsistent_date_format,2024-07-23,23-Jul-2024
+DEF00542,PM06_service_tickets,TKT001185,opened_on,inconsistent_date_format,2024-10-14,14/10/2024
+DEF00543,PM06_service_tickets,TKT000528,opened_on,inconsistent_date_format,2024-01-10,10/01/2024
+DEF00544,PM06_service_tickets,TKT002040,opened_on,inconsistent_date_format,2025-10-24,24-Oct-2025
+DEF00545,PM06_service_tickets,TKT000264,opened_on,inconsistent_date_format,2023-10-13,13-Oct-2023
+DEF00546,PM06_service_tickets,TKT001958,opened_on,inconsistent_date_format,2025-06-10,10/06/2025
+DEF00547,PM06_service_tickets,TKT001960,opened_on,inconsistent_date_format,2025-10-20,20-Oct-2025
+DEF00548,PM06_service_tickets,TKT000215,opened_on,inconsistent_date_format,2023-12-17,17-Dec-2023
+DEF00549,PM06_service_tickets,TKT001922,opened_on,inconsistent_date_format,2025-06-17,17/06/2025
+DEF00550,PM06_service_tickets,TKT001408,opened_on,inconsistent_date_format,2024-11-20,20-Nov-2024
+DEF00551,PM06_service_tickets,TKT000984,opened_on,inconsistent_date_format,2025-11-03,03-Nov-2025
+DEF00552,PM06_service_tickets,TKT001096,opened_on,inconsistent_date_format,2024-04-17,17/04/2024
+DEF00553,PM06_service_tickets,TKT000332,opened_on,inconsistent_date_format,2025-01-02,02/01/2025
+DEF00554,PM06_service_tickets,TKT000800,opened_on,inconsistent_date_format,2025-01-10,10/01/2025
+DEF00555,PM06_service_tickets,TKT000395,opened_on,inconsistent_date_format,2025-07-24,24-Jul-2025
+DEF00556,PM06_service_tickets,TKT001193,opened_on,inconsistent_date_format,2025-02-14,14-Feb-2025
+DEF00557,PM06_service_tickets,TKT000942,opened_on,inconsistent_date_format,2025-02-24,24-Feb-2025
+DEF00558,PM06_service_tickets,TKT000069,opened_on,inconsistent_date_format,2024-02-15,15-Feb-2024
+DEF00559,PM06_service_tickets,TKT001954,opened_on,inconsistent_date_format,2025-08-01,01/08/2025
+DEF00560,PM06_service_tickets,TKT000637,opened_on,inconsistent_date_format,2024-11-12,12-Nov-2024
+DEF00561,PM06_service_tickets,TKT000902,opened_on,inconsistent_date_format,2024-11-22,22/11/2024
+DEF00562,PM06_service_tickets,TKT001495,opened_on,inconsistent_date_format,2025-06-29,29-Jun-2025
+DEF00563,PM06_service_tickets,TKT001563,opened_on,inconsistent_date_format,2025-07-01,01/07/2025
+DEF00564,PM06_service_tickets,TKT001754,opened_on,inconsistent_date_format,2024-12-09,09/12/2024
+DEF00565,PM06_service_tickets,TKT001511,opened_on,inconsistent_date_format,2024-09-18,18-Sep-2024
+DEF00566,PM06_service_tickets,TKT000194,opened_on,inconsistent_date_format,2023-11-30,30-Nov-2023
+DEF00567,PM06_service_tickets,TKT000621,opened_on,inconsistent_date_format,2024-12-11,11/12/2024
+DEF00568,PM06_service_tickets,TKT001917,opened_on,inconsistent_date_format,2025-12-30,30/12/2025
+DEF00569,PM06_service_tickets,TKT000968,opened_on,inconsistent_date_format,2025-01-03,03-Jan-2025
+DEF00570,PM06_service_tickets,TKT001304,opened_on,inconsistent_date_format,2025-02-02,02/02/2025
+DEF00571,PM06_service_tickets,TKT001822,opened_on,inconsistent_date_format,2024-12-11,11/12/2024
+DEF00572,PM06_service_tickets,TKT001716,opened_on,inconsistent_date_format,2025-02-12,12/02/2025
+DEF00573,PM06_service_tickets,TKT001429,opened_on,inconsistent_date_format,2024-06-18,18-Jun-2024
+DEF00574,PM06_service_tickets,TKT001639,opened_on,inconsistent_date_format,2025-01-13,13/01/2025
+DEF00575,PM06_service_tickets,TKT001214,opened_on,inconsistent_date_format,2024-04-30,30-Apr-2024
+DEF00576,PM06_service_tickets,TKT001235,opened_on,inconsistent_date_format,2025-03-07,07/03/2025
+DEF00577,PM06_service_tickets,TKT001931,opened_on,inconsistent_date_format,2025-06-09,09-Jun-2025
+DEF00578,PM06_service_tickets,TKT000825,opened_on,inconsistent_date_format,2025-04-23,23/04/2025
+DEF00579,PM06_service_tickets,TKT000521,opened_on,inconsistent_date_format,2024-10-25,25-Oct-2024
+DEF00580,PM06_service_tickets,TKT000099,opened_on,inconsistent_date_format,2024-07-11,11-Jul-2024
+DEF00581,PM06_service_tickets,TKT001191,opened_on,inconsistent_date_format,2025-11-13,13/11/2025
+DEF00582,PM06_service_tickets,TKT000458,opened_on,inconsistent_date_format,2025-08-28,28/08/2025
+DEF00583,PM06_service_tickets,TKT000619,opened_on,inconsistent_date_format,2023-12-08,08-Dec-2023
+DEF00584,PM06_service_tickets,TKT000815,opened_on,inconsistent_date_format,2023-10-15,15/10/2023
+DEF00585,PM06_service_tickets,TKT000826,opened_on,inconsistent_date_format,2025-12-02,02-Dec-2025
+DEF00586,PM06_service_tickets,TKT000734,opened_on,inconsistent_date_format,2024-10-06,06/10/2024
+DEF00587,PM06_service_tickets,TKT001733,opened_on,inconsistent_date_format,2025-06-04,04-Jun-2025
+DEF00588,PM06_service_tickets,TKT001574,opened_on,inconsistent_date_format,2024-11-04,04/11/2024
+DEF00589,PM06_service_tickets,TKT001022,opened_on,inconsistent_date_format,2024-02-18,18-Feb-2024
+DEF00590,PM06_service_tickets,TKT000574,opened_on,inconsistent_date_format,2025-01-22,22-Jan-2025
+DEF00591,PM06_service_tickets,TKT001543,opened_on,inconsistent_date_format,2025-02-01,01/02/2025
+DEF00592,PM06_service_tickets,TKT001782,opened_on,inconsistent_date_format,2025-01-07,07-Jan-2025
+DEF00593,PM06_service_tickets,TKT000879,opened_on,inconsistent_date_format,2025-02-06,06-Feb-2025
+DEF00594,PM06_service_tickets,TKT001281,opened_on,inconsistent_date_format,2025-01-25,25/01/2025
+DEF00595,PM06_service_tickets,TKT000273,opened_on,inconsistent_date_format,2024-11-21,21/11/2024
+DEF00596,PM06_service_tickets,TKT001475,opened_on,inconsistent_date_format,2025-06-14,14/06/2025
+DEF00597,PM06_service_tickets,TKT001704,opened_on,inconsistent_date_format,2024-09-04,04/09/2024
+DEF00598,PM06_service_tickets,TKT001539,opened_on,inconsistent_date_format,2025-08-04,04-Aug-2025
+DEF00599,PM06_service_tickets,TKT000776,opened_on,inconsistent_date_format,2023-11-05,05/11/2023
+DEF00600,PM06_service_tickets,TKT000356,closed_on,inconsistent_date_format,2025-02-13,13-Feb-2025
+DEF00601,PM06_service_tickets,TKT000024,closed_on,inconsistent_date_format,2023-07-05,05-Jul-2023
+DEF00602,PM06_service_tickets,TKT000755,closed_on,inconsistent_date_format,2025-11-30,30/11/2025
+DEF00603,PM06_service_tickets,TKT001829,closed_on,inconsistent_date_format,2025-05-18,18-May-2025
+DEF00604,PM06_service_tickets,TKT001966,closed_on,inconsistent_date_format,2025-09-30,30/09/2025
+DEF00605,PM06_service_tickets,TKT000259,closed_on,inconsistent_date_format,2024-10-11,11-Oct-2024
+DEF00606,PM06_service_tickets,TKT000813,closed_on,inconsistent_date_format,2025-02-25,25-Feb-2025
+DEF00607,PM06_service_tickets,TKT000446,closed_on,inconsistent_date_format,2023-09-01,01-Sep-2023
+DEF00608,PM06_service_tickets,TKT001614,closed_on,inconsistent_date_format,2025-08-08,08-Aug-2025
+DEF00609,PM06_service_tickets,TKT001328,closed_on,inconsistent_date_format,2025-12-29,29-Dec-2025
+DEF00610,PM06_service_tickets,TKT001755,closed_on,inconsistent_date_format,2025-04-25,25/04/2025
+DEF00611,PM06_service_tickets,TKT002096,closed_on,inconsistent_date_format,2025-12-11,11-Dec-2025
+DEF00612,PM06_service_tickets,TKT000234,closed_on,inconsistent_date_format,2024-08-10,10/08/2024
+DEF00613,PM06_service_tickets,TKT001413,closed_on,inconsistent_date_format,2025-01-03,03/01/2025
+DEF00614,PM06_service_tickets,TKT001690,closed_on,inconsistent_date_format,2025-05-08,08/05/2025
+DEF00615,PM06_service_tickets,TKT000181,closed_on,inconsistent_date_format,2025-04-12,12-Apr-2025
+DEF00616,PM06_service_tickets,TKT001895,closed_on,inconsistent_date_format,2025-08-22,22-Aug-2025
+DEF00617,PM06_service_tickets,TKT000370,closed_on,inconsistent_date_format,2023-06-22,22-Jun-2023
+DEF00618,PM06_service_tickets,TKT001277,closed_on,inconsistent_date_format,2024-12-14,14/12/2024
+DEF00619,PM06_service_tickets,TKT001867,closed_on,inconsistent_date_format,2025-05-21,21/05/2025
+DEF00620,PM06_service_tickets,TKT000872,closed_on,inconsistent_date_format,2025-10-15,15/10/2025
+DEF00621,PM06_service_tickets,TKT001152,closed_on,inconsistent_date_format,2024-11-27,27-Nov-2024
+DEF00622,PM06_service_tickets,TKT001249,closed_on,inconsistent_date_format,2025-06-18,18-Jun-2025
+DEF00623,PM06_service_tickets,TKT000404,closed_on,inconsistent_date_format,2024-04-04,04-Apr-2024
+DEF00624,PM06_service_tickets,TKT000861,closed_on,inconsistent_date_format,2024-09-22,22-Sep-2024
+DEF00625,PM06_service_tickets,TKT001843,closed_on,inconsistent_date_format,2025-04-15,15-Apr-2025
+DEF00626,PM06_service_tickets,TKT000980,closed_on,inconsistent_date_format,2024-06-29,29/06/2024
+DEF00627,PM06_service_tickets,TKT000130,closed_on,inconsistent_date_format,2024-10-03,03/10/2024
+DEF00628,PM06_service_tickets,TKT000593,closed_on,inconsistent_date_format,2025-01-09,09/01/2025
+DEF00629,PM06_service_tickets,TKT001188,closed_on,inconsistent_date_format,2024-02-11,11-Feb-2024
+DEF00630,PM06_service_tickets,TKT001287,closed_on,inconsistent_date_format,2025-12-26,26-Dec-2025
+DEF00631,PM06_service_tickets,TKT001908,closed_on,inconsistent_date_format,2025-09-02,02/09/2025
+DEF00632,PM06_service_tickets,TKT001763,closed_on,inconsistent_date_format,2025-05-23,23/05/2025
+DEF00633,PM06_service_tickets,TKT001922,closed_on,inconsistent_date_format,2025-06-17,17/06/2025
+DEF00634,PM06_service_tickets,TKT000904,closed_on,inconsistent_date_format,2024-04-26,26-Apr-2024
+DEF00635,PM06_service_tickets,TKT001437,closed_on,inconsistent_date_format,2024-08-31,31-Aug-2024
+DEF00636,PM06_service_tickets,TKT001478,closed_on,inconsistent_date_format,2024-08-20,20-Aug-2024
+DEF00637,PM06_service_tickets,TKT001620,closed_on,inconsistent_date_format,2025-12-28,28/12/2025
+DEF00638,PM06_service_tickets,TKT000959,closed_on,inconsistent_date_format,2025-09-01,01/09/2025
+DEF00639,PM06_service_tickets,TKT001941,closed_on,inconsistent_date_format,2025-07-05,05-Jul-2025
+DEF00640,PM06_service_tickets,TKT000695,closed_on,inconsistent_date_format,2024-07-28,28-Jul-2024
+DEF00641,PM06_service_tickets,TKT000009,closed_on,inconsistent_date_format,2025-06-30,30-Jun-2025
+DEF00642,PM06_service_tickets,TKT001742,closed_on,inconsistent_date_format,2024-10-19,19/10/2024
+DEF00643,PM06_service_tickets,TKT000987,closed_on,inconsistent_date_format,2025-02-16,16-Feb-2025
+DEF00644,PM06_service_tickets,TKT001702,closed_on,inconsistent_date_format,2025-03-21,21/03/2025
+DEF00645,PM06_service_tickets,TKT000866,closed_on,inconsistent_date_format,2024-06-16,16-Jun-2024
+DEF00646,PM06_service_tickets,TKT001130,closed_on,inconsistent_date_format,2025-10-08,08/10/2025
+DEF00647,PM06_service_tickets,TKT001154,closed_on,inconsistent_date_format,2024-08-11,11/08/2024
+DEF00648,PM06_service_tickets,TKT000510,closed_on,inconsistent_date_format,2025-10-04,04-Oct-2025
+DEF00649,PM06_service_tickets,TKT001774,closed_on,inconsistent_date_format,2024-11-02,02/11/2024
+DEF00650,PM06_service_tickets,TKT001931,closed_on,inconsistent_date_format,2025-06-09,09-Jun-2025
+DEF00651,PM06_service_tickets,TKT000274,closed_on,inconsistent_date_format,2023-11-08,08-Nov-2023
+DEF00652,PM06_service_tickets,TKT000902,closed_on,inconsistent_date_format,2024-11-23,23-Nov-2024
+DEF00653,PM06_service_tickets,TKT000626,closed_on,inconsistent_date_format,2025-04-25,25/04/2025
+DEF00654,PM06_service_tickets,TKT001762,closed_on,inconsistent_date_format,2024-12-06,06-Dec-2024
+DEF00655,PM06_service_tickets,TKT000586,closed_on,inconsistent_date_format,2024-08-23,23/08/2024
+DEF00656,PM06_service_tickets,TKT001610,closed_on,inconsistent_date_format,2025-12-15,15-Dec-2025
+DEF00657,PM06_service_tickets,TKT001512,closed_on,inconsistent_date_format,2024-12-24,24-Dec-2024
+DEF00658,PM06_service_tickets,TKT000255,closed_on,inconsistent_date_format,2024-01-18,18/01/2024
+DEF00659,PM06_service_tickets,TKT000637,closed_on,inconsistent_date_format,2024-11-12,12/11/2024
+DEF00660,PM06_service_tickets,TKT000123,closed_on,inconsistent_date_format,2024-03-11,11-Mar-2024
+DEF00661,PM06_service_tickets,TKT000549,closed_on,inconsistent_date_format,2025-08-23,23/08/2025
+DEF00662,PM06_service_tickets,TKT001110,closed_on,inconsistent_date_format,2025-02-24,24/02/2025
+DEF00663,PM06_service_tickets,TKT000061,closed_on,inconsistent_date_format,2024-10-24,24/10/2024
+DEF00664,PM06_service_tickets,TKT001915,closed_on,inconsistent_date_format,2025-07-07,07/07/2025
+DEF00665,PM06_service_tickets,TKT000100,closed_on,inconsistent_date_format,2023-08-03,03/08/2023
+DEF00666,PM06_service_tickets,TKT001877,closed_on,inconsistent_date_format,2025-06-07,07-Jun-2025
+DEF00667,PM06_service_tickets,TKT001699,closed_on,inconsistent_date_format,2024-08-26,26-Aug-2024
+DEF00668,PM06_service_tickets,TKT001187,closed_on,inconsistent_date_format,2025-07-27,27-Jul-2025
+DEF00669,PM06_service_tickets,TKT001954,closed_on,inconsistent_date_format,2025-08-01,01/08/2025
+DEF00670,PM06_service_tickets,TKT001331,closed_on,inconsistent_date_format,2024-08-01,01/08/2024
+DEF00671,PM06_service_tickets,TKT000272,closed_on,inconsistent_date_format,2023-09-27,27/09/2023
+DEF00672,PM06_service_tickets,TKT001043,closed_on,inconsistent_date_format,2024-11-05,05-Nov-2024
+DEF00673,PM06_service_tickets,TKT000507,closed_on,inconsistent_date_format,2024-06-20,20/06/2024
+DEF00674,PM06_service_tickets,TKT000845,closed_on,inconsistent_date_format,2024-03-19,19-Mar-2024
+DEF00675,PM06_service_tickets,TKT001969,closed_on,inconsistent_date_format,2025-10-22,22-Oct-2025
+DEF00676,PM06_service_tickets,TKT001129,closed_on,inconsistent_date_format,2024-06-25,25/06/2024
+DEF00677,PM06_service_tickets,TKT001240,closed_on,inconsistent_date_format,2024-06-24,24/06/2024
+DEF00678,PM06_service_tickets,TKT000032,closed_on,inconsistent_date_format,2025-09-09,09-Sep-2025
+DEF00679,PM06_service_tickets,TKT000950,closed_on,inconsistent_date_format,2024-06-29,29/06/2024
+DEF00680,PM06_service_tickets,TKT001219,closed_on,inconsistent_date_format,2025-01-30,30-Jan-2025
+DEF00681,PM06_service_tickets,TKT002056,closed_on,inconsistent_date_format,2025-11-20,20/11/2025
+DEF00682,PM06_service_tickets,TKT000215,closed_on,inconsistent_date_format,2023-12-18,18/12/2023
+DEF00683,PM06_service_tickets,TKT000284,closed_on,inconsistent_date_format,2024-05-20,20/05/2024
+DEF00684,PM06_service_tickets,TKT001182,closed_on,inconsistent_date_format,2025-07-11,11-Jul-2025
+DEF00685,PM06_service_tickets,TKT000337,closed_on,inconsistent_date_format,2025-09-09,09/09/2025
+DEF00686,PM06_service_tickets,TKT000288,closed_on,inconsistent_date_format,2024-03-05,05-Mar-2024
+DEF00687,PM06_service_tickets,TKT000406,closed_on,inconsistent_date_format,2025-06-23,23-Jun-2025
+DEF00688,PM06_service_tickets,TKT000027,closed_on,inconsistent_date_format,2024-05-04,04-May-2024
+DEF00689,PM06_service_tickets,TKT000752,closed_on,inconsistent_date_format,2025-04-05,05/04/2025
+DEF00690,PM06_service_tickets,TKT001813,closed_on,inconsistent_date_format,2025-04-18,18/04/2025
+DEF00691,PM06_service_tickets,TKT000228,closed_on,inconsistent_date_format,2023-10-07,07/10/2023
+DEF00692,PM06_service_tickets,TKT000679,closed_on,inconsistent_date_format,2024-12-03,03-Dec-2024
+DEF00693,PM06_service_tickets,TKT001995,closed_on,inconsistent_date_format,2025-11-14,14-Nov-2025
+DEF00694,PM06_service_tickets,TKT000891,closed_on,inconsistent_date_format,2025-06-06,06/06/2025
+DEF00695,PM06_service_tickets,TKT001414,closed_on,inconsistent_date_format,2024-07-28,28-Jul-2024
+DEF00696,PM06_service_tickets,TKT000164,closed_on,inconsistent_date_format,2025-11-19,19-Nov-2025
+DEF00697,PM06_service_tickets,TKT001260,closed_on,inconsistent_date_format,2025-04-24,24-Apr-2025
+DEF00698,PM06_service_tickets,TKT001264,closed_on,inconsistent_date_format,2024-10-29,29-Oct-2024
+DEF00699,PM06_service_tickets,TKT000876,closed_on,inconsistent_date_format,2024-08-14,14-Aug-2024
+DEF00700,PM06_service_tickets,TKT000641,closed_on,inconsistent_date_format,2025-10-04,04-Oct-2025
+DEF00701,PM06_service_tickets,TKT001459,closed_on,inconsistent_date_format,2025-10-26,26/10/2025
+DEF00702,PM06_service_tickets,TKT000548,closed_on,inconsistent_date_format,2024-02-20,20/02/2024
+DEF00703,PM06_service_tickets,TKT000290,closed_on,inconsistent_date_format,2025-07-17,17-Jul-2025
+DEF00704,PM06_service_tickets,TKT000536,closed_on,inconsistent_date_format,2025-08-03,03/08/2025
+DEF00705,PM06_service_tickets,TKT001392,closed_on,inconsistent_date_format,2024-06-23,23/06/2024
+DEF00706,PM06_service_tickets,TKT001572,closed_on,inconsistent_date_format,2025-09-30,30-Sep-2025
+DEF00707,PM06_service_tickets,TKT000420,closed_on,inconsistent_date_format,2025-08-25,25-Aug-2025
+DEF00708,PM06_service_tickets,TKT002095,closed_on,inconsistent_date_format,2025-12-18,18-Dec-2025
+DEF00709,PM06_service_tickets,TKT001142,closed_on,inconsistent_date_format,2025-07-15,15-Jul-2025
+DEF00710,PM06_service_tickets,TKT001047,closed_on,inconsistent_date_format,2025-01-30,30/01/2025
+DEF00711,PM06_service_tickets,TKT000868,closed_on,inconsistent_date_format,2025-11-01,01-Nov-2025
+DEF00712,PM06_service_tickets,TKT001683,closed_on,inconsistent_date_format,2024-12-31,31-Dec-2024
+DEF00713,PM06_service_tickets,TKT001589,closed_on,inconsistent_date_format,2025-09-30,30/09/2025
+DEF00714,PM06_service_tickets,TKT002055,closed_on,inconsistent_date_format,2025-09-26,26/09/2025
+DEF00715,PM06_service_tickets,TKT001048,closed_on,inconsistent_date_format,2024-11-27,27/11/2024
+DEF00716,PM06_service_tickets,TKT001856,closed_on,inconsistent_date_format,2025-11-28,28-Nov-2025
+DEF00717,PM06_service_tickets,TKT000196,closed_on,inconsistent_date_format,2025-11-17,17/11/2025
+DEF00718,PM06_service_tickets,TKT000336,closed_on,inconsistent_date_format,2025-07-12,12/07/2025
+DEF00719,PM06_service_tickets,TKT000578,closed_on,inconsistent_date_format,2025-06-29,29-Jun-2025
+DEF00720,PM06_service_tickets,TKT000818,closed_on,inconsistent_date_format,2024-05-30,30-May-2024
+DEF00721,PM06_service_tickets,TKT000672,closed_on,inconsistent_date_format,2024-05-12,12-May-2024
+DEF00722,PM06_service_tickets,TKT000384,closed_on,inconsistent_date_format,2024-02-24,24-Feb-2024
+DEF00723,PM06_service_tickets,TKT001359,closed_on,inconsistent_date_format,2025-09-15,15/09/2025
+DEF00724,PM06_service_tickets,TKT000667,closed_on,inconsistent_date_format,2023-09-20,20/09/2023
+DEF00725,PM06_service_tickets,TKT001240,fault_category,whitespace,Mechanical, Mechanical  
+DEF00726,PM06_service_tickets,TKT001858,fault_category,whitespace,Sensor, Sensor  
+DEF00727,PM06_service_tickets,TKT000721,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00728,PM06_service_tickets,TKT001574,fault_category,whitespace,Mechanical, Mechanical  
+DEF00729,PM06_service_tickets,TKT001756,fault_category,whitespace,Sensor, Sensor  
+DEF00730,PM06_service_tickets,TKT001115,fault_category,whitespace,Sensor, Sensor  
+DEF00731,PM06_service_tickets,TKT000835,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00732,PM06_service_tickets,TKT000102,fault_category,whitespace,Software, Software  
+DEF00733,PM06_service_tickets,TKT000238,fault_category,whitespace,Electrical, Electrical  
+DEF00734,PM06_service_tickets,TKT001082,fault_category,whitespace,Software, Software  
+DEF00735,PM06_service_tickets,TKT001844,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00736,PM06_service_tickets,TKT000505,fault_category,whitespace,Mechanical, Mechanical  
+DEF00737,PM06_service_tickets,TKT001996,fault_category,whitespace,Electrical, Electrical  
+DEF00738,PM06_service_tickets,TKT000913,fault_category,whitespace,Electrical, Electrical  
+DEF00739,PM06_service_tickets,TKT001265,fault_category,whitespace,Software, Software  
+DEF00740,PM06_service_tickets,TKT000760,fault_category,whitespace,Sensor, Sensor  
+DEF00741,PM06_service_tickets,TKT000250,fault_category,whitespace,Software, Software  
+DEF00742,PM06_service_tickets,TKT001027,fault_category,whitespace,Sensor, Sensor  
+DEF00743,PM06_service_tickets,TKT000310,fault_category,whitespace,Sensor, Sensor  
+DEF00744,PM06_service_tickets,TKT000920,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00745,PM06_service_tickets,TKT001795,fault_category,whitespace,Software, Software  
+DEF00746,PM06_service_tickets,TKT000612,fault_category,whitespace,Electrical, Electrical  
+DEF00747,PM06_service_tickets,TKT001458,fault_category,whitespace,Sensor, Sensor  
+DEF00748,PM06_service_tickets,TKT000479,fault_category,whitespace,Mechanical, Mechanical  
+DEF00749,PM06_service_tickets,TKT001561,fault_category,whitespace,Mechanical, Mechanical  
+DEF00750,PM06_service_tickets,TKT001734,fault_category,whitespace,Mechanical, Mechanical  
+DEF00751,PM06_service_tickets,TKT001915,fault_category,whitespace,Sensor, Sensor  
+DEF00752,PM06_service_tickets,TKT000813,fault_category,whitespace,Mechanical, Mechanical  
+DEF00753,PM06_service_tickets,TKT001776,fault_category,whitespace,Sensor, Sensor  
+DEF00754,PM06_service_tickets,TKT000360,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00755,PM06_service_tickets,TKT001245,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00756,PM06_service_tickets,TKT001590,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00757,PM06_service_tickets,TKT001299,fault_category,whitespace,Electrical, Electrical  
+DEF00758,PM06_service_tickets,TKT000363,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00759,PM06_service_tickets,TKT001451,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00760,PM06_service_tickets,TKT000849,fault_category,whitespace,Software, Software  
+DEF00761,PM06_service_tickets,TKT000998,fault_category,whitespace,Mechanical, Mechanical  
+DEF00762,PM06_service_tickets,TKT000648,fault_category,whitespace,Sensor, Sensor  
+DEF00763,PM06_service_tickets,TKT000762,fault_category,whitespace,Software, Software  
+DEF00764,PM06_service_tickets,TKT002026,fault_category,whitespace,Mechanical, Mechanical  
+DEF00765,PM06_service_tickets,TKT000755,fault_category,whitespace,Sensor, Sensor  
+DEF00766,PM06_service_tickets,TKT001012,fault_category,whitespace,Mechanical, Mechanical  
+DEF00767,PM06_service_tickets,TKT001482,fault_category,whitespace,Software, Software  
+DEF00768,PM06_service_tickets,TKT001326,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00769,PM06_service_tickets,TKT002045,fault_category,whitespace,Electrical, Electrical  
+DEF00770,PM06_service_tickets,TKT001467,fault_category,whitespace,Sensor, Sensor  
+DEF00771,PM06_service_tickets,TKT000902,fault_category,whitespace,Software, Software  
+DEF00772,PM06_service_tickets,TKT000948,fault_category,whitespace,Sensor, Sensor  
+DEF00773,PM06_service_tickets,TKT000925,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00774,PM06_service_tickets,TKT001399,fault_category,whitespace,Mechanical, Mechanical  
+DEF00775,PM06_service_tickets,TKT001502,fault_category,whitespace,Electrical, Electrical  
+DEF00776,PM06_service_tickets,TKT002000,fault_category,whitespace,Electrical, Electrical  
+DEF00777,PM06_service_tickets,TKT000711,fault_category,whitespace,Electrical, Electrical  
+DEF00778,PM06_service_tickets,TKT001078,fault_category,whitespace,Electrical, Electrical  
+DEF00779,PM06_service_tickets,TKT000586,fault_category,whitespace,Mechanical, Mechanical  
+DEF00780,PM06_service_tickets,TKT000222,fault_category,whitespace,Electrical, Electrical  
+DEF00781,PM06_service_tickets,TKT000858,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00782,PM06_service_tickets,TKT000035,fault_category,whitespace,Electrical, Electrical  
+DEF00783,PM06_service_tickets,TKT000394,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00784,PM06_service_tickets,TKT001071,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00785,PM06_service_tickets,TKT000349,fault_category,whitespace,Software, Software  
+DEF00786,PM06_service_tickets,TKT000094,fault_category,whitespace,Software, Software  
+DEF00787,PM06_service_tickets,TKT001774,fault_category,whitespace,Software, Software  
+DEF00788,PM06_service_tickets,TKT001168,fault_category,whitespace,Electrical, Electrical  
+DEF00789,PM06_service_tickets,TKT001506,fault_category,whitespace,Electrical, Electrical  
+DEF00790,PM06_service_tickets,TKT000851,fault_category,whitespace,Electrical, Electrical  
+DEF00791,PM06_service_tickets,TKT000613,fault_category,whitespace,Electrical, Electrical  
+DEF00792,PM06_service_tickets,TKT001675,fault_category,whitespace,Software, Software  
+DEF00793,PM06_service_tickets,TKT001015,fault_category,whitespace,Electrical, Electrical  
+DEF00794,PM06_service_tickets,TKT000155,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00795,PM06_service_tickets,TKT000866,fault_category,whitespace,Electrical, Electrical  
+DEF00796,PM06_service_tickets,TKT001004,fault_category,whitespace,Software, Software  
+DEF00797,PM06_service_tickets,TKT001751,fault_category,whitespace,Electrical, Electrical  
+DEF00798,PM06_service_tickets,TKT001817,fault_category,whitespace,Electrical, Electrical  
+DEF00799,PM06_service_tickets,TKT001593,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00800,PM06_service_tickets,TKT001657,fault_category,whitespace,Electrical, Electrical  
+DEF00801,PM06_service_tickets,TKT001234,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00802,PM06_service_tickets,TKT001483,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00803,PM06_service_tickets,TKT001378,fault_category,whitespace,Sensor, Sensor  
+DEF00804,PM06_service_tickets,TKT001878,fault_category,whitespace,Electrical, Electrical  
+DEF00805,PM06_service_tickets,TKT000337,fault_category,whitespace,Sensor, Sensor  
+DEF00806,PM06_service_tickets,TKT001596,fault_category,whitespace,Software, Software  
+DEF00807,PM06_service_tickets,TKT000375,fault_category,whitespace,Electrical, Electrical  
+DEF00808,PM06_service_tickets,TKT002093,fault_category,whitespace,Mechanical, Mechanical  
+DEF00809,PM06_service_tickets,TKT001269,fault_category,whitespace,Software, Software  
+DEF00810,PM06_service_tickets,TKT000254,fault_category,whitespace,Sensor, Sensor  
+DEF00811,PM06_service_tickets,TKT001548,fault_category,whitespace,Electrical, Electrical  
+DEF00812,PM06_service_tickets,TKT000494,fault_category,whitespace,Sensor, Sensor  
+DEF00813,PM06_service_tickets,TKT002030,fault_category,whitespace,Software, Software  
+DEF00814,PM06_service_tickets,TKT001261,fault_category,whitespace,Electrical, Electrical  
+DEF00815,PM06_service_tickets,TKT001895,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00816,PM06_service_tickets,TKT000196,fault_category,whitespace,Mechanical, Mechanical  
+DEF00817,PM06_service_tickets,TKT000799,fault_category,whitespace,Electrical, Electrical  
+DEF00818,PM06_service_tickets,TKT001328,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00819,PM06_service_tickets,TKT001371,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00820,PM06_service_tickets,TKT000894,fault_category,whitespace,Sensor, Sensor  
+DEF00821,PM06_service_tickets,TKT001422,fault_category,whitespace,Mechanical, Mechanical  
+DEF00822,PM06_service_tickets,TKT001674,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00823,PM06_service_tickets,TKT001937,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00824,PM06_service_tickets,TKT001909,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00825,PM06_service_tickets,TKT000969,fault_category,whitespace,Software, Software  
+DEF00826,PM06_service_tickets,TKT001179,fault_category,whitespace,Software, Software  
+DEF00827,PM06_service_tickets,TKT000935,fault_category,whitespace,Wear & Tear, Wear & Tear  
+DEF00828,PM06_service_tickets,TKT001018,fault_category,whitespace,Sensor, Sensor  
+DEF00829,PM06_service_tickets,TKT001103,fault_category,whitespace,Electrical, Electrical  
+DEF00830,PM06_service_tickets,TKT001695,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00831,PM06_service_tickets,TKT001415,priority,inconsistent_naming_case,Low,LOW
+DEF00832,PM06_service_tickets,TKT000996,priority,inconsistent_naming_case,Low,LOW
+DEF00833,PM06_service_tickets,TKT001906,priority,inconsistent_naming_case,High,HIGH
+DEF00834,PM06_service_tickets,TKT000776,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00835,PM06_service_tickets,TKT001363,priority,inconsistent_naming_case,Low,low
+DEF00836,PM06_service_tickets,TKT000047,priority,inconsistent_naming_case,Low,low
+DEF00837,PM06_service_tickets,TKT001598,priority,inconsistent_naming_case,High,high
+DEF00838,PM06_service_tickets,TKT000888,priority,inconsistent_naming_case,Low,low
+DEF00839,PM06_service_tickets,TKT001189,priority,inconsistent_naming_case,High,HIGH
+DEF00840,PM06_service_tickets,TKT000288,priority,inconsistent_naming_case,Low,low
+DEF00841,PM06_service_tickets,TKT000213,priority,inconsistent_naming_case,Critical,CRITICAL
+DEF00842,PM06_service_tickets,TKT001338,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00843,PM06_service_tickets,TKT001804,priority,inconsistent_naming_case,Critical,critical
+DEF00844,PM06_service_tickets,TKT001334,priority,inconsistent_naming_case,High,HIGH
+DEF00845,PM06_service_tickets,TKT002013,priority,inconsistent_naming_case,High,HIGH
+DEF00846,PM06_service_tickets,TKT002061,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00847,PM06_service_tickets,TKT000692,priority,inconsistent_naming_case,Medium,medium
+DEF00848,PM06_service_tickets,TKT001867,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00849,PM06_service_tickets,TKT000771,priority,inconsistent_naming_case,High,HIGH
+DEF00850,PM06_service_tickets,TKT000603,priority,inconsistent_naming_case,Low,low
+DEF00851,PM06_service_tickets,TKT000902,priority,inconsistent_naming_case,Critical,CRITICAL
+DEF00852,PM06_service_tickets,TKT002096,priority,inconsistent_naming_case,Medium,medium
+DEF00853,PM06_service_tickets,TKT000582,priority,inconsistent_naming_case,High,HIGH
+DEF00854,PM06_service_tickets,TKT002073,priority,inconsistent_naming_case,Low,low
+DEF00855,PM06_service_tickets,TKT001968,priority,inconsistent_naming_case,Low,LOW
+DEF00856,PM06_service_tickets,TKT000016,priority,inconsistent_naming_case,Medium,medium
+DEF00857,PM06_service_tickets,TKT000490,priority,inconsistent_naming_case,Medium,medium
+DEF00858,PM06_service_tickets,TKT001963,priority,inconsistent_naming_case,Medium,medium
+DEF00859,PM06_service_tickets,TKT001572,priority,inconsistent_naming_case,Critical,CRITICAL
+DEF00860,PM06_service_tickets,TKT001806,priority,inconsistent_naming_case,Low,LOW
+DEF00861,PM06_service_tickets,TKT001691,priority,inconsistent_naming_case,Low,LOW
+DEF00862,PM06_service_tickets,TKT000592,priority,inconsistent_naming_case,High,HIGH
+DEF00863,PM06_service_tickets,TKT000759,priority,inconsistent_naming_case,Low,LOW
+DEF00864,PM06_service_tickets,TKT001457,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00865,PM06_service_tickets,TKT000276,priority,inconsistent_naming_case,Medium,medium
+DEF00866,PM06_service_tickets,TKT000240,priority,inconsistent_naming_case,Low,low
+DEF00867,PM06_service_tickets,TKT000649,priority,inconsistent_naming_case,Low,low
+DEF00868,PM06_service_tickets,TKT000561,priority,inconsistent_naming_case,High,high
+DEF00869,PM06_service_tickets,TKT000537,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00870,PM06_service_tickets,TKT001455,priority,inconsistent_naming_case,High,HIGH
+DEF00871,PM06_service_tickets,TKT001930,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00872,PM06_service_tickets,TKT000234,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00873,PM06_service_tickets,TKT000527,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00874,PM06_service_tickets,TKT000442,priority,inconsistent_naming_case,Low,low
+DEF00875,PM06_service_tickets,TKT000149,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00876,PM06_service_tickets,TKT000441,priority,inconsistent_naming_case,Critical,CRITICAL
+DEF00877,PM06_service_tickets,TKT001005,priority,inconsistent_naming_case,Low,LOW
+DEF00878,PM06_service_tickets,TKT001323,priority,inconsistent_naming_case,Low,low
+DEF00879,PM06_service_tickets,TKT001637,priority,inconsistent_naming_case,Low,low
+DEF00880,PM06_service_tickets,TKT000249,priority,inconsistent_naming_case,High,high
+DEF00881,PM06_service_tickets,TKT002021,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00882,PM06_service_tickets,TKT001463,priority,inconsistent_naming_case,Low,LOW
+DEF00883,PM06_service_tickets,TKT000742,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00884,PM06_service_tickets,TKT000594,priority,inconsistent_naming_case,High,HIGH
+DEF00885,PM06_service_tickets,TKT001618,priority,inconsistent_naming_case,Medium,medium
+DEF00886,PM06_service_tickets,TKT000428,priority,inconsistent_naming_case,High,high
+DEF00887,PM06_service_tickets,TKT002080,priority,inconsistent_naming_case,High,high
+DEF00888,PM06_service_tickets,TKT000419,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00889,PM06_service_tickets,TKT000548,priority,inconsistent_naming_case,High,HIGH
+DEF00890,PM06_service_tickets,TKT000400,priority,inconsistent_naming_case,Low,low
+DEF00891,PM06_service_tickets,TKT001958,priority,inconsistent_naming_case,Medium,medium
+DEF00892,PM06_service_tickets,TKT001536,priority,inconsistent_naming_case,Low,low
+DEF00893,PM06_service_tickets,TKT000722,priority,inconsistent_naming_case,Low,LOW
+DEF00894,PM06_service_tickets,TKT000217,priority,inconsistent_naming_case,Low,LOW
+DEF00895,PM06_service_tickets,TKT000716,priority,inconsistent_naming_case,Low,low
+DEF00896,PM06_service_tickets,TKT000929,priority,inconsistent_naming_case,Low,low
+DEF00897,PM06_service_tickets,TKT001385,priority,inconsistent_naming_case,High,HIGH
+DEF00898,PM06_service_tickets,TKT000002,priority,inconsistent_naming_case,Low,LOW
+DEF00899,PM06_service_tickets,TKT000430,priority,inconsistent_naming_case,High,HIGH
+DEF00900,PM06_service_tickets,TKT000473,priority,inconsistent_naming_case,Low,LOW
+DEF00901,PM06_service_tickets,TKT000825,priority,inconsistent_naming_case,Low,low
+DEF00902,PM06_service_tickets,TKT000498,priority,inconsistent_naming_case,Medium,medium
+DEF00903,PM06_service_tickets,TKT001298,priority,inconsistent_naming_case,Medium,medium
+DEF00904,PM06_service_tickets,TKT000752,priority,inconsistent_naming_case,Low,LOW
+DEF00905,PM06_service_tickets,TKT000735,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00906,PM06_service_tickets,TKT001355,priority,inconsistent_naming_case,Medium,medium
+DEF00907,PM06_service_tickets,TKT002039,priority,inconsistent_naming_case,High,high
+DEF00908,PM06_service_tickets,TKT001428,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00909,PM06_service_tickets,TKT000200,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00910,PM06_service_tickets,TKT001577,priority,inconsistent_naming_case,Medium,medium
+DEF00911,PM06_service_tickets,TKT000375,priority,inconsistent_naming_case,Medium,medium
+DEF00912,PM06_service_tickets,TKT001254,priority,inconsistent_naming_case,Low,LOW
+DEF00913,PM06_service_tickets,TKT000516,priority,inconsistent_naming_case,High,HIGH
+DEF00914,PM06_service_tickets,TKT000873,priority,inconsistent_naming_case,Medium,medium
+DEF00915,PM06_service_tickets,TKT000849,priority,inconsistent_naming_case,High,HIGH
+DEF00916,PM06_service_tickets,TKT002086,priority,inconsistent_naming_case,Low,low
+DEF00917,PM06_service_tickets,TKT000398,priority,inconsistent_naming_case,Medium,medium
+DEF00918,PM06_service_tickets,TKT001689,priority,inconsistent_naming_case,Low,LOW
+DEF00919,PM06_service_tickets,TKT000977,priority,inconsistent_naming_case,Low,LOW
+DEF00920,PM06_service_tickets,TKT001633,priority,inconsistent_naming_case,Low,LOW
+DEF00921,PM06_service_tickets,TKT002028,priority,inconsistent_naming_case,Low,LOW
+DEF00922,PM06_service_tickets,TKT000081,priority,inconsistent_naming_case,Critical,CRITICAL
+DEF00923,PM06_service_tickets,TKT001672,priority,inconsistent_naming_case,Low,LOW
+DEF00924,PM06_service_tickets,TKT001801,priority,inconsistent_naming_case,Medium,MEDIUM
+DEF00925,PM06_service_tickets,TKT000769,priority,inconsistent_naming_case,Low,LOW
+DEF00926,PM06_service_tickets,TKT002050,priority,inconsistent_naming_case,Low,low
+DEF00927,PM06_service_tickets,TKT000630,priority,inconsistent_naming_case,Low,LOW
+DEF00928,PM06_service_tickets,TKT000257,priority,inconsistent_naming_case,Low,LOW
+DEF00929,PM06_service_tickets,TKT001009,priority,inconsistent_naming_case,Medium,medium
+DEF00930,PM06_service_tickets,TKT000460,priority,inconsistent_naming_case,High,high
+DEF00931,PM06_service_tickets,TKT000992,priority,inconsistent_naming_case,High,HIGH
+DEF00932,PM06_service_tickets,TKT000635,priority,inconsistent_naming_case,High,HIGH
+DEF00933,PM06_service_tickets,TKT001279,priority,inconsistent_naming_case,Low,low
+DEF00934,PM06_service_tickets,TKT001265,priority,inconsistent_naming_case,Low,LOW
+DEF00935,PM06_service_tickets,TKT001000,coverage_type,missing_value,Warranty,
+DEF00936,PM06_service_tickets,TKT001668,coverage_type,missing_value,Chargeable,
+DEF00937,PM06_service_tickets,TKT001758,coverage_type,missing_value,Warranty,
+DEF00938,PM06_service_tickets,TKT001132,coverage_type,missing_value,Warranty,
+DEF00939,PM06_service_tickets,TKT002003,coverage_type,missing_value,Warranty,
+DEF00940,PM06_service_tickets,TKT000097,coverage_type,missing_value,Chargeable,
+DEF00941,PM06_service_tickets,TKT000295,coverage_type,missing_value,AMC,
+DEF00942,PM06_service_tickets,TKT000006,coverage_type,missing_value,Chargeable,
+DEF00943,PM06_service_tickets,TKT002032,coverage_type,missing_value,Warranty,
+DEF00944,PM06_service_tickets,TKT000051,coverage_type,missing_value,Warranty,
+DEF00945,PM06_service_tickets,TKT000510,coverage_type,missing_value,Chargeable,
+DEF00946,PM06_service_tickets,TKT001503,coverage_type,missing_value,Chargeable,
+DEF00947,PM06_service_tickets,TKT001533,coverage_type,missing_value,Warranty,
+DEF00948,PM06_service_tickets,TKT000569,coverage_type,missing_value,Warranty,
+DEF00949,PM06_service_tickets,TKT000957,coverage_type,missing_value,Warranty,
+DEF00950,PM06_service_tickets,TKT001853,coverage_type,missing_value,Warranty,
+DEF00951,PM06_service_tickets,TKT001220,coverage_type,missing_value,Warranty,
+DEF00952,PM06_service_tickets,TKT000785,coverage_type,missing_value,Chargeable,
+DEF00953,PM06_service_tickets,TKT001327,coverage_type,missing_value,Warranty,
+DEF00954,PM06_service_tickets,TKT000920,coverage_type,missing_value,Chargeable,
+DEF00955,PM06_service_tickets,TKT001734,coverage_type,missing_value,Warranty,
+DEF00956,PM06_service_tickets,TKT000802,coverage_type,missing_value,Warranty,
+DEF00957,PM06_service_tickets,TKT001317,coverage_type,missing_value,Warranty,
+DEF00958,PM06_service_tickets,TKT000331,coverage_type,missing_value,Warranty,
+DEF00959,PM06_service_tickets,TKT001760,coverage_type,missing_value,Warranty,
+DEF00960,PM06_service_tickets,TKT001772,coverage_type,missing_value,Warranty,
+DEF00961,PM06_service_tickets,TKT000288,coverage_type,missing_value,Warranty,
+DEF00962,PM06_service_tickets,TKT000451,coverage_type,missing_value,Warranty,
+DEF00963,PM06_service_tickets,TKT001634,coverage_type,missing_value,Warranty,
+DEF00964,PM06_service_tickets,TKT000698,coverage_type,missing_value,Chargeable,
+DEF00965,PM06_service_tickets,TKT001754,coverage_type,missing_value,Warranty,
+DEF00966,PM06_service_tickets,TKT001784,coverage_type,missing_value,Warranty,
+DEF00967,PM06_service_tickets,TKT000662,coverage_type,missing_value,Warranty,
+DEF00968,PM06_service_tickets,TKT000528,coverage_type,missing_value,Warranty,
+DEF00969,PM06_service_tickets,TKT000852,coverage_type,missing_value,Warranty,
+DEF00970,PM06_service_tickets,TKT001571,coverage_type,missing_value,Warranty,
+DEF00971,PM06_service_tickets,TKT001177,coverage_type,missing_value,Warranty,
+DEF00972,PM06_service_tickets,TKT000548,coverage_type,missing_value,Warranty,
+DEF00973,PM06_service_tickets,TKT001538,coverage_type,missing_value,Chargeable,
+DEF00974,PM06_service_tickets,TKT001974,coverage_type,missing_value,Warranty,
+DEF00975,PM06_service_tickets,TKT001827,coverage_type,missing_value,Warranty,
+DEF00976,PM06_service_tickets,TKT001013,coverage_type,missing_value,Warranty,
+DEF00977,PM06_service_tickets,TKT000069,coverage_type,missing_value,Warranty,
+DEF00978,PM06_service_tickets,TKT002048,coverage_type,missing_value,Warranty,
+DEF00979,PM06_service_tickets,TKT001277,coverage_type,missing_value,Warranty,
+DEF00980,PM06_service_tickets,TKT001691,coverage_type,missing_value,Warranty,
+DEF00981,PM06_service_tickets,TKT001312,coverage_type,missing_value,Warranty,
+DEF00982,PM06_service_tickets,TKT002029,coverage_type,missing_value,Warranty,
+DEF00983,PM06_service_tickets,TKT000970,coverage_type,missing_value,AMC,
+DEF00984,PM06_service_tickets,TKT000902,coverage_type,missing_value,Chargeable,
+DEF00985,PM06_service_tickets,TKT000616,coverage_type,missing_value,AMC,
+DEF00986,PM06_service_tickets,TKT000501,coverage_type,missing_value,Chargeable,
+DEF00987,PM06_service_tickets,TKT001424,coverage_type,missing_value,AMC,
+DEF00988,PM06_service_tickets,TKT001914,coverage_type,missing_value,Warranty,
+DEF00989,PM06_service_tickets,TKT000344,coverage_type,missing_value,Warranty,
+DEF00990,PM06_service_tickets,TKT001598,coverage_type,missing_value,Warranty,
+DEF00991,PM06_service_tickets,TKT000141,coverage_type,missing_value,Warranty,
+DEF00992,PM06_service_tickets,TKT001943,coverage_type,missing_value,Warranty,
+DEF00993,PM06_service_tickets,TKT001292,coverage_type,missing_value,Chargeable,
+DEF00994,PM06_service_tickets,TKT001746,coverage_type,missing_value,Warranty,
+DEF00995,PM06_service_tickets,TKT001329,coverage_type,missing_value,Chargeable,
+DEF00996,PM06_service_tickets,TKT001355,coverage_type,missing_value,Warranty,
+DEF00997,PM06_service_tickets,TKT001650,coverage_type,missing_value,Warranty,
+DEF00998,PM06_service_tickets,TKT000459,equipment_id,invalid_reference,EQP00109,EQP95965
+DEF00999,PM06_service_tickets,TKT001510,equipment_id,invalid_reference,EQP00420,EQP97362
+DEF01000,PM06_service_tickets,TKT001377,equipment_id,invalid_reference,EQP00381,EQP94258
+DEF01001,PM06_service_tickets,TKT001695,equipment_id,invalid_reference,EQP00490,EQP97610
+DEF01002,PM06_service_tickets,TKT000750,equipment_id,invalid_reference,EQP00184,EQP94481
+DEF01003,PM06_service_tickets,TKT001049,equipment_id,invalid_reference,EQP00278,EQP97496
+DEF01004,PM06_service_tickets,TKT001577,equipment_id,invalid_reference,EQP00445,EQP95088
+DEF01005,PM06_service_tickets,TKT000330,equipment_id,invalid_reference,EQP00077,EQP91615
+DEF01006,PM06_service_tickets,TKT000253,equipment_id,invalid_reference,EQP00060,EQP91873
+DEF01007,PM06_service_tickets,TKT001188,equipment_id,invalid_reference,EQP00322,EQP99514
+DEF01008,PM06_service_tickets,TKT001399,equipment_id,invalid_reference,EQP00387,EQP96730
+DEF01009,PM06_service_tickets,TKT001772,equipment_id,invalid_reference,EQP00529,EQP96191
+DEF01010,PM06_service_tickets,TKT001237,equipment_id,invalid_reference,EQP00334,EQP97935
+DEF01011,PM06_service_tickets,TKT001580,equipment_id,invalid_reference,EQP00446,EQP93450
+DEF01012,PM06_service_tickets,TKT000922,equipment_id,invalid_reference,EQP00234,EQP94289
+DEF01013,PM06_service_tickets,TKT001769,equipment_id,invalid_reference,EQP00527,EQP94906
+DEF01014,PM06_service_tickets,TKT001386,equipment_id,invalid_reference,EQP00383,EQP96919
+DEF01015,PM06_service_tickets,TKT001569,equipment_id,invalid_reference,EQP00440,EQP95657
+DEF01016,PM06_service_tickets,TKT000535,equipment_id,invalid_reference,EQP00130,EQP93449
+DEF01017,PM06_service_tickets,TKT000836,equipment_id,invalid_reference,EQP00209,EQP95659
+DEF01018,PM06_service_tickets,TKT001545,equipment_id,invalid_reference,EQP00433,EQP94365
+DEF01019,PM06_service_tickets,TKT000954,equipment_id,invalid_reference,EQP00245,EQP93231
+DEF01020,PM06_service_tickets,TKT001842,equipment_id,invalid_reference,EQP00562,EQP92726
+DEF01021,PM06_service_tickets,TKT000542,equipment_id,invalid_reference,EQP00132,EQP93384
+DEF01022,PM06_service_tickets,TKT000766,equipment_id,invalid_reference,EQP00189,EQP95848
+DEF01023,PM06_service_tickets,TKT001467,equipment_id,invalid_reference,EQP00405,EQP94271
+DEF01024,PM06_service_tickets,TKT001486,equipment_id,invalid_reference,EQP00411,EQP94804
+DEF01025,PM06_service_tickets,TKT000796,equipment_id,invalid_reference,EQP00197,EQP98027
+DEF01026,PM06_service_tickets,TKT000562,equipment_id,invalid_reference,EQP00137,EQP97252
+DEF01027,PM06_service_tickets,TKT000832,equipment_id,invalid_reference,EQP00207,EQP94936
+DEF01028,PM06_service_tickets,TKT000042,equipment_id,invalid_reference,EQP00011,EQP96174
+DEF01029,PM06_service_tickets,TKT000418,*,duplicate_row,TKT000418,TKT000418
+DEF01030,PM06_service_tickets,TKT000611,*,duplicate_row,TKT000611,TKT000611
+DEF01031,PM06_service_tickets,TKT000026,*,duplicate_row,TKT000026,TKT000026
+DEF01032,PM06_service_tickets,TKT001882,*,duplicate_row,TKT001882,TKT001882
+DEF01033,PM06_service_tickets,TKT001394,*,duplicate_row,TKT001394,TKT001394
+DEF01034,PM06_service_tickets,TKT001956,*,duplicate_row,TKT001956,TKT001956
+DEF01035,PM06_service_tickets,TKT001480,*,duplicate_row,TKT001480,TKT001480
+DEF01036,PM06_service_tickets,TKT000142,*,duplicate_row,TKT000142,TKT000142
+DEF01037,PM06_service_tickets,TKT000255,*,duplicate_row,TKT000255,TKT000255
+DEF01038,PM06_service_tickets,TKT002029,*,duplicate_row,TKT002029,TKT002029
+DEF01039,PM06_service_tickets,TKT001599,*,duplicate_row,TKT001599,TKT001599
+DEF01040,PM06_service_tickets,TKT000919,*,duplicate_row,TKT000919,TKT000919
+DEF01041,PM06_service_tickets,TKT001120,*,duplicate_row,TKT001120,TKT001120
+DEF01042,PM06_service_tickets,TKT001849,*,duplicate_row,TKT001849,TKT001849
+DEF01043,PM06_service_tickets,TKT001300,*,duplicate_row,TKT001300,TKT001300
+DEF01044,PM06_service_tickets,TKT000937,*,duplicate_row,TKT000937,TKT000937
+DEF01045,PM06_service_tickets,TKT000616,*,duplicate_row,TKT000616,TKT000616
+DEF01046,PM06_service_tickets,TKT000784,*,duplicate_row,TKT000784,TKT000784
+DEF01047,PM06_service_tickets,TKT000526,*,duplicate_row,TKT000526,TKT000526
+DEF01048,PM06_service_tickets,TKT001390,*,duplicate_row,TKT001390,TKT001390
+DEF01049,PM06_service_tickets,TKT000876,*,duplicate_row,TKT000876,TKT000876
+DEF01050,PM06_service_tickets,TKT001644,*,duplicate_row,TKT001644,TKT001644
+DEF01051,PM06_service_tickets,TKT000485,*,duplicate_row,TKT000485,TKT000485
+DEF01052,PM06_service_tickets,TKT001537,*,duplicate_row,TKT001537,TKT001537
+DEF01053,PM06_service_tickets,TKT000863,*,duplicate_row,TKT000863,TKT000863
+DEF01054,PM06_service_tickets,TKT001423,*,duplicate_row,TKT001423,TKT001423
+DEF01055,PM06_service_tickets,TKT000391,*,duplicate_row,TKT000391,TKT000391
+DEF01056,PM06_service_tickets,TKT001945,*,duplicate_row,TKT001945,TKT001945
+DEF01057,PM06_service_tickets,TKT000321,*,duplicate_row,TKT000321,TKT000321
+DEF01058,PM06_service_tickets,TKT002031,*,duplicate_row,TKT002031,TKT002031
+DEF01059,PM06_service_tickets,TKT002097,*,duplicate_row,TKT002097,TKT002097
+DEF01060,PM06_service_tickets,TKT000080,*,duplicate_row,TKT000080,TKT000080
+DEF01061,PM06_service_tickets,TKT000847,*,duplicate_row,TKT000847,TKT000847
+DEF01062,PM06_service_tickets,TKT001476,*,duplicate_row,TKT001476,TKT001476
+DEF01063,PM06_service_tickets,TKT000548,*,duplicate_row,TKT000548,TKT000548
+DEF01064,PM06_service_tickets,TKT000112,*,duplicate_row,TKT000112,TKT000112
+DEF01065,PM06_service_tickets,TKT001450,*,duplicate_row,TKT001450,TKT001450
+DEF01066,PM06_service_tickets,TKT000747,*,duplicate_row,TKT000747,TKT000747
+DEF01067,PM06_service_tickets,TKT000612,*,duplicate_row,TKT000612,TKT000612
+DEF01068,PM06_service_tickets,TKT000351,*,duplicate_row,TKT000351,TKT000351
+DEF01069,PM06_service_tickets,TKT000037,*,duplicate_row,TKT000037,TKT000037
+DEF01070,PM06_service_tickets,TKT001774,*,duplicate_row,TKT001774,TKT001774
+DEF01071,customers,CUS0046,onboarded_on,inconsistent_date_format,2024-09-06,06/09/2024
+DEF01072,customers,CUS0010,onboarded_on,inconsistent_date_format,2022-06-18,18/06/2022
+DEF01073,customers,CUS0088,onboarded_on,inconsistent_date_format,2021-06-23,23/06/2021
+DEF01074,customers,CUS0095,onboarded_on,inconsistent_date_format,2022-07-30,30/07/2022
+DEF01075,customers,CUS0051,onboarded_on,inconsistent_date_format,2020-08-21,21/08/2020
+DEF01076,customers,CUS0120,onboarded_on,inconsistent_date_format,2024-06-26,26/06/2024
+DEF01077,customers,CUS0037,onboarded_on,inconsistent_date_format,2023-12-23,23/12/2023
+DEF01078,customers,CUS0014,onboarded_on,inconsistent_date_format,2024-08-28,28-Aug-2024
+DEF01079,customers,CUS0031,onboarded_on,inconsistent_date_format,2023-09-10,10/09/2023
+DEF01080,customers,CUS0072,customer_name,whitespace,Synthetic Customer 0072 Pvt Ltd, Synthetic Customer 0072 Pvt Ltd  
+DEF01081,customers,CUS0148,customer_name,whitespace,Synthetic Customer 0148 Pvt Ltd, Synthetic Customer 0148 Pvt Ltd  
+DEF01082,customers,CUS0030,customer_name,whitespace,Synthetic Customer 0030 Pvt Ltd, Synthetic Customer 0030 Pvt Ltd  
+DEF01083,customers,CUS0107,customer_name,whitespace,Synthetic Customer 0107 Pvt Ltd, Synthetic Customer 0107 Pvt Ltd  
+DEF01084,customers,CUS0089,customer_name,whitespace,Synthetic Customer 0089 Pvt Ltd, Synthetic Customer 0089 Pvt Ltd  
+DEF01085,customers,CUS0047,customer_name,whitespace,Synthetic Customer 0047 Pvt Ltd, Synthetic Customer 0047 Pvt Ltd  
+DEF01086,customers,CUS0078,customer_name,whitespace,Synthetic Customer 0078 Pvt Ltd, Synthetic Customer 0078 Pvt Ltd  
+DEF01087,customers,CUS0124,city,whitespace,Jaipur, Jaipur  
+DEF01088,customers,CUS0115,city,whitespace,Bengaluru, Bengaluru  
+DEF01089,customers,CUS0098,city,whitespace,Jaipur, Jaipur  
+DEF01090,customers,CUS0128,city,whitespace,Mumbai, Mumbai  
+DEF01091,customers,CUS0102,city,whitespace,Delhi, Delhi  
+DEF01092,customers,CUS0068,city,whitespace,Nashik, Nashik  
+DEF01093,customers,CUS0143,city,whitespace,Jaipur, Jaipur  
+DEF01094,customers,CUS0093,segment,inconsistent_naming_case,Pharma,pharma
+DEF01095,customers,CUS0106,segment,inconsistent_naming_case,Chemical,CHEMICAL
+DEF01096,customers,CUS0035,segment,inconsistent_naming_case,Pharma,pharma
+DEF01097,customers,CUS0139,segment,inconsistent_naming_case,Auto,AUTO
+DEF01098,customers,CUS0031,segment,inconsistent_naming_case,Pharma,pharma
+DEF01099,customers,CUS0053,segment,inconsistent_naming_case,Chemical,CHEMICAL
+DEF01100,customers,CUS0011,segment,inconsistent_naming_case,Food,FOOD
+DEF01101,customers,CUS0132,*,duplicate_row,CUS0132,CUS0132
+DEF01102,customers,CUS0102,*,duplicate_row,CUS0102,CUS0102
+DEF01103,customers,CUS0081,*,duplicate_row,CUS0081,CUS0081
+DEF01104,suppliers,SUP036,supplier_name,whitespace,Synthetic Supplier 036 Industries, Synthetic Supplier 036 Industries  
+DEF01105,suppliers,SUP035,supplier_name,whitespace,Synthetic Supplier 035 Industries, Synthetic Supplier 035 Industries  
+DEF01106,suppliers,SUP010,category,inconsistent_naming_case,Consumables,CONSUMABLES
+DEF01107,suppliers,SUP038,category,inconsistent_naming_case,Electrical,ELECTRICAL

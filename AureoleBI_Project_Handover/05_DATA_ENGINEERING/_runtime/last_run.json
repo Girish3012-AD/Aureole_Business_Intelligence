@@ -1,0 +1,111 @@
+{
+ "run_at": "2026-12-02T05:28:53.468871",
+ "clean_stats": {
+  "customers": {
+   "raw": 153,
+   "dups_removed": 3
+  },
+  "suppliers": {
+   "raw": 40,
+   "dups_removed": 0
+  },
+  "equipment_master": {
+   "raw": 884,
+   "dups_removed": 17,
+   "recovered_site_city": 26
+  },
+  "warranty_terms": {
+   "raw": 884,
+   "dups_removed": 17,
+   "recovered_months": 26
+  },
+  "amc_register": {
+   "raw": 207,
+   "dups_removed": 4,
+   "recovered_term": 6
+  },
+  "service_tickets": {
+   "raw": 2153,
+   "dups_removed": 42,
+   "quarantined_invalid_ref": 31,
+   "recovered_coverage": 62
+  }
+ },
+ "rows_inserted": {
+  "customers": 0,
+  "entities": 0,
+  "departments": 0,
+  "employees": 0,
+  "finance_cost_ledger": 0,
+  "it_assets": 0,
+  "it_incidents": 0,
+  "marketing_campaigns": 0,
+  "marketing_leads": 0,
+  "products": 0,
+  "engineering_changes": 0,
+  "rnd_projects": 0,
+  "sales_orders": 0,
+  "ar_invoices": 0,
+  "equipment_master": 0,
+  "amc_register": 0,
+  "installations": 0,
+  "sales_order_lines": 0,
+  "service_tickets": 0,
+  "shipments": 0,
+  "suppliers": 0,
+  "items": 0,
+  "inventory_balance": 0,
+  "purchase_orders": 0,
+  "spare_part_consumption": 0,
+  "supplier_performance": 0,
+  "warranty_terms": 0,
+  "work_orders": 0,
+  "qc_inspections": 0
+ },
+ "fk_violations": 0,
+ "reconciliation": {
+  "customers": {
+   "canonical": 150,
+   "curated": 150,
+   "missing_in_curated": 0,
+   "extra_in_curated": 0,
+   "cell_mismatches_vs_canonical": 0
+  },
+  "suppliers": {
+   "canonical": 40,
+   "curated": 40,
+   "missing_in_curated": 0,
+   "extra_in_curated": 0,
+   "cell_mismatches_vs_canonical": 0
+  },
+  "equipment_master": {
+   "canonical": 867,
+   "curated": 867,
+   "missing_in_curated": 0,
+   "extra_in_curated": 0,
+   "cell_mismatches_vs_canonical": 0
+  },
+  "warranty_terms": {
+   "canonical": 867,
+   "curated": 867,
+   "missing_in_curated": 0,
+   "extra_in_curated": 0,
+   "cell_mismatches_vs_canonical": 0
+  },
+  "amc_register": {
+   "canonical": 203,
+   "curated": 203,
+   "missing_in_curated": 0,
+   "extra_in_curated": 0,
+   "cell_mismatches_vs_canonical": 0
+  },
+  "service_tickets": {
+   "canonical": 2111,
+   "curated": 2080,
+   "missing_in_curated": 31,
+   "extra_in_curated": 0,
+   "cell_mismatches_vs_canonical": 0
+  }
+ },
+ "label": "SYNTHETIC DEVELOPMENT DATA \u2014 NOT ACTUAL AUREOLE BUSINESS DATA"
+}

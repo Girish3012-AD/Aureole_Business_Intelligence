@@ -1,0 +1,30 @@
+dataset,area,records,columns,pk_unique,fk_columns,fk_orphans,label_ok,blank_cells
+amc_register,AMC (PM05),203,8,True,1,0,True,0
+ar_invoices,Finance and accounting,474,8,True,2,0,True,84
+customers,Customer management,150,8,True,0,0,True,0
+departments,Corporate management,15,4,True,1,0,True,0
+employees,HR,129,9,True,2,0,True,0
+engineering_changes,Engineering,60,7,True,2,0,True,0
+entities,Corporate management,3,5,True,0,0,True,0
+equipment_master,Installation (PM01),867,9,True,3,0,True,0
+finance_cost_ledger,Finance and accounting,576,6,True,1,0,True,0
+installations,Installation,867,7,True,2,0,True,0
+inventory_balance,Inventory,160,6,True,1,0,True,0
+it_assets,IT,150,5,True,1,0,True,0
+it_incidents,IT,300,6,True,1,0,True,0
+items,Inventory,80,7,True,1,0,True,0
+marketing_campaigns,Marketing,30,6,True,0,0,True,0
+marketing_leads,Marketing,800,6,True,2,0,True,593
+products,Sales,10,5,True,0,0,True,0
+purchase_orders,Procurement,400,11,True,3,0,True,0
+qc_inspections,Quality control,867,7,True,2,0,True,0
+rnd_projects,Research and development,15,7,True,1,0,True,0
+sales_order_lines,Sales,779,7,True,2,0,True,0
+sales_orders,Sales,600,7,True,3,0,True,0
+service_tickets,Service operations (PM06),2111,12,True,2,0,True,38
+shipments,Logistics,867,7,True,3,0,True,0
+spare_part_consumption,Spare parts,2330,7,True,2,0,True,0
+supplier_performance,Supplier performance,244,9,True,1,0,True,0
+suppliers,Procurement,40,6,True,0,0,True,0
+warranty_terms,Warranty (PM04),867,7,True,1,0,True,0
+work_orders,Manufacturing,867,9,True,3,0,True,0

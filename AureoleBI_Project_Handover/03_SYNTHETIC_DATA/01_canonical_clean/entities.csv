@@ -1,0 +1,4 @@
+entity_id,entity_name,entity_type,is_approved_for_expansion,_data_label
+ENT01,Synthetic Aureole Manufacturing Ltd,Manufacturing,True,SYNTHETIC DEVELOPMENT DATA — NOT ACTUAL AUREOLE BUSINESS DATA
+ENT02,Synthetic Aureole Service Pvt Ltd,Service,True,SYNTHETIC DEVELOPMENT DATA — NOT ACTUAL AUREOLE BUSINESS DATA
+ENT03,Synthetic Aureole Exports Ltd,Export,False,SYNTHETIC DEVELOPMENT DATA — NOT ACTUAL AUREOLE BUSINESS DATA

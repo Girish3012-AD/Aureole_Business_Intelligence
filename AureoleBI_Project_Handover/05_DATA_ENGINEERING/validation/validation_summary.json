@@ -1,0 +1,38 @@
+{
+ "business_rules": {
+  "24_service_engineers": true,
+  "tickets_after_commissioning": true,
+  "warranty_end_after_start": true,
+  "amc_after_warranty": true,
+  "closed_tickets_have_close_date": true,
+  "one_warranty_per_equipment": true,
+  "no_future_dates": true,
+  "defect_log_matches_raw_exports": true
+ },
+ "defect_log_vs_raw": {
+  "PM01_equipment_master": {
+   "dup_logged": 17,
+   "dup_actual": 17,
+   "missing_logged": 26,
+   "logged_value_matches": "138/138"
+  },
+  "PM06_service_tickets": {
+   "dup_logged": 42,
+   "dup_actual": 42,
+   "missing_logged": 63,
+   "logged_value_matches": "492/492"
+  },
+  "PM05_amc_register": {
+   "dup_logged": 4,
+   "dup_actual": 4,
+   "missing_logged": 6,
+   "logged_value_matches": "51/51"
+  },
+  "PM04_warranty_terms": {
+   "dup_logged": 17,
+   "dup_actual": 17,
+   "missing_logged": 26,
+   "logged_value_matches": "188/188"
+  }
+ }
+}
