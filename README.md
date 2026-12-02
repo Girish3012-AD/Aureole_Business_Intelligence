@@ -15,9 +15,9 @@ Ground-truth business research, governance, and pilot SQL architecture for **Aur
 
 | Folder | Purpose | Current Status |
 |---|---|---|
-| `00_Project_Management/` | Charter, status tracker, decision log (`DEC-001`–`DEC-019`), master roadmap, remaining-work register & execution summary | `ACTIVE` — see [Project_Status.md](file:///D:/AureoleBI/00_Project_Management/Project_Status.md) |
-| `02_Data_Readiness/` | Formal `MC-01`–`MC-06` dependency register, `PM01`/`PM06`/`PM05`/`PM04` Stage 3B specifications, governance checklist & request checklist | `PENDING MANAGEMENT RESPONSE` |
-| `03_Database_Architecture/` | Authoritative `ape_service` schema (`14` tables, `130` cols, `2` views, `4` triggers), PG `16.14` validation report, 130-col mapping, 14-step ingestion workflow & readiness checklist | `COMPLETE (Technical PG 16.14 PASS)`; Stage 3B `BLOCKED` |
+| `00_Project_Management/` | Charter, status tracker, decision log (`DEC-001`–`DEC-019`), master roadmap, walkthrough guide, agenda, responsibility matrix & remaining-work register | `ACTIVE` — see [Project_Status.md](file:///D:/AureoleBI/00_Project_Management/Project_Status.md) |
+| `02_Data_Readiness/` | Formal `MC-01`–`MC-06` dependency register, `PM01`/`PM06`/`PM05`/`PM04` specs, collection execution guide, comm templates & unified tracker workbook | `PENDING MANAGEMENT RESPONSE` |
+| `03_Database_Architecture/` | Authoritative `ape_service` schema (`14` tables, `130` cols, `2` views, `4` triggers), PG `16.14` validation report, 130-col mapping, 14-step workflow & 10-gate review | `COMPLETE (Technical PG 16.14 PASS)`; Stage 3B `BLOCKED` |
 | `docs/` | Stage 1 & Stage 2 Company Register, Evidence Register, Opportunity Matrix, Data Inventory & Readiness Reports | `COMPLETE` |
 | `source_docs/` | Verbatim recovered 6-file Research Pack (`SHA-256` verified) & Source Index | `RECOVERED` — see [SOURCE_INDEX.md](file:///D:/AureoleBI/source_docs/SOURCE_INDEX.md) |
 
