@@ -1,8 +1,8 @@
 # Aureole Process Equipment (APE) — PostgreSQL Execution Log
 
-**Log Date:** 2026-12-02T09:59+05:30  
-**Target:** PostgreSQL 16 (or PostgreSQL 15+)  
-**Outcome:** **`POSTGRESQL ENVIRONMENT UNAVAILABLE`** — Zero SQL statements executed against PostgreSQL.
+- **Log Date:** 2026-12-02T12:45+05:30
+- **Target:** PostgreSQL 16 (`aureole_ape_pg16` / `PostgreSQL 16.14 on x86_64-pc-linux-musl`)
+- **Outcome:** **`PASS`** — Executed `Database_Schema.sql` (`DDL_EXIT=0`, `IDEM_EXIT=0`), `PostgreSQL_Validation_Test_Suite.sql` (`SUITE_EXIT=0`, `PG-T01`–`PG-T11` PASS), and `PostgreSQL_Supplemental_Validation_Tests.sql` (`SUPP_EXIT=0`, `PG-S01`–`PG-S06` PASS). See [PostgreSQL_16_Validation_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Validation/PostgreSQL_16_Validation_Report.md).
 
 ---
 
@@ -47,8 +47,12 @@ python -c "import sqlalchemy; print('sqlalchemy', sqlalchemy.__version__)"
 
 ---
 
-## 2. Schema & Test Suite Execution Attempt
+## 2. Live PostgreSQL 16.14 Schema & Test Suite Execution (2026-12-02 12:38–12:45 IST)
 
-Because Step 1 environment inspection confirmed **no running PostgreSQL server, no PostgreSQL binaries, and no running Docker daemon**, no database connection could be established and neither `Database_Schema.sql` nor `PostgreSQL_Validation_Test_Suite.sql` was executed against PostgreSQL.
+Following sanctioned startup via `docker desktop start --timeout 120` (Engine `29.7.2`, pre-cached `postgres:16-alpine`), an isolated container `aureole_ape_pg16` was started on `127.0.0.1:55432->5432` with empty database `aureole_ape_dev`.
 
-All 11 validation test groups (`PG-T01`–`PG-T11`) in [PostgreSQL_Test_Results.xlsx](file:///D:/AureoleBI/03_Database_Architecture/PostgreSQL_Test_Results.xlsx) are recorded honestly as **`NOT EXECUTED (ENV UNAVAILABLE)`**.
+1. **Schema Execution (`Database_Schema.sql`):** `DDL_EXIT=0` (and idempotent re-run `IDEM_EXIT=0`) — created schema `ape_service`, `14` base tables (`5` `ref_*` seeded `7/7/9/5/9`; `9` core/operational), `130` columns, `14` PKs, `16` FKs, `1` `UNIQUE`, `38` `CHECK`s, `15` `idx_*` indexes (`30` total), `fn_set_updated_at()`, `4` triggers, `2` views.
+2. **Authoritative Test Suite (`PostgreSQL_Validation_Test_Suite.sql`):** `SUITE_EXIT=0` — all `11/11` test groups (`PG-T01`–`PG-T11`) reported `PASS`.
+3. **Supplemental Validation Suite (`PostgreSQL_Supplemental_Validation_Tests.sql`):** `SUPP_EXIT=0` — all `6/6` supplemental groups (`PG-S01`–`PG-S06`) reported `PASS` (including all 4 `BEFORE UPDATE` triggers cross-transaction and duplicate PK rejections).
+4. **Post-Cleanup Check:** Confirmed `0` residual rows across all 9 operational/core tables and preserved `37` reference seed rows across 5 `ref_*` tables. Exact workbook log in [PostgreSQL_Test_Results.xlsx](file:///D:/AureoleBI/03_Database_Architecture/PostgreSQL_Test_Results.xlsx).
+5. **Safe Environment Shutdown:** Deleted transient scratch password file and cleanly stopped the isolated container (`docker stop aureole_ape_pg16`) and Docker Desktop daemon wrapper. No real company data or synthetic sandbox records entered `aureole_ape_dev`.

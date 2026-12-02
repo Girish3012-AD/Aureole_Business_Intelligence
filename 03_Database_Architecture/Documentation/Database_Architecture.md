@@ -1,17 +1,17 @@
 # Aureole Process Equipment (APE) — Minimum Viable Database Architecture (`v2.0`)
 
-**Stage:** 3A — Minimum Viable Database Architecture (Controlled Technical Remediation)  
-**Version:** `2.0` (Previous `v1.0` preserved in `03_Database_Architecture/archive/v1.0_pre_remediation/`)  
-**Status:** `PROPOSED` (Pending PostgreSQL 15+ Execution [`ISS-3A-03`] & Stage 3B Management Validation)  
-**Target Entity:** Aureole Process Equipment Pvt. Ltd. (`CR-01` / APE)  
-**Target RDBMS:** PostgreSQL 15+ (schema `ape_service`)  
-**Date:** 2026-12-01  
+- **Stage:** 3A — Minimum Viable Database Architecture (Controlled Technical Remediation)
+- **Version:** `2.0` (Previous `v1.0` preserved in `03_Database_Architecture/archive/v1.0_pre_remediation/`)
+- **Status:** `PROPOSED` (**PostgreSQL `16.14` Runtime Validated `PASS` [`ISS-3A-03`]**; Pending Stage 3B Management Validation)
+- **Target Entity:** Aureole Process Equipment Pvt. Ltd. (`CR-01` / APE)
+- **Target RDBMS:** PostgreSQL 15+ / 16 (validated on PostgreSQL `16.14`, schema `ape_service`)
+- **Date:** 2026-12-01 (PostgreSQL 16.14 Validated `2026-12-02`)
 
 ---
 
 ## 1. Architectural Purpose & Scope
 
-This document defines the **PROPOSED (`v2.0`)** relational database architecture for the **APE Service Operations Analytics Pilot**. It resolves the technical audit findings (`ISS-3A-01`, `ISS-3A-02`, `ISS-3A-04`, `ISS-3A-05`, `ISS-3A-06`) while keeping `ISS-3A-03` (live PostgreSQL 15+ validation) open and keeping Stage 3B `BLOCKED` pending management confirmations (`MC-01`–`MC-06`) and authorised sample exports.
+This document defines the **PROPOSED (`v2.0`)** relational database architecture for the **APE Service Operations Analytics Pilot**, validated cleanly on **PostgreSQL `16.14`** (`aureole_ape_dev` / `ape_service` schema, `ISS-3A-03` = `PASS`). All controllable technical Stage 3A findings (`ISS-3A-01`–`ISS-3A-06`) are closed, while **Stage 3B remains `BLOCKED`** pending management confirmations (`MC-01`–`MC-06`) and authorised sample exports. Production deployment will still require dedicated least-privilege PostgreSQL `ROLE` grants (`CP-01`), and `PROPOSED` / unresolved business definitions remain subject to Stage 3B empirical calibration. The complete BI solution is **not** finished (Stages 4–9 have not started).
 
 ---
 

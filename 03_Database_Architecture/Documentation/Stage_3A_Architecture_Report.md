@@ -1,9 +1,9 @@
 # Aureole Group BI & Data Science Initiative — Stage 3A Architecture Completion Report (`v2.0`)
 
-**Stage:** 3A — Minimum Viable Database Architecture (`Workstream A: Technical Preparation`)  
-**Version:** `2.0` (Remediated; `v1.0` preserved in `03_Database_Architecture/archive/v1.0_pre_remediation/`)  
-**Status:** **`READY FOR POSTGRESQL VALIDATION`** (`ISS-3A-03` Open) — **Stage 3B Remains `BLOCKED` Pending Management Inputs**  
-**Date:** 2026-12-01  
+- **Stage:** 3A — Minimum Viable Database Architecture (`Workstream A: Technical Preparation`)
+- **Version:** `2.0` (Remediated; `v1.0` preserved in `03_Database_Architecture/archive/v1.0_pre_remediation/`)
+- **Status:** **`COMPLETE (Technical Validation — PostgreSQL 16.14 PASS)`** (`ISS-3A-03` Closed) — **Stage 3B Remains `BLOCKED` Pending Management Inputs**
+- **Date:** 2026-12-01 (PostgreSQL 16.14 Runtime Validated `2026-12-02`)
 
 ---
 
@@ -11,7 +11,7 @@
 
 Stage 3A (`v2.0`) delivers a remediated, **PROPOSED** relational database architecture for the **Aureole Process Equipment (APE) Service Operations Analytics Pilot**. Following the Stage 3A technical audit, all 5 authorised remediation issues (`ISS-3A-01`, `ISS-3A-02`, `ISS-3A-04`, `ISS-3A-05`, `ISS-3A-06`) have been resolved in SQL, ERD, Data Dictionary, and documentation, and all 6 original Research Pack files (`ISS-3A-07`) have been recovered verbatim into `source_docs/research_pack/`.
 
-Live PostgreSQL 15+ execution (`ISS-3A-03`) remains **OPEN** because `psql` is unavailable locally and the Docker Desktop daemon is stopped. No fictional company records were created, and zero internal company datasets were accessed.
+Live PostgreSQL `16.14` runtime validation (`ISS-3A-03`) passed (`PASS`) on `2026-12-02` in isolated development database `aureole_ape_dev` (`ape_service` schema; see [PostgreSQL_16_Validation_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Validation/PostgreSQL_16_Validation_Report.md)). Stage 3A technical validation is complete, **but the complete BI solution is NOT finished**: production deployment still requires least-privilege PostgreSQL `ROLE` hardening (`CP-01`), all `PROPOSED` / unresolved business definitions remain subject to Stage 3B calibration, and **Stage 3B remains `BLOCKED`**. Zero synthetic sandbox or real company datasets were imported.
 
 ---
 
@@ -20,7 +20,7 @@ Live PostgreSQL 15+ execution (`ISS-3A-03`) remains **OPEN** because `psql` is u
 | Deliverable | Path | Status |
 |---|---|---|
 | **Database Architecture (`v2.0`)** | [Database_Architecture.md](file:///D:/AureoleBI/03_Database_Architecture/Documentation/Database_Architecture.md) | `PROPOSED` (`v2.0`) |
-| **SQL DDL Schema (`v2.0`)** | [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) | `PROPOSED` (Static + SQLite-simulated; PG 15+ pending) |
+| **SQL DDL Schema (`v2.0`)** | [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) | `PROPOSED` (**PostgreSQL `16.14` Validated `PASS`**) |
 | **Entity Relationship Diagram (`v2.0`)** | [Database_ERD.mmd](file:///D:/AureoleBI/03_Database_Architecture/ERD/Database_ERD.mmd) | `PROPOSED` (14 tables, 16 FKs verified) |
 | **Data Dictionary (`v2.0`)** | [Data_Dictionary.xlsx](file:///D:/AureoleBI/03_Database_Architecture/Data_Dictionary/Data_Dictionary.xlsx) | `PROPOSED` (100% SQL parity: 14 tables, 130 cols, 2 views) |
 | **Data Validation Rules (`v2.0`)** | [Data_Validation_Rules.md](file:///D:/AureoleBI/03_Database_Architecture/Documentation/Data_Validation_Rules.md) | `PROPOSED` (`v2.0`) |
@@ -41,7 +41,7 @@ Live PostgreSQL 15+ execution (`ISS-3A-03`) remains **OPEN** because `psql` is u
 
 ---
 
-## 4. Remaining Blockers (PostgreSQL Validation & Stage 3B)
+## 4. Remaining Gate (Stage 3B)
 
-1. **`ISS-3A-03` (Technical Gate):** Execute [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) against a live PostgreSQL 15+ instance.
+1. **`ISS-3A-03` (Technical Gate):** **`PASS`** — Executed cleanly on PostgreSQL `16.14` (`aureole_ape_dev`).
 2. **Stage 3B (`BLOCKED` Management Gate):** Confirm `MC-01`–`MC-06` and supply authorised anonymised sample exports (`PM01`/`DS-APE-01`, `PM06`/`DS-APE-02`, `PM04`/`DS-APE-03`).

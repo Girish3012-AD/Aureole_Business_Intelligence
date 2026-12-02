@@ -1,9 +1,9 @@
 # Aureole Process Equipment (APE) — `updated_at` Trigger Implementation Report (`ISS-3A-05`)
 
-**Issue Addressed:** `ISS-3A-05` (`updated_at` Automatic Refresh Missing — `MEDIUM`)  
-**Date:** 2026-12-02  
-**Schema File:** [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) (`v2.0`, Section 4)  
-**Design Status:** `COMPLETE` (`PL/pgSQL` runtime execution pending PostgreSQL 15+ validation [`ISS-3A-03`])
+- **Issue Addressed:** `ISS-3A-05` (`updated_at` Automatic Refresh Missing — `MEDIUM`)
+- **Date:** 2026-12-02
+- **Schema File:** [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) (`v2.0`, Section 4)
+- **Design Status:** `COMPLETE` (`PL/pgSQL` runtime execution **PASS** on PostgreSQL `16.14` — `ISS-3A-03` Closed)
 
 ---
 
@@ -50,4 +50,4 @@ To avoid unnecessary trigger overhead on append-only, versioned, or static refer
 
 - **Static Verification (`PASS`):** Verified in `verify_stage3a_v2.py` that the exact 4 tables containing `updated_at` match the 4 `BEFORE UPDATE` triggers in `Database_Schema.sql`, with 0 extra triggers on tables without `updated_at`.
 - **SQLite Behavioural Simulation (`PASS`):** Tested an equivalent SQLite trigger in-memory (`verify_stage3a_v2.py`); confirmed `UPDATE` refreshes `updated_at` while preserving `created_at`.
-- **PostgreSQL 15+ Runtime (`PENDING — ISS-3A-03`):** Native `PL/pgSQL` compilation and execution (`trg_*_set_updated_at`) require a running PostgreSQL 15+ server (see [PostgreSQL_Validation_Report.md](file:///D:/AureoleBI/03_Database_Architecture/PostgreSQL_Validation_Report.md)).
+- **PostgreSQL 16.14 Runtime (`PASS — ISS-3A-03` Closed):** Native `PL/pgSQL` compilation and cross-transaction `BEFORE UPDATE` trigger execution verified across **all 4 triggers** (`trg_customer_reference_set_updated_at`, `trg_equipment_master_set_updated_at`, `trg_amc_contracts_set_updated_at`, `trg_service_tickets_set_updated_at`) in `aureole_ape_dev` (`PG-T11` + `PG-S04`; see [PostgreSQL_16_Validation_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Validation/PostgreSQL_16_Validation_Report.md)).

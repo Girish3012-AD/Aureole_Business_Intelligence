@@ -1,8 +1,8 @@
 # Data_Science_Practical_Implementation — Aureole Group Business Intelligence & Data Science Initiative
 
-**Workspace:** `D:\AureoleBI\`  
-**Proposed Pilot:** Aureole Process Equipment Pvt. Ltd. (APE) — Service Operations Analytics  
-**Authoritative Phase (Track 1):** Stage 3A (`READY FOR POSTGRESQL VALIDATION`; `ISS-3A-03` Open) | **Stage 3B: `BLOCKED`**
+- **Workspace:** `D:\AureoleBI\`
+- **Proposed Pilot:** Aureole Process Equipment Pvt. Ltd. (APE) — Service Operations Analytics
+- **Authoritative Phase (Track 1):** Stage 3A Technical Validation **`COMPLETE` (`PostgreSQL 16.14 PASS`; `aureole_ape_dev` / `ape_service`; `ISS-3A-03` Closed)** | **Stage 3B: `BLOCKED`** *(Complete BI solution NOT finished; production least-privilege `ROLE` config & business calibration pending)*
 
 ---
 
@@ -15,9 +15,9 @@ Ground-truth business research, governance, and pilot SQL architecture for **Aur
 
 | Folder | Purpose | Current Status |
 |---|---|---|
-| `00_Project_Management/` | Charter, status tracker, decision log, master roadmap, workspace inspection & execution summary | `ACTIVE` — see [Project_Status.md](file:///D:/AureoleBI/00_Project_Management/Project_Status.md) |
-| `02_Data_Readiness/` | Formal `MC-01`–`MC-06` confirmation request & prioritised `PM01`/`PM06`/`PM04`/`PM05` sample request checklist | `PENDING MANAGEMENT RESPONSE` |
-| `03_Database_Architecture/` | Authoritative `ape_service` schema (`14` tables, `130` cols, `2` views, `4` triggers), ERD, Data Dictionary, PG validation suite & Stage 3B templates | `READY FOR POSTGRESQL VALIDATION` (`ISS-3A-03` Open); Stage 3B `BLOCKED` |
+| `00_Project_Management/` | Charter, status tracker, decision log (`DEC-001`–`DEC-019`), master roadmap, remaining-work register & execution summary | `ACTIVE` — see [Project_Status.md](file:///D:/AureoleBI/00_Project_Management/Project_Status.md) |
+| `02_Data_Readiness/` | Formal `MC-01`–`MC-06` dependency register, `PM01`/`PM06`/`PM05`/`PM04` Stage 3B specifications, governance checklist & request checklist | `PENDING MANAGEMENT RESPONSE` |
+| `03_Database_Architecture/` | Authoritative `ape_service` schema (`14` tables, `130` cols, `2` views, `4` triggers), PG `16.14` validation report, 130-col mapping, 14-step ingestion workflow & readiness checklist | `COMPLETE (Technical PG 16.14 PASS)`; Stage 3B `BLOCKED` |
 | `docs/` | Stage 1 & Stage 2 Company Register, Evidence Register, Opportunity Matrix, Data Inventory & Readiness Reports | `COMPLETE` |
 | `source_docs/` | Verbatim recovered 6-file Research Pack (`SHA-256` verified) & Source Index | `RECOVERED` — see [SOURCE_INDEX.md](file:///D:/AureoleBI/source_docs/SOURCE_INDEX.md) |
 
