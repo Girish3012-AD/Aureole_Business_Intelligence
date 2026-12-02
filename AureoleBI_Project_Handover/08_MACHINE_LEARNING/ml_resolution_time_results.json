@@ -12,8 +12,8 @@
   "R2": 0.339
  },
  "gradient_boosting": {
-  "MAE": 10.63,
-  "R2": 0.261
+  "MAE": 10.62,
+  "R2": 0.265
  },
  "decision": "Model does not materially beat the priority-mean baseline; no further development justified on synthetic data. Re-assess with real ticket history (parts, symptoms, engineer skill, site).",
  "limitations": [

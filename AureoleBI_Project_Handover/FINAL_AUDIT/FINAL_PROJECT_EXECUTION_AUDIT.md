@@ -1,31 +1,32 @@
-# Final Project Execution Audit
-SYNTHETIC DEVELOPMENT DATA — NOT ACTUAL AUREOLE BUSINESS DATA
+# Final Project Execution Audit (Track 2 — Remediated)
+SYNTHETIC DEVELOPMENT DATA — NOT ACTUAL AUREOLE BUSINESS DATA (TRACK 2 SANDBOX)
+
+> **Track Boundary (`DEC-016`):** This audit covers **Track 2 (`AureoleBI_Project_Handover/`)** only. Authoritative APE architecture (`ape_service`) resides in root `03_Database_Architecture/` and Stage 3B remains **BLOCKED**.
 
 ## Objective & scope
-Aureole Group BI & Data Science Initiative on synthetic data (15 objectives, §5–§14 of the continuation prompt). Original requirements document **unavailable**; scope taken from the continuation prompts.
+Synthetic development prototype covering 20 synthetic business areas (`14,861` canonical records). Not real Aureole Group or APE operational data.
 
-## Work before this session
-Only screenshots of an earlier session exist (generator, SQL builder, raw-export script, workbooks, a PG 16 load test; 13-vs-24 engineer bug). **No earlier files could be inspected, so nothing earlier is counted as verified.**
-
-## Work this session
-Full rebuild: 29 datasets (14,861 records), raw exports + 1107-item defect log, PG DDL, SQLite test DB, idempotent ETL, 12 KPIs, dashboard, KPI & Sizing/ROI workbooks, 1 ML experiment, 11 tests, documentation, this audit.
+## Work this session (Remediation v2)
+- Formalised Dual-Track Governance (`TRACK_BOUNDARY_AND_GOVERNANCE.md`, root `DEC-016` & `DEC-017`).
+- Remediated `v_equipment_coverage` (1:1 grain, `LEFT JOIN warranty_terms`, `start_date` checks) and `fn_audit()` (PK-only logging).
+- Remediated `etl_pipeline.py` (multi-contract AMC intervals, column-scoped booleans, safe SQLite `UPSERT`).
+- Expanded `test_pipeline.py` to **15 tests** with fresh-clone auto-init and zero `ResourceWarning`s.
+- Corrected quarantined spare-part count to verified **`38`** rows (plus **`31`** invalid-ref tickets).
+- Enriched `Data_Dictionary.xlsx` (`208` cols) and reinforced hypothetical ROI labels in `Sizing_and_ROI_Workbook.xlsx`.
 
 ## Status of 38 requirements
-- BLOCKED BY EXTERNAL DEPENDENCY: 5
-- COMPLETED AND VERIFIED: 13
+- BLOCKED BY EXTERNAL DEPENDENCY: 4
+- COMPLETED AND VERIFIED: 16
 - COMPLETED BUT NOT VERIFIED: 6
 - NOT STARTED: 2
-- PARTIALLY COMPLETED: 12
+- PARTIALLY COMPLETED: 10
 
 ## Important findings
-1. 24 service engineers restored; lifecycle rules all pass.
-2. Defect injector initially double-corrupted cells so the log disagreed with raw files; fixed — log now matches 100%.
-3. ETL reconciles exactly; unrecoverable rows (31 tickets, 33 dependent spare-part rows) are quarantined, not silently dropped.
-4. Synthetic artefacts: 6.9% on-time collection; 23% AMC attach.
-5. ML adds nothing over a priority baseline on synthetic data.
-
-## Outstanding risks
-No PostgreSQL evidence; rebuild may diverge from earlier work; scope assumed; illustrative ROI could be mistaken for fact; nothing pushed to GitHub.
+1. 24 service engineers verified; lifecycle rules all pass.
+2. Defect log matches raw exports (`1107` defects, 100% verified).
+3. ETL reconciles exactly; `31` invalid-ref tickets and `38` dependent spare-part consumption rows are quarantined.
+4. Synthetic artefacts: 6.9% on-time collection; 23.4% AMC attach.
+5. ML adds nothing over priority baseline on synthetic data (`MAE 10.62` vs `9.72`).
 
 ## Final recommendation
-Synthetic development scope: **SUBSTANTIALLY COMPLETE WITH DOCUMENTED GAPS** (not "complete and verified"). Real company implementation: **BLOCKED** by missing company data, approvals and PostgreSQL environment.
+Track 2 Synthetic Sandbox: **REMEDIATED & SQLITE-VERIFIED** (PostgreSQL 15+ runtime remains **NOT EXECUTED**). Real company implementation (Track 1 Stage 3B): **BLOCKED** pending `MC-01`–`MC-06` and authorised company exports.

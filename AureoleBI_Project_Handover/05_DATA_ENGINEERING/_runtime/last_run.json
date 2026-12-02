@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-02T05:28:53.468871",
+ "run_at": "2026-12-02T11:58:51.050074",
  "clean_stats": {
   "customers": {
    "raw": 153,
@@ -32,6 +32,37 @@
   }
  },
  "rows_inserted": {
+  "customers": 0,
+  "entities": 0,
+  "departments": 0,
+  "employees": 0,
+  "finance_cost_ledger": 0,
+  "it_assets": 0,
+  "it_incidents": 0,
+  "marketing_campaigns": 0,
+  "marketing_leads": 0,
+  "products": 0,
+  "engineering_changes": 0,
+  "rnd_projects": 0,
+  "sales_orders": 0,
+  "ar_invoices": 0,
+  "equipment_master": 0,
+  "amc_register": 0,
+  "installations": 0,
+  "sales_order_lines": 0,
+  "service_tickets": 0,
+  "shipments": 0,
+  "suppliers": 0,
+  "items": 0,
+  "inventory_balance": 0,
+  "purchase_orders": 0,
+  "spare_part_consumption": 0,
+  "supplier_performance": 0,
+  "warranty_terms": 0,
+  "work_orders": 0,
+  "qc_inspections": 0
+ },
+ "rows_updated": {
   "customers": 0,
   "entities": 0,
   "departments": 0,

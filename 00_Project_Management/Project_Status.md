@@ -6,7 +6,16 @@
 
 ---
 
-## 1. Stage-by-Stage Status Tracker
+## 1. Dual-Track Repository Governance (`DEC-016`)
+
+| Track | Location | Role | Current Status |
+|---|---|---|---|
+| **Track 1 (Authoritative APE Project)** | `00_Project_Management/`, `02_Data_Readiness/`, `03_Database_Architecture/`, `docs/`, `source_docs/` | Authoritative APE business research, `MC-01`–`MC-06` governance, and proposed `ape_service` architecture (`14` tables, `130` cols, `2` views, `4` triggers). | Stage 3A `READY FOR POSTGRESQL VALIDATION` (`ISS-3A-03` Open); **Stage 3B `BLOCKED`**. |
+| **Track 2 (Synthetic Sandbox)** | `AureoleBI_Project_Handover/` | Isolated synthetic prototype (`aureole_synth`, 29 tables, 14,861 synthetic rows, fictional packaging machinery, illustrative ROI). | Remediated & SQLite-verified; **NOT authoritative APE architecture; PG DDL unexecuted**. |
+
+---
+
+## 2. Stage-by-Stage Status Tracker (Track 1 — Authoritative)
 
 | Stage | Name | Status | Prerequisites Met? | Notes / Blockers |
 |---|---|---|---|---|
@@ -23,7 +32,7 @@
 
 ---
 
-## 2. Management Confirmations Tracker (Workstream B)
+## 3. Management Confirmations Tracker (Workstream B)
 
 All six Stage 2 management confirmations remain **PENDING MANAGEMENT RESPONSE**:
 
@@ -38,7 +47,7 @@ All six Stage 2 management confirmations remain **PENDING MANAGEMENT RESPONSE**:
 
 ---
 
-## 3. Existing Workspace Inventory (Preserved)
+## 4. Existing Workspace Inventory (Preserved)
 
 - `D:\AureoleBI\docs\registers\company-register.md`
 - `D:\AureoleBI\docs\registers\evidence-register.md`
@@ -60,3 +69,4 @@ All six Stage 2 management confirmations remain **PENDING MANAGEMENT RESPONSE**:
 - `D:\AureoleBI\03_Database_Architecture\PostgreSQL_Validation_Report.md`
 - `D:\AureoleBI\03_Database_Architecture\PostgreSQL_Test_Results.xlsx`
 - `D:\AureoleBI\03_Database_Architecture\PostgreSQL_Execution_Log.md`
+- `D:\AureoleBI\AureoleBI_Project_Handover\00_README\TRACK_BOUNDARY_AND_GOVERNANCE.md` (Isolated Track 2 synthetic sandbox)

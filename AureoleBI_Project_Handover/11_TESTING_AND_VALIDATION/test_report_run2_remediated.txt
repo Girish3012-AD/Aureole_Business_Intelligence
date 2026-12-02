@@ -1,0 +1,20 @@
+test_24_service_engineers (test_pipeline.Data.test_24_service_engineers) ... ok
+test_29_datasets (test_pipeline.Data.test_29_datasets) ... ok
+test_generator_deterministic (test_pipeline.Data.test_generator_deterministic) ... ok
+test_labels (test_pipeline.Data.test_labels) ... ok
+test_audit_trigger_pk_only_simulation (test_pipeline.DatabaseLogicSimulation.test_audit_trigger_pk_only_simulation) ... ok
+test_v_equipment_coverage_all_6_cases_and_1_to_1_grain (test_pipeline.DatabaseLogicSimulation.test_v_equipment_coverage_all_6_cases_and_1_to_1_grain) ... ok
+test_etl_multi_contract_amc_no_crash (test_pipeline.ETL.test_etl_multi_contract_amc_no_crash) ... ok
+test_fk_enforced_in_db (test_pipeline.ETL.test_fk_enforced_in_db) ... ok
+test_idempotent_rerun (test_pipeline.ETL.test_idempotent_rerun) ... ok
+test_quarantine_files_exact_counts (test_pipeline.ETL.test_quarantine_files_exact_counts) ... ok
+test_reconciliation (test_pipeline.ETL.test_reconciliation) ... ok
+test_upsert_updates_changed_row_without_duplicate (test_pipeline.ETL.test_upsert_updates_changed_row_without_duplicate) ... ok
+test_kpi_traceable (test_pipeline.KPI.test_kpi_traceable) ... ok
+test_no_orphans_no_dup_pk (test_pipeline.Validation.test_no_orphans_no_dup_pk) ... ok
+test_summary (test_pipeline.Validation.test_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.638s
+
+OK
