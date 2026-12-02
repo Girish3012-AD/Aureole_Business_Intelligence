@@ -1,0 +1,275 @@
+1. Opportunity Comparison
+Based on Aureole Process Equipment Pvt. Ltd.’s public profile—an India-based manufacturer established in 2005 with over 1,000 units supplied to hospitals and pharmaceutical companies, a factory in Malegaon MIDC (Sinnar, Nashik), and a portfolio spanning Horizontal Automatic Autoclaves, Ethylene Oxide (E.T.O) Sterilizers, Pure Steam Generators, and Microprocessor / P.L.C Based Control Systems—four high-value Data Science opportunities stand out.
+
+Option A: Installed-Fleet Predictive Maintenance & AMC Service Optimization (Selected)
+Business Impact: High. Directly reduces emergency warranty dispatch costs from Nashik/Mumbai and increases high-margin Annual Maintenance Contract (AMC) renewals across 1,000+ installed units.
+
+Data Availability: High (Prototype) / Medium (Production). Strong public industrial telemetry benchmarks exist; production relies on PLC cycle logs and service tickets.
+
+Technical Feasibility: High. Well-suited for SQL, statistical reliability analysis, survival modeling, and gradient-boosted classification.
+
+Potential Cost Reduction: High. Cuts unscheduled field-engineer travel, rush spare-part procurement, and repeat site visits.
+
+Implementation Complexity: Medium. Can be deployed in phases—starting with service-ticket analytics before integrating live PLC logs.
+
+Operational Relevance: Very High. Directly ties to their 1,000+ installed base and Microprocessor / P.L.C Based Control Systems.
+
+Option B: Factory Acceptance Testing (FAT) & Quality Control Analytics
+Business Impact: Medium-High. Reduces rework during pre-dispatch sterilization validation (temperature distribution, vacuum leak tests).
+
+Data Availability: Medium. Requires internal QA sheets from the Sinnar factory; public proxies are generic.
+
+Technical Feasibility: High. Statistical Process Control (SPC) and anomaly detection.
+
+Potential Cost Reduction: Medium. Saves factory floor hours and utility costs (steam/electricity) during testing.
+
+Implementation Complexity: Low-Medium. Contained within the factory QA workflow.
+
+Operational Relevance: High. Relevant to pharma/GMP compliance, though narrower in revenue impact than fleet-wide service optimization.
+
+Option C: Raw Material (SS 316L) & Custom BOM Margin Analytics
+Business Impact: High. Protects fabrication margins against stainless steel and valve price volatility.
+
+Data Availability: Low. Heavily dependent on confidential ERP/Tally purchase orders and vendor quotes; hard to prototype credibly without internal data.
+
+Technical Feasibility: Medium. Time-series commodity forecasting + cost variance modeling.
+
+Potential Cost Reduction: High. Optimizes procurement timing and quotation accuracy.
+
+Implementation Complexity: Medium-High. Requires clean ERP integration across procurement and sales.
+
+Operational Relevance: High. Core to custom vessel fabrication.
+
+Option D: B2B Enquiry & Website Lead-Scoring Analytics
+Business Impact: Low-Medium. Prioritizes inbound leads from the Enquiry portal and 50+ product pages.
+
+Data Availability: Low. Requires CRM and Google Analytics history.
+
+Technical Feasibility: High. Standard classification/scoring.
+
+Potential Cost Reduction: Low. Marginal time savings for the sales team.
+
+Implementation Complexity: Low.
+
+Operational Relevance: Medium. Industrial capital equipment sales are relationship-driven, limiting pure web-scoring lift.
+
+2. Selected Opportunity & Exact Business Problem
+Selected Opportunity: Installed-Fleet Predictive Maintenance, Warranty Cost Control & AMC Optimization
+
+Exact Business Problem:
+Pharmaceutical and hospital clients operate autoclaves and sterilizers under strict GMP/infection-control schedules where unplanned downtime halts production or surgeries. When an installed unit fails (e.g., door gasket leak, vacuum pump degradation, solenoid valve sticking, or steam trap failure), Aureole absorbs high reactive costs: emergency engineer dispatch from Nashik/Mumbai, unplanned spare-part logistics, and warranty margin erosion. Without structured analytics linking equipment operating profiles to failure patterns, service remains reactive, spare-parts inventory is guesswork, and AMC pricing is flat rather than risk-adjusted.
+
+Objective: Build an end-to-end analytics and predictive modeling system that identifies high-risk units before failure, quantifies warranty/AMC cost drivers by equipment model and component, and recommends proactive maintenance and spare-part stocking schedules.
+
+3. Data Architecture: Prototype vs. Production
+Transparency Note: No internal Aureole operational data is assumed or invented. The blueprint separates a clearly labelled Prototype Plan (using public benchmarks + domain-realistic synthetic data) from the Production Data Request needed to deploy inside the company.
+
+Required Datasets & Core Columns
+equipment_master: unit_id, model_type (e.g., Horizontal Automatic, Vertical, ETO, Pure Steam), chamber_capacity_liters, control_type (PLC vs. Manual), client_segment (Pharma, Hospital, Lab), region, install_date, warranty_end_date, amc_status.
+
+plc_cycle_logs: log_id, unit_id, cycle_timestamp, cycle_type (Bowie-Dick, Porous, Liquid, Waste), peak_temp_c, peak_pressure_bar, vacuum_leak_rate_mbar_min, come_up_time_min, holding_time_min, alarm_code.
+
+service_tickets: ticket_id, unit_id, reported_date, resolved_date, failure_mode (Gasket, Valve, Vacuum Pump, Sensor, PLC), is_warranty_claim, downtime_hours, engineer_travel_cost_inr, parts_cost_inr, repeat_visit_flag.
+
+spare_parts_usage: usage_id, ticket_id, part_sku, part_category, quantity, unit_cost_inr, lead_time_days.
+
+Public Data Sources (For Prototype)
+AI4I 2020 Predictive Maintenance Dataset (UCI Machine Learning Repository): 10,000 industrial machine records with temperature, rotational/mechanical stress, tool wear, and multi-mode failure labels—ideal for benchmarking failure classification.
+
+NASA C-MAPSS Turbofan Degradation Dataset (Kaggle / NASA): Time-series sensor degradation data for prototyping Remaining Useful Life (RUL) and survival curves.
+
+Domain-Calibrated Synthetic Layer (Python): Generated to mirror autoclave physics (e.g., 121°C / 134°C sterilization cycles, vacuum leak rate drift > 1.3 mbar/min per EN 285 standards) and Indian service economics (INR costs, Nashik/Mumbai dispatch zones).
+
+Data to Request from Aureole (For Production Deployment)
+Installed Base Register (Excel/Tally): 3–5 years of dispatched units, models, client sectors, and AMC renewal history.
+
+Service & Warranty Logs: Breakdown tickets, root-cause notes, parts replaced, technician man-days, and travel/TA-DA expenses.
+
+Sample PLC Cycle Exports: CSV/PDF batch printouts from 10–20 client sites running Microprocessor / P.L.C Based Control Systems (anonymized for client privacy).
+
+Spare Parts Master: Top 30 fast-moving spares with unit cost and vendor lead time.
+
+4. Database Schema & SQL Analysis Requirements
+Relational Schema (PostgreSQL / SQLite)
+SQL
+CREATE TABLE equipment_master (
+    unit_id VARCHAR(20) PRIMARY KEY,
+    model_type VARCHAR(60) NOT NULL,
+    chamber_capacity_liters INT,
+    client_segment VARCHAR(30),
+    region VARCHAR(40),
+    install_date DATE NOT NULL,
+    warranty_end_date DATE,
+    amc_status VARCHAR(20)
+);
+
+CREATE TABLE plc_cycle_logs (
+    log_id BIGSERIAL PRIMARY KEY,
+    unit_id VARCHAR(20) REFERENCES equipment_master(unit_id),
+    cycle_timestamp TIMESTAMP NOT NULL,
+    peak_temp_c NUMERIC(5,2),
+    peak_pressure_bar NUMERIC(4,2),
+    vacuum_leak_rate NUMERIC(5,3),
+    come_up_time_min NUMERIC(5,2),
+    alarm_code VARCHAR(20)
+);
+
+CREATE TABLE service_tickets (
+    ticket_id VARCHAR(20) PRIMARY KEY,
+    unit_id VARCHAR(20) REFERENCES equipment_master(unit_id),
+    reported_date DATE NOT NULL,
+    resolved_date DATE,
+    failure_mode VARCHAR(50),
+    is_warranty_claim BOOLEAN,
+    downtime_hours NUMERIC(6,2),
+    travel_cost_inr NUMERIC(10,2),
+    parts_cost_inr NUMERIC(10,2),
+    repeat_visit_flag BOOLEAN
+);
+Key SQL Analysis Requirements
+MTBF (Mean Time Between Failures) by Model: Window functions (LAG(reported_date) OVER (PARTITION BY unit_id ORDER BY reported_date)) to compute inter-failure intervals across Horizontal Automatic Autoclaves vs. Vertical Autoclaves.
+
+Pareto (80/20) Cost Analysis: Cumulative sum (SUM() OVER (ORDER BY total_cost DESC)) to identify the top 20% of failure modes driving 80% of warranty and travel spend.
+
+First-Time Fix Rate (FTFR): Percentage of tickets resolved without repeat_visit_flag = TRUE, segmented by region and failure mode.
+
+Pre-Failure Sensor Drift Extraction: Joining plc_cycle_logs to service_tickets over a 14-day lookback window before each breakdown to engineer rolling averages and slope features.
+
+5. Python Workflow, Statistics & Machine Learning
+Python Analysis Workflow
+Ingestion & Validation (pandas, pandera): Enforce schema checks (e.g., sterilization temp between 115°C–140°C, no negative downtime).
+
+Feature Engineering (numpy, scipy):
+
+Rolling 7-day and 30-day mean/std of vacuum_leak_rate and come_up_time_min.
+
+Cumulative cycle count since last gasket/valve replacement.
+
+Rate of change (linear slope) of come-up time—an early indicator of steam trap fouling or heater scaling.
+
+Exploratory & Cost Analysis: Segment failure rates by client type (24/7 Pharma vs. single-shift Hospital) and equipment age.
+
+Statistical Methods
+Weibull Reliability & Kaplan-Meier Survival Analysis (lifelines): Estimate the probability of component survival (e.g., door gaskets, vacuum seals) over cumulative cycles to set data-backed preventive maintenance intervals.
+
+Statistical Process Control (SPC / EWMA Charts): Flag subtle upward drift in vacuum leak rate before it breaches the 1.3 mbar/min validation threshold.
+
+Hypothesis Testing (Mann-Whitney U / Chi-Square): Verify whether failure rates or warranty costs differ significantly between equipment models or regional water-quality zones (hard water accelerates scaling in Pure Steam Generators).
+
+Machine Learning Approach (Justified)
+ML is justified only for multi-sensor failure prediction where threshold rules trigger too many false alarms.
+
+Problem Framing: Binary/multi-class classification predicting probability of breakdown within the next 14 days (target_fail_14d).
+
+Model Selection: Start with a Logistic Regression baseline, then train XGBoost / LightGBM with class-weight balancing (scale_pos_weight) for imbalanced failure events.
+
+Validation Strategy: Time-based split (train on Months 1–18, validate on Months 19–24) grouped by unit_id to prevent data leakage.
+
+Explainability (SHAP): Generate per-unit reason codes (e.g., "High risk: 14-day vacuum leak slope +0.42 mbar/min and 1,150 cycles since last gasket change") so field engineers trust the alert.
+
+6. Power BI Dashboard Design
+Design a 3-page executive and operational report connected to the SQL database:
+
+Page 1: Executive Service & Warranty P&L
+
+KPI Cards: Total Warranty Spend (INR), Fleet Uptime %, Active AMC Renewal Rate %, First-Time Fix Rate %.
+
+Visuals: Pareto chart of failure modes by total cost; regional map/bar chart of emergency dispatch costs; monthly trend of reactive vs. preventive service spend.
+
+Page 2: Fleet Health & Predictive Risk Watchlist
+
+Visuals: Risk-tiered unit table (High / Medium / Low failure probability in next 14 days) with SHAP top risk driver; scatter plot of Cumulative Cycles vs. Vacuum Leak Drift; drill-through to individual unit_id sensor history.
+
+Page 3: Spare Parts & AMC Optimization
+
+Visuals: Forecasted 30-day spare-part demand by SKU; Weibull survival curves by component; AMC profitability matrix (AMC Revenue vs. Actual Service Cost per client segment).
+
+Core DAX Measures: Warranty Cost % of Revenue, MTBF (Days), Preventable Dispatch Savings (INR), and Rolling 30D Alarm Rate.
+
+7. Business Insights, Decisions & Impact Measurement
+Key Insights to Investigate
+Which 3–4 components (e.g., silicone door gaskets, solenoid valves, PT-100 sensors) account for >70% of emergency dispatches?
+
+Do specific regions show faster scaling/degradation in Multi Column Distillation Plants and steam generators due to feed-water hardness?
+
+Which out-of-warranty units have high failure risk and are prime targets for proactive AMC conversion?
+
+Decision Recommendations
+Shift to Cycle-Based Preventive Kits: Replace fixed calendar servicing with cycle-count triggers derived from Weibull survival curves.
+
+Pre-Position High-Failure Spares: Stock top 10 fast-moving spares in regional service hubs or bundled with AMC contracts to boost First-Time Fix Rate.
+
+Launch Tiered "Smart AMC" Offering: Offer Pharma clients predictive health reports from their PLC logs as a premium AMC tier.
+
+Business Impact Measurement (KPIs)
+Emergency Dispatch Reduction: Target 20–30% drop in unscheduled breakdown visits within 6 months of pilot rollout.
+
+First-Time Fix Rate (FTFR): Increase from baseline to >85% by sending engineers with the exact predicted part.
+
+Warranty Cost Savings Formula:
+
+Net Savings
+=
+(
+Avoided Emergency Visits
+×
+Avg. Travel & Labor Cost
+)
++
+Reduced Repeat Visits
+−
+Preventive Kit Cost
+Net Savings=(Avoided Emergency Visits×Avg. Travel & Labor Cost)+Reduced Repeat Visits−Preventive Kit Cost
+AMC Conversion Lift: Track % of high-risk out-of-warranty clients converted to annual contracts.
+
+8. GitHub Repository & Presentation Structure
+GitHub Repository Structure
+Plaintext
+aureole-fleet-predictive-maintenance/
+├── README.md                  # Executive summary, architecture diagram, ROI framing
+├── data/
+│   ├── raw/                   # Public AI4I benchmark + synthetic generator config
+│   └── processed/             # Cleaned feature tables (gitignored if large)
+├── sql/
+│   ├── 01_schema.sql          # DDL for equipment, PLC logs, service tickets
+│   └── 02_kpi_queries.sql     # MTBF, Pareto, FTFR, 14-day pre-failure window
+├── src/
+│   ├── generate_synthetic.py  # Domain-calibrated autoclave & service data generator
+│   ├── features.py            # Rolling sensor drift & cycle-count features
+│   ├── survival_analysis.py   # Weibull & Kaplan-Meier component reliability
+│   └── train_model.py         # Time-split XGBoost + SHAP explainability
+├── notebooks/
+│   └── 01_eda_and_validation.ipynb
+├── powerbi/
+│   ├── fleet_health_dashboard.pbix
+│   └── screenshots/           # High-res PNGs for README and deck
+└── presentation/
+    └── Aureole_DS_Proposal.pdf
+Final Presentation Structure (10–12 Slides for Management & Recruiters)
+Title & Executive Hook: Turning Aureole’s 1,000+ installed sterilizers into a proactive, high-margin service engine.
+
+The Business Problem: Why reactive maintenance hurts both Pharma/Hospital uptime and Aureole’s warranty margins.
+
+Opportunity Matrix: Why Predictive Maintenance & AMC Optimization beat 3 other manufacturing use cases.
+
+Prototype Architecture: End-to-end flow (SQL → Python/Weibull/XGBoost → Power BI), clearly distinguishing prototype vs. production data.
+
+Key Findings (Prototype): Pareto cost drivers and component survival curves.
+
+Predictive Model Performance: Precision/Recall on 14-day failure alerts + SHAP explainability example for a field engineer.
+
+Power BI Live Walkthrough: 3-screen showcase (Executive P&L, Risk Watchlist, Spares Planning).
+
+90-Day Pilot Roadmap: How to run a zero-disruption pilot on 25–50 units using existing service tickets + PLC exports.
+
+Expected Financial Impact: Conservative ROI model (dispatch savings + AMC renewal lift).
+
+Next Steps & Data Request: Exact 4-file checklist needed from Aureole to move from prototype to pilot.
+
+Ready to build the prototype? Pick a starting point:
+
+Write the synthetic autoclave data generator in Python
+
+Generate the complete SQL KPI query pack
+
+Draft a cold outreach pitch for Aureole's management

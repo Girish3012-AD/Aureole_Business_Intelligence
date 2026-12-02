@@ -1,0 +1,22 @@
+# Secrets & local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Confidential / authorised company data directories (NEVER commit real extracts)
+data/raw/
+data/staging/
+data/processed/
+
+# Python / OS / Office temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db

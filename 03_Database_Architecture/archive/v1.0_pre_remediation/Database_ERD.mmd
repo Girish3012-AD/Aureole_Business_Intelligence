@@ -1,0 +1,122 @@
+erDiagram
+    customer_reference ||--o{ equipment_master : "owns / operates"
+    customer_reference ||--o{ amc_contracts : "holds"
+    warranty_reference ||--o{ equipment_master : "governs policy"
+    equipment_master ||--o{ amc_contracts : "covered by"
+    equipment_master ||--o{ service_tickets : "experiences"
+    amc_contracts ||--o{ service_tickets : "covers (optional)"
+    service_tickets ||--o{ service_tickets : "parent_ticket_id (repeat visit)"
+    service_tickets ||--o{ service_assignments : "dispatched via"
+    engineer_reference ||--o{ service_assignments : "assigned to"
+    service_tickets ||--o{ spare_parts_usage : "consumes"
+    spare_parts_master ||--o{ spare_parts_usage : "catalogues"
+
+    customer_reference {
+        varchar customer_id PK "Surrogate CUST_xxxx"
+        varchar client_segment
+        varchar region
+        varchar state_or_country
+        boolean is_key_account
+        boolean active_flag
+    }
+
+    warranty_reference {
+        varchar warranty_policy_id PK
+        varchar model_type
+        smallint standard_warranty_months
+        boolean parts_covered
+        boolean labour_covered
+        boolean travel_covered
+        date effective_from
+        date effective_to
+    }
+
+    equipment_master {
+        varchar unit_id PK
+        varchar model_type
+        varchar product_family
+        int chamber_capacity_liters
+        varchar control_type
+        varchar customer_id FK
+        varchar warranty_policy_id FK
+        date install_date
+        date warranty_start_date
+        date warranty_end_date
+        varchar lifecycle_status
+    }
+
+    amc_contracts {
+        varchar amc_contract_id PK
+        varchar unit_id FK
+        varchar customer_id FK
+        varchar contract_type
+        date start_date
+        date end_date
+        numeric annual_fee_inr
+        smallint entitled_pm_visits
+        varchar renewal_status
+    }
+
+    engineer_reference {
+        varchar engineer_id PK "Surrogate ENG_xxx"
+        varchar home_base_region
+        varchar skill_tier
+        varchar employment_type
+        boolean active_flag
+    }
+
+    service_tickets {
+        varchar ticket_id PK
+        varchar unit_id FK
+        varchar amc_contract_id FK
+        varchar parent_ticket_id FK
+        timestamptz reported_at
+        timestamptz resolved_at
+        varchar ticket_type
+        varchar failure_mode
+        varchar severity
+        varchar ticket_status
+        boolean is_warranty_claim
+        numeric downtime_hours
+        boolean first_time_fix_flag
+        boolean repeat_visit_flag
+        numeric travel_cost_inr
+        numeric labour_cost_inr
+        numeric parts_cost_inr
+    }
+
+    service_assignments {
+        bigserial assignment_id PK
+        varchar ticket_id FK
+        varchar engineer_id FK
+        smallint visit_number
+        timestamptz assigned_at
+        timestamptz site_arrival_at
+        timestamptz site_departure_at
+        varchar visit_outcome
+        numeric travel_distance_km
+        numeric travel_cost_inr
+        numeric allowance_inr
+    }
+
+    spare_parts_master {
+        varchar part_sku PK
+        varchar part_name
+        varchar part_category
+        varchar uom
+        numeric standard_unit_cost_inr
+        smallint standard_lead_time_days
+        varchar criticality_tier
+    }
+
+    spare_parts_usage {
+        bigserial usage_id PK
+        varchar ticket_id FK
+        varchar part_sku FK
+        numeric quantity
+        numeric unit_cost_inr
+        numeric line_cost_inr
+        boolean is_warranty_covered
+        smallint actual_lead_time_days
+        date replaced_at
+    }
