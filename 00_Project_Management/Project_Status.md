@@ -1,78 +1,105 @@
 # Aureole Group BI & Data Science Initiative — Project Status
 
-- **Last Updated:** 2026-12-02
-- **Current Phase:** Stage 3A — Minimum Viable Database Architecture (`COMPLETE — Technical Validation PostgreSQL 16.14 PASS`) / Stage 3B Prepared (`BLOCKED`)
-- **Pilot Target (Proposed):** Aureole Process Equipment Pvt. Ltd. (APE) — Service Operations Analytics
+- **Last Updated:** `2026-12-04` *(Batch 4, Slice 1 — Governance Synchronisation & Gate 1 Option B `139/139` Reconciliation)*
+- **Git Anchor at Slice Start:** `a7cd02bacf9deceac784a1cd98899d7a4602887d` (`main`)
+- **Current Phase:** **Stage 3A Complete (Technical Validation PostgreSQL `16.14` PASS)** | **Batches 1–3 Complete (Workstream A Prep)** | **Stage 3B `BLOCKED`** | **Batch 4 (`Slices 1–4`) Approved Scope (`Slice 1` Formally Accepted & Completed; `Slices 2–4` Not Started)**
+- **Pilot Target (Proposed):** Aureole Process Equipment Pvt. Ltd. (`CR-01` / APE) — Service Operations, Warranty, AMC & Spare Parts Analytics
+- **Intended Target Stack (`Track 1`):** `FastAPI + Python` backend, `React + TypeScript` frontend, `PostgreSQL 16` (`ape_service` schema)
 
 ---
 
-## 1. Dual-Track Repository Governance (`DEC-016`)
+## 1. Dual-Track Repository Governance (`DEC-016` & `DEC-017`)
 
-| Track | Location | Role | Current Status |
+| Track | Directories | Scope & Architecture | Current Status |
 |---|---|---|---|
-| **Track 1 (Authoritative APE Project)** | `00_Project_Management/`, `02_Data_Readiness/`, `03_Database_Architecture/`, `docs/`, `source_docs/` | Authoritative APE business research, `MC-01`–`MC-06` governance, and proposed `ape_service` architecture (`14` tables, `130` cols, `2` views, `4` triggers). | Stage 3A Technical Validation **`COMPLETE` (`ISS-3A-03` = `PASS` on PG `16.14`)**; **Stage 3B `BLOCKED`**. |
-| **Track 2 (Synthetic Sandbox)** | `AureoleBI_Project_Handover/` | Isolated synthetic prototype (`aureole_synth`, 29 tables, 14,861 synthetic rows, fictional packaging machinery, illustrative ROI). | Remediated & SQLite-verified; **NOT authoritative APE architecture; PG DDL unexecuted**. |
+| **Track 1 (Authoritative APE Project)** | `00_Project_Management/`, `01_Requirements_and_Stakeholders/`, `02_Business_Problems_and_Requirements/`, `02_Data_Readiness/`, `03_Database_Architecture/`, `03_Data_Requirements/`, `docs/`, `source_docs/`, `scripts/` | Verified Stage 1–2 research, `MC-01`–`MC-06` governance, Batch 1–3 requirements/source/field engineering baselines (`01`–`07`, `16`), and authoritative `ape_service` schema (`14` base tables, `130` columns, `14` PKs, `16` FKs, `1` `UNIQUE`, `38` `CHECK`s, `15` `idx_*` reporting indexes, `2` views, `4` triggers). | Stage 3A technical validation **`COMPLETE` (`ISS-3A-03 = PASS` on isolated PG `16.14`)**; Batches 1–3 **`COMPLETE` (`0` reqs approved, `0` data files received)**; **Stage 3B `BLOCKED`**; Batch 4 Slices 1–4 **`APPROVED SCOPE`** (`DEC-020`). |
+| **Track 2 (Synthetic Development Sandbox)** | `AureoleBI_Project_Handover/` | Isolated synthetic prototype (`aureole_synth`: `29` synthetic CSV datasets, `208` columns, `14,861` canonical synthetic rows across fictional packaging machinery, `6` messy raw exports, `1,107` injected defects, `14,792` loaded into SQLite, `69` quarantined, `12` SQL KPI queries, HTML dashboard, 1 ML resolution-time benchmark test, illustrative Sizing/ROI workbook). | **Remediated Historical SQLite Checkpoint (`03d911a`: `15/15` unit tests, `88/88` manifest hashes).** PostgreSQL DDL **unexecuted**; SQLite `julianday()` portability, persisted staging CSVs (`REQ-19`), unverified live browser HTML test, workbook cache & runtime-log manifest caveats remain unresolved. **Never authoritative APE data or approval proof.** |
 
 ---
 
-## 2. Stage-by-Stage Status Tracker (Track 1 — Authoritative)
+## 2. Technical Readiness vs. Management & Data Readiness
 
-| Stage | Name | Status | Prerequisites Met? | Notes / Blockers |
+- **Workstream A (Technical & Analytical Preparation — Unblocked in Isolated Env):**
+  - PostgreSQL `16.14` technical DDL validation (`ISS-3A-03`) passed cleanly (`17/17` groups, `0` failed).
+  - Batch 1–3 engineering baselines (`01`–`07`, `16`) and automated Batch 3 QA (`91/91` passed) are complete and committed at `a7cd02b`.
+  - Four sequential technical/governance prep slices (**Batch 4 Slices 1–4**, `DEC-020` / `DEC-021`) are approved as scoped work (`Slice 1` formally accepted & completed; `Slices 2–4` not started).
+- **Workstream B (Company Validation, Approvals & Real Data — Strictly `BLOCKED`):**
+  - **`MC-01`–`MC-06`:** All **`6/6` remain `PENDING MANAGEMENT RESPONSE`**.
+  - **Requirements Sign-Off:** **`0/52` approved** (Batch 1 `REQ-SIM-01`–`24` remain `E4` hypothetical; Batch 2 `52` requirements remain unapproved `E3`/`E4`).
+  - **Company Data Receipt:** **`0` operational files received** (`PM01` Equipment Master, `PM06` Service Tickets, `PM05` AMC Register, documentary `PM04` Warranty Policy, optional `PM11`/`PM12` Tier 2 all unreceived).
+  - **Real-Data Ingestion & Stage 3B:** **`NOT STARTED` / `BLOCKED`** (`1/10` Stage 3B entry gates `MET`, `4/10` `PARTIAL/PREPARED`, `5/10` `NOT MET`).
+  - **Production Deployment / Least-Privilege DB Users / Git Push:** **`NOT AUTHORISED`**.
+
+---
+
+## 3. Verified Completed Milestones & Supporting Evidence
+
+1. **Stage 1 & Stage 2 Research and Data Readiness (`COMPLETE` — Verdict `NO` for Real Data):**
+   - `company-register.md`, `evidence-register.md`, `opportunity-matrix.md`, `data-inventory.md`, `Updated_Data_Readiness_Report.md`, verbatim `6/6` Research Pack recovery (`source_docs/research_pack/`), `Aureole_Data_Inventory.xlsx`, and `Data_Access_and_Authorisation_Register.xlsx`.
+2. **Track 2 Governance & Sandbox Remediation (`03d911a0d7a60dd544c34ad75af8856e1b3cbd65`, `DEC-016`/`DEC-017`):**
+   - Separated Track 1 & Track 2 permanently; remediated sandbox SQLite ETL/tests (`15/15` unit tests, `14,861` synthetic records -> `14,792` loaded + `69` quarantined, `1,107` defects, `12` KPI queries, `88/88` manifest hashes at checkpoint). Historical Track 2 caveats (unexecuted PG DDL, `julianday()` SQLite syntax, unpersisted staging CSVs, unverified browser rendering, formula-cache/manifest caveats) remain preserved.
+3. **Stage 3A PostgreSQL `16.14` Validation (`f19a0e885f2ac38eae417279629279dbcd8cc7e3`, `DEC-018`/`DEC-019`):**
+   - Executed [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) (`v2.0`) on isolated PostgreSQL `16.14` (`aureole_ape_dev`, schema `ape_service`): `14` base tables, `130` columns (`14/14` & `130/130` parity with [Data_Dictionary.xlsx](file:///D:/AureoleBI/03_Database_Architecture/Data_Dictionary/Data_Dictionary.xlsx)), `16` FKs, `15` `idx_*` indexes, `2` views, `4` triggers, and `17/17` test groups (`PG-T01`–`11` + `PG-S01`–`06`) **PASS (`ISS-3A-03` closed)**. Zero company or synthetic data loaded; production least-privilege DB roles (`REM-TECH-01`) remain pending.
+4. **Management Walkthrough & Data Collection Package (`1b9e292490c1203f68a3bd60d6650d8e2ebd2d7e`):**
+   - Prepared [Management_Walkthrough_Guide.md](file:///D:/AureoleBI/00_Project_Management/Management_Walkthrough_Guide.md), [Management_Meeting_Agenda.md](file:///D:/AureoleBI/00_Project_Management/Management_Meeting_Agenda.md), [Stakeholder_Responsibility_Matrix.md](file:///D:/AureoleBI/00_Project_Management/Stakeholder_Responsibility_Matrix.md), [Data_Collection_Execution_Guide.md](file:///D:/AureoleBI/02_Data_Readiness/Data_Collection_Execution_Guide.md), [Data_Collection_Tracker.xlsx](file:///D:/AureoleBI/02_Data_Readiness/Data_Collection_Tracker.xlsx) (`14` Excel formulas, `14` actions, `10` gates: `1` `MET`, `4` `PARTIAL`, `5` `NOT MET`), [Data_Request_Communication_Templates.md](file:///D:/AureoleBI/02_Data_Readiness/Data_Request_Communication_Templates.md), and [Stage_3B_Management_Readiness_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Stage_3B_Preparation/Stage_3B_Management_Readiness_Report.md).
+5. **Batches 1–3 Traceable Requirements & Data Baselines (`a7cd02bacf9deceac784a1cd98899d7a4602887d`):**
+   - **Batch 1 (`01_Requirements_and_Stakeholders/`):** `01`, `02`, `03`, `16`, `Batch1_Final_Verification_Report.md` — `6/6` simulated personas, `6/6` simulated interviews, `24/24` simulated `REQ-SIM-01`–`24` (`E4` & pending).
+   - **Batch 2 (`02_Business_Problems_and_Requirements/`):** `04`, `05`, `Batch2_*` — `14` BPs, `18` OPPs, `23` `MAP-*` rows, `52` unique requirements (`0` approved), `22` open questions, `REQ-KPI-03` (`MTBF`) blocked on `4` `MC-04` criteria, `965` COM-verified Excel formulas (`0` errors).
+   - **Batch 3 (`03_Data_Requirements/` + `scripts/qa/validate_batch3_remediation.py`):** `06`, `07`, `Batch3_*` — `30` sources (`SRC-01`–`30`), `195` active `SMAP` rows (`SMAP-001`–`197` with `SMAP-123` & `SMAP-125` retired), `174` field requirements (`FLD-001`–`174`: `130` DDL + `15` view + `14` proposed extensions + `9` deferred + `6` unknown), `48` unmixed validation rules across `9` canonical categories, `130/130` 3-way column parity, `52/52` traceability synced (`0` drift), `2,545` COM formulas (`0` errors), and **`91/91` QA checks PASS** (historical checkpoint hashes preserved untouched).
+
+---
+
+## 4. Stage-by-Stage Status Tracker (Track 1 — Authoritative)
+
+| Stage | Name | Status | Prerequisites Met? | Current Scope & Blockers |
 |---|---|---|---|---|
-| **Stage 1** | Research & Business Understanding | `COMPLETE` | Yes | Public research, `company-register.md`, `evidence-register.md`, `opportunity-matrix.md` completed. Original 6-file Research Pack recovered verbatim to `source_docs/research_pack/` (`RECOVERY_STATUS.md`); `aureole_stage1_report.md` remains unavailable and was not fabricated. |
-| **Stage 2** | Data Inventory & Readiness Assessment | `COMPLETE` | Yes | `Aureole_Data_Inventory.xlsx`, `Data_Access_and_Authorisation_Register.xlsx`, and 4 Stage 2 reports completed. Pilot readiness verdict: **NO** (0 internal datasets confirmed). |
-| **Stage 3A** | Minimum Viable Database Architecture (`PROPOSED`) | `COMPLETE (Technical Validation PASS)` | Yes (Workstream A) | Controlled technical remediation (`v2.0`) closed `ISS-3A-01`, `02`, `04`, `05`, `06`. Live **PostgreSQL `16.14`** execution (`aureole_ape_pg16` / `aureole_ape_dev`, schema `ape_service`, `2026-12-02`) closed **`ISS-3A-03` = `PASS`**: DDL clean + idempotent (`14` tables, `130` cols live DD parity, `14` PKs, `16` FKs, `1` `UNIQUE`, `38` `CHECK`s, `15` `idx_*` indexes, `4` triggers, `2` views); `11/11` core groups (`PG-T01`–`PG-T11`) and `6/6` supplemental groups (`PG-S01`–`PG-S06`) passed (`0` failed); container safely stopped. Note: production least-privilege `ROLE` config & Stage 3B calibration remain pending; **BI solution is NOT complete**. See [PostgreSQL_16_Validation_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Validation/PostgreSQL_16_Validation_Report.md). |
-| **Stage 3B** | Management Validation & Schema Finalisation | `BLOCKED` | **No** | Complete Stage 3B onboarding & executive coordination package prepared: [Management_Walkthrough_Guide.md](file:///D:/AureoleBI/00_Project_Management/Management_Walkthrough_Guide.md), [Management_Meeting_Agenda.md](file:///D:/AureoleBI/00_Project_Management/Management_Meeting_Agenda.md), [Stakeholder_Responsibility_Matrix.md](file:///D:/AureoleBI/00_Project_Management/Stakeholder_Responsibility_Matrix.md), [Data_Collection_Execution_Guide.md](file:///D:/AureoleBI/02_Data_Readiness/Data_Collection_Execution_Guide.md), [Data_Request_Communication_Templates.md](file:///D:/AureoleBI/02_Data_Readiness/Data_Request_Communication_Templates.md), [Data_Collection_Tracker.xlsx](file:///D:/AureoleBI/02_Data_Readiness/Data_Collection_Tracker.xlsx), [Stage_3B_Management_Readiness_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Stage_3B_Preparation/Stage_3B_Management_Readiness_Report.md), `PM01`/`PM06`/`PM05`/`PM04` specs, and 130-col Source-to-Target Mapping. **Remains `BLOCKED`** pending all 10 entry criteria (`1` met, `4` partial/prepared, `5` blocked on `MC-01`–`MC-06` & authorised samples). |
-| **Stage 4** | Data Engineering & ETL Pipeline | `NOT STARTED` | **No** | Blocked on Stage 3B schema finalisation and ERP/export format confirmation (`MC-03`, `T01`–`T07`). |
-| **Stage 5** | Business Intelligence & Dashboards | `NOT STARTED` | **No** | Blocked on Stage 4 curated data layer and validated KPI definitions. |
-| **Stage 6** | Advanced Analytics & Data Science | `NOT STARTED` | **No** | Blocked on linked historical service data (and `PM14`/`DS-APE-06` PLC logs for predictive maintenance). |
-| **Stage 7** | Business Impact & Pilot Validation | `NOT STARTED` | **No** | Blocked on Stage 5/6 deployment and baseline measurement. |
-| **Stage 8** | Management Proposal & Executive Presentation | `NOT STARTED` | **No** | Pending pilot outcomes / formal proposal assembly. |
-| **Stage 9** | Group-Wide Expansion | `NOT STARTED` | **No** | Blocked on APE pilot evaluation, management approval, and `MC-01` entity scope confirmation. |
+| **Stage 1** | Research & Business Understanding | `COMPLETE` | Yes | Public/registry baseline + Batch 1 simulated personas (`E4`); `REM-DOC-01`/`02` preserved. |
+| **Stage 2** | Data Inventory & Readiness Assessment | `COMPLETE` | Yes | `MC-01`–`MC-06` `PENDING`; `0` internal files received; Batches 2 & 3 complete (`0` reqs approved). |
+| **Stage 3A** | Minimum Viable Database Architecture (`PROPOSED`) | `COMPLETE (Technical Validation PASS)` | Yes (Workstream A) | PG `16.14` (`ISS-3A-03`) closed (`14` tables, `130` cols, `17/17` groups); least-privilege `ROLE`s (`REM-TECH-01`), Stage 3B calibration & upstream errata (`REM-TECH-02`, DD/ERD/PM typos) remain pending/deferred. |
+| **Stage 3B** | Management Validation & Schema Finalisation | **`BLOCKED`** | **No** | Walkthrough package ready; execution strictly `BLOCKED` (`1 MET`, `4 PARTIAL`, `5 NOT MET` — `MC-01`–`MC-06`, pilot mandate, Data Owner release, `0` samples). |
+| **Stage 4** | Data Engineering & ETL Pipeline | `NOT STARTED` | **No** | Blocked on Stage 3B sign-off & `MC-03` systems (`T01`–`T07`); Batch 4 Slices 2–3 prepare isolated DDL & gatekeeper CLI only. |
+| **Stage 5** | Business Intelligence & Dashboards | `NOT STARTED` | **No** | Blocked on Stage 4 curated data & `MC-02`/`MC-04` KPI sign-off; Batch 4 Slice 4 prepares proposed KPI spec only. |
+| **Stage 6** | Advanced Analytics & Data Science | `NOT STARTED` | **No** | Blocked on linked historical data (`PM14` PLC telemetry deferred per `DEC-006`). |
+| **Stage 7** | Business Impact & Pilot Validation | `NOT STARTED` | **No** | Blocked on Stage 5/6 deployment & `MC-05` sponsor evaluation. |
+| **Stage 8** | Management Proposal & Executive Presentation | `NOT STARTED` | **No** | Pending verified Stage 7 pilot outcomes. |
+| **Stage 9** | Group-Wide Expansion | `NOT STARTED` | **No** | Blocked on APE pilot success & `MC-01` (`APT`, `MAH`, disputed entities excluded). |
 
 ---
 
-## 3. Management Confirmations Tracker (Workstream B)
+## 5. Batch 4 Approved Scope & Current Execution Position (`DEC-020`)
 
-All six Stage 2 management confirmations remain **PENDING MANAGEMENT RESPONSE**:
+Batch 4 comprises **four sequential Workstream A preparation slices** using existing directories (`DEC-020` approved scope only — **not** approval of business requirements or Stage 3B):
 
-| ID | Confirmation Item | Target | Status | Impact on Initiative |
-|---|---|---|---|---|
-| **MC-01** | Ownership & management relationships (Adyukta Foods, Mackea Protech, Horus International) | Group / All | `PENDING MANAGEMENT RESPONSE` | Blocks Group scope & Stage 9 |
-| **MC-02** | APE AMC programme existence, contract structure & service-call logging process | APE | `PENDING MANAGEMENT RESPONSE` | Blocks Stage 3B schema finalisation |
-| **MC-03** | Exact ERP, accounting & operational systems used per entity | APE, APT, MAH, Auraazion | `PENDING MANAGEMENT RESPONSE` | Blocks Stage 4 ETL connectors |
-| **MC-04** | Formal confirmation of APE Service Operations as Pilot #1 | APE | `PENDING MANAGEMENT RESPONSE` | Blocks Pilot execution mandate |
-| **MC-05** | Internal Management Sponsor identification | Group / APE | `PENDING MANAGEMENT RESPONSE` | Blocks governance sign-off |
-| **MC-06** | Designated Data Owner & Anonymised Extraction Authoriser | APE / Group | `PENDING MANAGEMENT RESPONSE` | Blocks `PM01`/`PM06`/`PM04` export |
+1. **Slice 1 — Project Management & Governance Synchronisation:** **`ACCEPTED & COMPLETED (Closed 2026-12-03 — DEC-021)`** *(Reconciled under Gate 1 Option B `2026-12-04` via [Batch4_Slice1_Final_Verification_Report.md](file:///D:/AureoleBI/00_Project_Management/Batch4_Slice1_Final_Verification_Report.md): **`139/139`** PM QA PASS incl. live Excel `16.0` COM `B25:B30` — historically `137/137` pre-`DEC-021` & `124/124` pre-remediation — `91/91` Batch 3 QA PASS, `208/208` baseline hashes intact; awaiting explicit Slice 2 remediation & review).*
+2. **Slice 2 — Proposed PostgreSQL Staging & RBAC SQL Extensions (`REM-TECH-01`, `EXT-01/02`):** **`APPROVED SCOPE — NOT STARTED`** *(Gated on Slice 1 review; isolated PG `16.14` dev validation only; `Database_Schema.sql` v2.0 untouched).*
+3. **Slice 3 — Pre-Ingestion Export Receipt & PII Gatekeeper CLI (`Stage 3B Steps 2 & 5`):** **`APPROVED SCOPE — NOT STARTED`** *(Gated on Slice 2 review; synthetic fixtures only).*
+4. **Slice 4 — Proposed Pre-Validation KPI & Analytical Specification (`REQ-KPI-01`–`09`):** **`APPROVED SCOPE — NOT STARTED`** *(Gated on Slice 3 review; `MTBF`/SLA/GST formulas strictly held `BLOCKED`).*
 
 ---
 
-## 4. Existing Workspace Inventory (Preserved)
+## 6. Management Confirmations & Outstanding Blockers
 
-- `D:\AureoleBI\docs\registers\company-register.md`
-- `D:\AureoleBI\docs\registers\evidence-register.md`
-- `D:\AureoleBI\docs\analysis\opportunity-matrix.md`
-- `D:\AureoleBI\docs\stage2\Aureole_Data_Inventory.xlsx`
-- `D:\AureoleBI\docs\stage2\Data_Access_and_Authorisation_Register.xlsx`
-- `D:\AureoleBI\docs\stage2\Available_Data_Report.md`
-- `D:\AureoleBI\docs\stage2\Missing_Data_Report.md`
-- `D:\AureoleBI\docs\stage2\Updated_Data_Readiness_Report.md`
-- `D:\AureoleBI\docs\stage2\data-inventory.md`
-- `D:\AureoleBI\source_docs\SOURCE_INDEX.md` (plus 6 verbatim recovered Research Pack files under `source_docs\research_pack\`)
-- `D:\AureoleBI\docs\stage1\RECOVERY_STATUS.md`
-- `D:\AureoleBI\README.md`
-- `D:\AureoleBI\00_Project_Management\Workspace_Inspection_Report.md`
-- `D:\AureoleBI\00_Project_Management\Immediate_Execution_Summary.md`
-- `D:\AureoleBI\00_Project_Management\Remaining_Work_Register.md`
-- `D:\AureoleBI\00_Project_Management\Management_Walkthrough_Guide.md`, `Management_Meeting_Agenda.md`, & `Stakeholder_Responsibility_Matrix.md`
-- `D:\AureoleBI\02_Data_Readiness\Management_Confirmation_Request.md`
-- `D:\AureoleBI\02_Data_Readiness\Initial_Data_Request_Checklist.xlsx`
-- `D:\AureoleBI\02_Data_Readiness\Data_Collection_Execution_Guide.md`, `Data_Request_Communication_Templates.md`, & `Data_Collection_Tracker.xlsx` (unified 4-sheet + summary tracker)
-- `D:\AureoleBI\02_Data_Readiness\Data_Governance_and_Anonymisation_Checklist.md`
-- `D:\AureoleBI\02_Data_Readiness\Stage_3B_Specifications\` (`PM01`, `PM06`, `PM05`, `PM04` specifications/checklists)
-- `D:\AureoleBI\03_Database_Architecture\Stage_3B_Preparation\` (Readiness checklist, Management readiness report, 14-step ingestion workflow, execution procedure + 6 preparation templates incl. 130-col Source-to-Target mapping)
-- `D:\AureoleBI\03_Database_Architecture\Validation\PostgreSQL_16_Validation_Report.md` & `PostgreSQL_Supplemental_Validation_Tests.sql`
-- `D:\AureoleBI\03_Database_Architecture\PostgreSQL_Validation_Report.md`
-- `D:\AureoleBI\03_Database_Architecture\PostgreSQL_Test_Results.xlsx`
-- `D:\AureoleBI\03_Database_Architecture\PostgreSQL_Execution_Log.md`
-- `D:\AureoleBI\AureoleBI_Project_Handover\00_README\TRACK_BOUNDARY_AND_GOVERNANCE.md` (Isolated Track 2 synthetic sandbox)
+| ID | Confirmation Item | Target Scope | Current Status |
+|---|---|---|---|
+| **MC-01** | Group legal-entity ownership & isolation boundaries | Group / APE vs `APT`, `MAH`, `Adyukta`, `Mackea`, `Horus` | **`PENDING MANAGEMENT RESPONSE`** |
+| **MC-02** | Formal APE AMC programme & service-ticket / call-logging rules | APE Operations & Service | **`PENDING MANAGEMENT RESPONSE`** |
+| **MC-03** | Exact ERP, accounting & operational software (`T01`–`T07`) per entity | Group Finance / IT / APE | **`PENDING MANAGEMENT RESPONSE`** |
+| **MC-04** | Formal APE Service Operations Pilot #1 mandate & `4` `MTBF` criteria | MD / APE Leadership | **`PENDING MANAGEMENT RESPONSE`** |
+| **MC-05** | Named internal Management Sponsor | Group Executive | **`PENDING MANAGEMENT RESPONSE`** |
+| **MC-06** | Authorised Data Owner(s) & offline anonymisation release authority | Legal / Ops / Data Owner | **`PENDING MANAGEMENT RESPONSE`** |
+
+- **Initial Data Requests (`0` Files Received):** `PM01` (Installed Base), `PM06` (Service Tickets), `PM05` (AMC Register), documentary `PM04` (Warranty Policy — checklist only, not CSV), and optional Tier 2 `PM11`/`PM12` all remain `PENDING MANAGEMENT AUTHORISATION`.
+
+---
+
+## 7. Complete Workspace Inventory (`Track 1` & `Track 2`)
+
+- `00_Project_Management/` — `Project_Charter.md`, `Project_Status.md`, `Decision_Log.md` (`DEC-001`–`021`), `Master_Roadmap.xlsx`, `Remaining_Work_Register.md`, `Immediate_Execution_Summary.md`, `Management_Walkthrough_Guide.md`, `Management_Meeting_Agenda.md`, `Stakeholder_Responsibility_Matrix.md`, `Workspace_Inspection_Report.md`, `Batch4_Slice1_QA_Report.md` *(Slice 1)*, `Batch4_Slice1_Final_Verification_Report.md` *(Slice 1 Acceptance)*, & `archive/`
+- `01_Requirements_and_Stakeholders/` — Batch 1 deliverables `01`, `02`, `03`, `16`, & `Batch1_Final_Verification_Report.md`
+- `02_Business_Problems_and_Requirements/` — Batch 2 deliverables `04`, `05`, `Batch2_QA_Report.md`, `Batch2_Independent_Audit_Report.md`, `Batch2_Final_Correction_Report.md`
+- `02_Data_Readiness/` — `Management_Confirmation_Request.md`, `Initial_Data_Request_Checklist.xlsx`, `Data_Collection_Execution_Guide.md`, `Data_Collection_Tracker.xlsx`, `Data_Governance_and_Anonymisation_Checklist.md`, `Data_Request_Communication_Templates.md`, & `Stage_3B_Specifications/` (`PM01`, `PM04`, `PM05`, `PM06`)
+- `03_Database_Architecture/` — `SQL/` (`Database_Schema.sql` v2.0, `PostgreSQL_Validation_Test_Suite.sql`), `Data_Dictionary/Data_Dictionary.xlsx`, `ERD/Database_ERD.mmd`, `Documentation/`, `Validation/` (`PostgreSQL_16_Validation_Report.md`, `PostgreSQL_Supplemental_Validation_Tests.sql`), `Stage_3B_Preparation/` (workflows, checklists, readiness reports, 6 Templates A–F), & `archive/`
+- `03_Data_Requirements/` — Batch 3 deliverables `06`, `07`, `Batch3_QA_Report.md`, `Batch3_Independent_Audit_Report.md`, `Batch3_Correction_Report.md`
+- `docs/` & `source_docs/` — Stage 1/2 registers, opportunity matrix, data inventory/readiness reports, & recovered `6/6` Research Pack
+- `scripts/qa/` — `validate_batch3_remediation.py` (`91/91` Batch 3 QA) & `validate_pm_consistency.py` *(Slice 1)*
+- `AureoleBI_Project_Handover/` — Track 2 isolated synthetic sandbox (`DEC-016` / `DEC-017` quarantined)
