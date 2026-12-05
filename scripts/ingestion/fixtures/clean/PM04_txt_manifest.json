@@ -1,0 +1,15 @@
+{
+  "batch_id": "BATCH_20261205_001",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM04",
+  "file_format": "TXT",
+  "file_relpath": "clean/PM04_BATCH_20261205_001_780d0fc1.txt",
+  "file_size_bytes": 363,
+  "mc06_release_ref": "SYNTH-MC06-001",
+  "original_filename": "PM04_BATCH_20261205_001_780d0fc1.txt",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_001/PM04_BATCH_20261205_001_780d0fc1.txt",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "780d0fc13039c3eaaf9b09491fa0ba409953189e10314f0c95e2f440e9d9ac7a",
+  "source_system_tag": "SYNTH_POLICY_DOC",
+  "target_entity_code": "APE"
+}

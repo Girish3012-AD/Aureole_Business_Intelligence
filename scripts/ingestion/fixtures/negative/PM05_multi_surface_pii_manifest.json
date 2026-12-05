@@ -1,0 +1,15 @@
+{
+  "batch_id": "BATCH_20261205_905",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM05",
+  "file_format": "XLSX",
+  "file_relpath": "negative/PM05_BATCH_20261205_905_ea039f48.xlsx",
+  "file_size_bytes": 6472,
+  "mc06_release_ref": "SYNTH-MC06-909",
+  "original_filename": "PM05_BATCH_20261205_905_ea039f48.xlsx",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_905/PM05_BATCH_20261205_905_ea039f48.xlsx",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "ea039f48724fa1623325bc42a2dbd08cad43f3e86fbc89ac06bb5991315e9629",
+  "source_system_tag": "SYNTH_NEG_XLSX",
+  "target_entity_code": "APE"
+}

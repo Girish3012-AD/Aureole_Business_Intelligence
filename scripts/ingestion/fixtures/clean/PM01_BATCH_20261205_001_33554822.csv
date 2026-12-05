@@ -1,0 +1,3 @@
+unit_id,model_type,product_family,chamber_capacity_liters,control_type,customer_id,client_segment,region,state_or_country,warranty_policy_id,manufacturing_year,dispatch_date,install_date,sat_date,warranty_start_date,warranty_end_date,lifecycle_status
+SYNTH-EQ-0001,HORIZ-AC-250,Horizontal Autoclave,250,PLC,CUST_SYNTH_0001,PHARMA,West,"Maharashtra, India",SYNTH-WAR-01,2024,2024-02-10,2024-02-20,2024-02-25,2024-02-20,2025-02-19,Active
+SYNTH-EQ-0002,PSG-500L,PSG,500,PLC,CUST_SYNTH_0002,BIOTECH,South,"Karnataka, India",SYNTH-WAR-01,2025,2025-01-05,2025-01-18,,2025-01-18,2026-01-17,Active

@@ -1,0 +1,4 @@
+SYNTHETIC_FIXTURE: APE Standard Warranty Terms Extract (Redacted Policy Boilerplate)
+Clause 1: Standard coverage duration is 12 months from commissioning or 18 months from dispatch.
+Clause 2: Covers manufacturing defects; excludes consumables and third-party utilities.
+Clause 3: Applies strictly to APE units only (excludes APT, MAH, Auraazion sister entities).

@@ -1,0 +1,2 @@
+ticket_id,unit_id,reported_at,engineer_id,resolution_summary
+SYNTH-TKT-901,SYNTH-EQ-0001,2025-06-11T10:00:00+05:30,Synthetic Unmasked Name,Contact synth.user@invalid.example on +91-9876543210

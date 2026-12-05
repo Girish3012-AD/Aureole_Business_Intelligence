@@ -1,0 +1,15 @@
+{
+  "batch_id": "BATCH_20261205_904",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM04",
+  "file_format": "PDF",
+  "file_relpath": "negative/PM04_BATCH_20261205_904_870a96a9.pdf",
+  "file_size_bytes": 168,
+  "mc06_release_ref": "SYNTH-MC06-909",
+  "original_filename": "PM04_BATCH_20261205_904_870a96a9.pdf",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_904/PM04_BATCH_20261205_904_870a96a9.pdf",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "870a96a9badbe7eba066f7efc70535e65c1c3917543fd574e8092973abcb2622",
+  "source_system_tag": "SYNTH_NEG_PDF",
+  "target_entity_code": "APE"
+}

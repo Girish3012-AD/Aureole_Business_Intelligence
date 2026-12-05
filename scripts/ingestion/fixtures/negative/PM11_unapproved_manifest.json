@@ -1,0 +1,15 @@
+{
+  "batch_id": "BATCH_20261205_902",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM11",
+  "file_format": "CSV",
+  "file_relpath": "negative/PM11_BATCH_20261205_902_e32f70cb.csv",
+  "file_size_bytes": 93,
+  "mc06_release_ref": "SYNTH-MC06-902",
+  "original_filename": "PM11_BATCH_20261205_902_e32f70cb.csv",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_902/PM11_BATCH_20261205_902_e32f70cb.csv",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "e32f70cbe74df003ba53c5e80c6c544e139fefd789f324cdc4391fc4867edd59",
+  "source_system_tag": "SYNTH_ENG_CSV",
+  "target_entity_code": "APE"
+}
