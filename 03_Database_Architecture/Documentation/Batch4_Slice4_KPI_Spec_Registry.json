@@ -1,0 +1,428 @@
+{
+  "metadata": {
+    "slice": "Batch 4 - Slice 4",
+    "authorization": "DEC-023 (2026-12-05)",
+    "anchor_commit": "42cf4942b908edb7f8244053cd0d057330ed8da0",
+    "track": "Track 1 (Authoritative APE — ape_service + staging)",
+    "spec_status": "PRE_VALIDATION_SPEC_ONLY",
+    "management_approved_kpis": 0,
+    "total_kpis": 9,
+    "retired_smap_ids_excluded": [
+      "SMAP-123",
+      "SMAP-125"
+    ],
+    "excluded_track2_paths": [
+      "AureoleBI_Project_Handover/",
+      "aureole_synth"
+    ],
+    "epistemic_status_tiers": [
+      "PROPOSED — TECHNICAL SPEC ONLY",
+      "BLOCKED — PENDING DEFINITION",
+      "CONDITIONAL TIER 2",
+      "MANAGEMENT APPROVED"
+    ]
+  },
+  "extension_disposition": {
+    "EXT-01": {
+      "target_object": "staging.dq_quarantine",
+      "fld_ids": ["FLD-146", "FLD-147", "FLD-148", "FLD-149", "FLD-150"],
+      "baseline_07_status": "PROPOSED_SCHEMA_EXTENSION",
+      "current_slice4_disposition": "SLICE_2_IMPLEMENTED_ISOLATED_PG16_DEV_ONLY (02_Staging_and_RBAC_Extensions.sql: 14 cols; Gate 8 prod deploy PENDING; Database_Schema.sql v2.0 untouched)",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-02": {
+      "target_object": "staging.ingestion_batch_log",
+      "fld_ids": ["FLD-151", "FLD-152", "FLD-153", "FLD-154", "FLD-155"],
+      "baseline_07_status": "PROPOSED_SCHEMA_EXTENSION",
+      "current_slice4_disposition": "SLICE_2_IMPLEMENTED_ISOLATED_PG16_DEV_ONLY (02_Staging_and_RBAC_Extensions.sql: 21 cols; Gate 8 prod deploy PENDING; Database_Schema.sql v2.0 untouched)",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-03": {
+      "target_object": "ape_service.v_ticket_cost_summary (assignment_count, parts_line_count)",
+      "fld_ids": ["FLD-156", "FLD-157"],
+      "baseline_07_status": "PROPOSED_SCHEMA_EXTENSION",
+      "current_slice4_disposition": "PROPOSED_NOT_EXPOSED_IN_VIEW (Internal CTEs only; blocked on MC-02/MC-03 BA-07 & OQ-13 + View SCR)",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-04": {
+      "target_object": "Stage 4 Derived SLA Durations (first_response_hours, resolution_hours_mttr)",
+      "fld_ids": ["FLD-158", "FLD-159"],
+      "baseline_07_status": "PROPOSED_SCHEMA_EXTENSION",
+      "current_slice4_disposition": "PROPOSED_STAGE4_DERIVED_ONLY (Not in DDL v2.0; official SLA calendar blocked on MC-02 OQ-15)",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-05": {
+      "target_object": "plc_cycle_logs (PM14 / DS-APE-06)",
+      "fld_ids": ["FLD-160", "FLD-161", "FLD-162", "FLD-163", "FLD-164", "FLD-165", "FLD-166", "FLD-167", "FLD-168"],
+      "baseline_07_status": "DEFERRED",
+      "current_slice4_disposition": "DEFERRED_STAGE_6 (Absent from DDL v2.0 per DEC-006 / GAP-009; T09 & Client NDA unconfirmed)",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-06": {
+      "target_object": "amc_master_agreements (Blanket Multi-Unit AMC Header)",
+      "fld_ids": ["FLD-169"],
+      "baseline_07_status": "UNKNOWN_REQUIRES_CONFIRMATION",
+      "current_slice4_disposition": "BLOCKED_PENDING_MC02_PM05_OQ12_AND_SCR",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-07": {
+      "target_object": "service_assignments.labour_cost_inr",
+      "fld_ids": ["FLD-170"],
+      "baseline_07_status": "UNKNOWN_REQUIRES_CONFIRMATION",
+      "current_slice4_disposition": "BLOCKED_PENDING_MC02_MC03_PM11_OQ13_AND_SCR",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-08": {
+      "target_object": "ref_failure_modes.attribution_group",
+      "fld_ids": ["FLD-171"],
+      "baseline_07_status": "UNKNOWN_REQUIRES_CONFIRMATION",
+      "current_slice4_disposition": "BLOCKED_PENDING_MC02_PM06_OQ16_AND_SCR",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-09": {
+      "target_object": "MTBF KPI Rule & Interval Unit (MC-04)",
+      "fld_ids": ["FLD-172"],
+      "baseline_07_status": "UNKNOWN_REQUIRES_CONFIRMATION",
+      "current_slice4_disposition": "HARD_HOLD_ZERO_FORMULA_UNTIL_ALL_4_MC04_CRITERIA_SIGNED_OQ07_TO_OQ10",
+      "promoted_to_base_ddl_v2": false
+    },
+    "EXT-10": {
+      "target_object": "Commercial GST Basis (OQ-14) & PM04 Warranty Start Trigger (OQ-17)",
+      "fld_ids": ["FLD-173", "FLD-174"],
+      "baseline_07_status": "UNKNOWN_REQUIRES_CONFIRMATION",
+      "current_slice4_disposition": "BLOCKED_PENDING_MC02_MC03_FINANCE_TAX_RULE_AND_PM04_CHECKLIST_2",
+      "promoted_to_base_ddl_v2": false
+    }
+  },
+  "discrepancies": [
+    {
+      "id": "D-01",
+      "affected_kpis": ["REQ-KPI-09"],
+      "severity": "HIGH",
+      "summary": "07!Field_Requirements omits REQ-KPI-09 in Related REQ ID on FLD-124 (quantity), FLD-125 (unit_cost_inr), FLD-126 (line_cost_inr), and FLD-141 (authoritative_parts_cost_inr), yielding 18 RT-linked rows instead of full consumption/reconciliation coverage, whereas 05!KPI_Requirements explicitly requires quantity, line_cost_inr, and v_ticket_cost_summary.child_parts_cost_inr.",
+      "resolution": "Preserve protected 07 untouched; per DEC-023 clarification, retain spare_parts_usage.quantity (FLD-124), unit_cost_inr (FLD-125), line_cost_inr (FLD-126), and v_ticket_cost_summary.child_parts_cost_inr in REQ-KPI-09 source dependencies, reconciliation contracts (Q-KPI-09-A/B), and validation checks while documenting the 07 tagging gap."
+    },
+    {
+      "id": "D-02",
+      "affected_kpis": ["REQ-KPI-06", "REQ-KPI-07", "REQ-KPI-09"],
+      "severity": "MEDIUM",
+      "summary": "Database_Schema.sql v2.0 defines 22 output columns on ape_service.v_ticket_cost_summary (including header_travel_cost_inr, child_travel_cost_inr, header_parts_cost_inr, child_parts_cost_inr), whereas Data_Dictionary.xlsx!Views_Summary lists only 18 columns (omitting those 4 columns; DEC-020 deferred erratum) and 07!Field_Requirements defines FLDs for only 9 of the 22 view columns (FLD-137..145) and 6 of 17 v_equipment_amc_status columns (FLD-131..136).",
+      "resolution": "Ground all Slice 4 SQL contracts in Database_Schema.sql v2.0 live view definitions (22 cols on v_ticket_cost_summary; 17 cols on v_equipment_amc_status), preserve Data_Dictionary.xlsx & 07 untouched, and cross-map unnumbered view output columns cleanly to their underlying base-table FLD IDs."
+    },
+    {
+      "id": "D-03",
+      "affected_kpis": ["REQ-KPI-08"],
+      "severity": "MEDIUM",
+      "summary": "Batch 2-3 baselines (05!KPI_Requirements, 07!Proposed_Schema_Extensions EXT-01/EXT-02, VR-STG-01/02) flag staging.dq_quarantine and staging.ingestion_batch_log as MISSING FROM DDL V2 / 5-field conceptual gaps, whereas Slice 2 (02_Staging_and_RBAC_Extensions.sql, DEC-022) subsequently implemented staging.ingestion_batch_log (21 cols) and staging.dq_quarantine (14 cols) in isolated PG 16.14 dev only. Also 07 omits REQ-KPI-08 on FLD-055 (install_date) and staging audit lineage FLDs (FLD-147, FLD-148, FLD-150..153, FLD-155).",
+      "resolution": "Ground Q-KPI-08-A in Slice 2's actual 21-col/14-col staging tables (marked isolated PG 16.14 dev only; Gate 8 prod deploy PENDING), retain FLD-055 & all staging audit lineage FLDs in REQ-KPI-08 dependencies, and leave protected 05/07 untouched."
+    },
+    {
+      "id": "D-04",
+      "affected_kpis": ["REQ-KPI-01", "REQ-KPI-03", "REQ-KPI-04", "REQ-KPI-05", "REQ-KPI-06", "REQ-KPI-07"],
+      "severity": "MEDIUM",
+      "summary": "07!Field_Requirements Related REQ ID tags diverge partially from 05!KPI_Requirements Statements/Objects: FLD-050 (control_type) lacks REQ-KPI-01 while 07!Requirement_Traceability R42 shows ape_service.amc_contracts.customer_id under REQ-KPI-01; FLD-080/083/103 lack REQ-KPI-04; FLD-047/048 (model_type/product_family) lack REQ-KPI-05 and v_ticket_cost_summary lacks downtime_hours needed for REQ-KPI-05 Pareto ranking; FLD-054/056/082/086/087 lack REQ-KPI-03; FLD-170 lacks REQ-KPI-06; FLD-064/134/135/169 lack REQ-KPI-07.",
+      "resolution": "Anchor Slice 4 table/column dependencies in the union of 05!KPI_Requirements + Database_Schema.sql v2.0 semantics, query service_tickets + equipment_master directly for Q-KPI-05-A downtime Pareto, and record every upstream 07 tagging delta transparently without modifying protected 05/07."
+    },
+    {
+      "id": "D-05",
+      "affected_kpis": ["REQ-KPI-06", "REQ-KPI-09"],
+      "severity": "HIGH",
+      "summary": "Database_Schema.sql v2.0 includes service_assignments (PM11) and spare_parts_* (PM12), whereas Slice 3 Gatekeeper (contracts.py) sets APPROVED_TRACK1_DATASETS={PM01,PM04,PM05,PM06}, OPTIONAL_SCR_DATASETS={PM11,PM12}, and SCR_AUTHORIZATION_ENABLED=False (DEC-022/DEC-023).",
+      "resolution": "Under current pre-SCR governance, PM11/PM12 extracts reject at the gatekeeper; v_ticket_cost_summary resolves via TICKET_HEADER fallback for REQ-KPI-06, and REQ-KPI-09 stays CONDITIONAL TIER 2 (disabled pending PM12 confirmation & approved SCR)."
+    },
+    {
+      "id": "D-06",
+      "affected_kpis": ["REQ-KPI-02", "REQ-KPI-04", "REQ-KPI-05", "REQ-KPI-06", "REQ-KPI-07", "REQ-KPI-08", "REQ-KPI-09"],
+      "severity": "HIGH",
+      "summary": "Slice 2 RBAC (02_Staging_and_RBAC_Extensions.sql L1325-1392) grants ape_bi_reader SELECT strictly on 9 ape_service objects (2 views, customer_reference, equipment_master, 5 ref_* tables). Raw service_tickets, service_assignments, amc_contracts, warranty_reference, spare_parts_*, and staging.* are restricted to ape_etl_writer / ape_ddl_owner.",
+      "resolution": "Every Slice 4 SQL reconciliation contract declares its permitted EXECUTION_ROLE explicitly (ape_bi_reader vs ape_etl_writer / ape_ddl_owner), noting Stage 4/5 safe BI view abstraction (SCR) is required before ape_bi_reader can execute ticket/contract/spare-parts metrics directly."
+    },
+    {
+      "id": "D-07",
+      "affected_kpis": ["REQ-KPI-01", "REQ-KPI-02", "REQ-KPI-03", "REQ-KPI-04", "REQ-KPI-05", "REQ-KPI-06", "REQ-KPI-07", "REQ-KPI-08", "REQ-KPI-09"],
+      "severity": "LOW",
+      "summary": "Master_Roadmap.xlsx!F7 references future Stage 5 KPI_Dictionary.xlsx, which does not exist yet because Stage 5 has NOT STARTED.",
+      "resolution": "Deliver Slice 4 specification strictly as pre-validation Track 1 blueprint artifacts without creating premature Stage 5 dashboards or KPI_Dictionary.xlsx sign-off claims."
+    }
+  ],
+  "kpis": [
+    {
+      "kpi_id": "REQ-KPI-01",
+      "name": "Installed Fleet Denominator & Segment Mix KPIs",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E4",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Establish complete APE installed equipment fleet counts and segment/product/region mix without dropping historical uncommissioned units lacking install_date (DEC-009).",
+      "entity_scope_and_grain": "APE Pilot #1 only (CP-04; non-APE entities & Roles 4-10 excluded). Grain: Q-KPI-01-A = (product_family, model_type, control_type, lifecycle_status, region, client_segment); Q-KPI-01-B = total fleet summary & age cohort per (product_family, model_type).",
+      "dependencies": {
+        "ape_service.equipment_master": ["unit_id", "model_type", "product_family", "control_type", "customer_id", "lifecycle_status", "dispatch_date", "install_date", "sat_date", "manufacturing_year"],
+        "ape_service.customer_reference": ["customer_id", "client_segment", "region", "state_or_country", "is_key_account", "active_flag"],
+        "ape_service.ref_client_segments": ["segment_code", "display_name", "classification_status", "active_flag"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-02", "REQ-SIM-04", "REQ-SIM-06", "REQ-SIM-17", "REQ-SIM-22", "REQ-DAT-04", "REQ-BUS-01"],
+        "fld_ids": ["FLD-001", "FLD-002", "FLD-003", "FLD-004", "FLD-026", "FLD-027", "FLD-028", "FLD-029", "FLD-030", "FLD-031", "FLD-046", "FLD-047", "FLD-048", "FLD-049", "FLD-050", "FLD-051", "FLD-053", "FLD-054", "FLD-055", "FLD-056", "FLD-059"],
+        "smap_ids": ["SMAP-006", "SMAP-008", "SMAP-010", "SMAP-099"],
+        "source_ids": ["SRC-01", "SRC-02", "SRC-03", "SRC-21"],
+        "vr_ids": ["VR-PK-01", "VR-PK-02", "VR-REF-01", "VR-REF-02", "VR-CUST-01", "VR-CUST-02", "VR-CUST-03", "VR-EQP-01", "VR-EQP-02", "VR-EQP-04", "VR-EQP-05", "VR-EQP-07", "VR-EQP-08", "VR-NN-01"],
+        "pg_tests": ["PG-T03 (nullable install_date synthetic DDL)"]
+      },
+      "sql_contracts": ["Q-KPI-01-A", "Q-KPI-01-B"],
+      "forbidden_logic_guards": [],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Total Installed Fleet = COUNT(equipment_master.unit_id) across all equipment_master rows (preserving NULL install_date). Equipment Age Cohort strictly filters WHERE install_date IS NOT NULL AND install_date <= CURRENT_DATE while displaying install_date_coverage_pct banner.",
+      "blockers_and_unknowns": ["MC-01 (APE boundary)", "MC-02", "MC-04", "MC-06 / PM01 20-50 row extract", "BA-01 (client_segment lookup)", "BA-03 (NULL install_date rate OQ-18)"],
+      "validation_and_reconciliation": "SUM(total_fleet_units) = COUNT(equipment_master.unit_id); aged_cohort_units + missing_install_date_units = total_fleet_units; customer_id regex ^CUST_[A-Za-z0-9_-]+$.",
+      "management_approval_requirements": "Requires MC-01, MC-04 Pilot #1 scope charter, Stage 3B PM01 profiling (BA-01/BA-03), and Sponsor sign-off (MC-05)."
+    },
+    {
+      "kpi_id": "REQ-KPI-02",
+      "name": "Service Turnaround KPIs (MTTR & First-Response SLA)",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E4",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Track service first-response and Mean Time to Resolution (MTTR) on closed tickets while isolating open ticket backlog age.",
+      "entity_scope_and_grain": "APE service tickets only. Grain: (ticket_status, severity) across ape_service.service_tickets. Requires ape_etl_writer / ape_ddl_owner (or future Stage 4/5 safe BI view) under Slice 2 RBAC.",
+      "dependencies": {
+        "ape_service.service_tickets": ["ticket_id", "amc_contract_id", "reported_at", "first_response_at", "resolved_at", "ticket_type", "severity", "ticket_status", "is_warranty_claim", "downtime_hours"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-05", "REQ-FUN-02", "REQ-NFR-02"],
+        "fld_ids": ["FLD-079", "FLD-081", "FLD-083", "FLD-084", "FLD-085", "FLD-086", "FLD-088", "FLD-089", "FLD-090", "FLD-091", "FLD-158", "FLD-159"],
+        "smap_ids": ["SMAP-039", "SMAP-049", "SMAP-088"],
+        "source_ids": ["SRC-06", "SRC-08", "SRC-18"],
+        "vr_ids": ["VR-TKT-01", "VR-TKT-03", "VR-TKT-05", "VR-TKT-09", "VR-KPI-01"],
+        "pg_tests": ["PG-T05 / PG-S03 (chronological timestamp CHECK constraints)"]
+      },
+      "sql_contracts": ["Q-KPI-02-A"],
+      "forbidden_logic_guards": ["No confirmed business/working-hours SLA calendar or SLA threshold target may be coded (EXT-04 blocked on MC-02 / OQ-15)."],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Pre-validation SQL computes ONLY raw calendar-elapsed diagnostics on non-NULL pairs (first_response_at - reported_at, resolved_at - reported_at) keeping resolved_at IS NULL strictly isolated as open backlog. Official SLA working-hours calculations (EXT-04: FLD-158..159) are NOT implemented and remain blocked.",
+      "blockers_and_unknowns": ["MC-02 / OQ-15 (working hours vs 24x7 calendar, holidays, SLA severity targets, closed status values)", "MC-04", "MC-06 / PM06 timestamp granularity inspection", "EXT-04 (Stage 4 derived view via SCR)", "Slice 2 RBAC: ape_bi_reader lacks SELECT on service_tickets"],
+      "validation_and_reconciliation": "closed_count + open_or_unresolved_count = COUNT(service_tickets.ticket_id); zero negative durations (VR-TKT-03); open tickets never enter MTTR numerator.",
+      "management_approval_requirements": "Written Service Head MC-02 confirmation resolving OQ-15 SLA calendar & closed ticket rules, PM06 timestamp profiling, MC-04 KPI approval, and BI view exposure under SCR."
+    },
+    {
+      "kpi_id": "REQ-KPI-03",
+      "name": "Proposed Reliability KPI — Mean Time Between Failures (MTBF)",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E3",
+      "epistemic_status": "BLOCKED — PENDING DEFINITION",
+      "business_purpose": "Track equipment reliability between qualifying failures ONLY once management defines all four mandatory failure, clock-start, reset, and time-basis criteria (MC-04 / Batch 1 16 Sec 3 Item 3).",
+      "entity_scope_and_grain": "HOLD — Candidate Pilot #1 reliability metric; grain undefined pending MC-04 criteria (OQ-07..OQ-10).",
+      "dependencies": {
+        "ape_service.service_tickets": ["ticket_id", "parent_ticket_id", "reported_at", "first_response_at", "resolved_at", "ticket_type", "failure_mode"],
+        "ape_service.equipment_master": ["unit_id", "dispatch_date", "install_date", "sat_date"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-02", "REQ-SIM-05", "REQ-SIM-07", "REQ-SIM-08", "REQ-BUS-04", "REQ-FUN-04"],
+        "fld_ids": ["FLD-054", "FLD-055", "FLD-056", "FLD-082", "FLD-083", "FLD-084", "FLD-085", "FLD-086", "FLD-087", "FLD-160", "FLD-162", "FLD-172"],
+        "smap_ids": ["SMAP-011", "SMAP-055", "SMAP-072", "SMAP-076", "SMAP-079", "SMAP-085", "SMAP-089", "SMAP-155", "SMAP-195"],
+        "source_ids": ["SRC-03", "SRC-06", "SRC-10", "SRC-13", "SRC-14", "SRC-15", "SRC-17", "SRC-18", "SRC-23"],
+        "vr_ids": ["VR-KPI-01", "VR-TKT-03", "VR-TKT-04", "VR-EQP-04", "VR-EQP-05"],
+        "pg_tests": ["NONE — Formula execution prohibited prior to MC-04 definition sign-off"]
+      },
+      "sql_contracts": [],
+      "forbidden_logic_guards": [
+        "ZERO executable SQL SELECT statement permitted for MTBF.",
+        "ZERO MTBF numerator, denominator, or interval calculation formula permitted.",
+        "NO reference to DEFERRED plc_cycle_logs / PM14 (EXT-05) as an active table."
+      ],
+      "formula_coded_in_sql": false,
+      "calculation_methodology": "NONE — HARD GOVERNANCE BLOCK (EXT-09 / FLD-172). Must wait for signed MC-04/MC-02 rules specifying: (1) qualifying failure event vs PM/calibration/utility cause; (2) operating window boundary (dispatch vs install vs SAT); (3) reset/segmenting on major repairs/repeat calls; (4) operating hours/cycles (PM14/EXT-05) vs calendar time.",
+      "blockers_and_unknowns": ["MC-04 all 4 criteria (OQ-07..OQ-10)", "MC-02 (BA-04, BA-05, OQ-20)", "BA-03 (NULL install_date)", "EXT-05 (plc_cycle_logs DEFERRED Stage 6 / T09)", "EXT-09 (FLD-172)"],
+      "validation_and_reconciliation": "Pre-validation QA verifies ZERO MTBF SQL queries or interval arithmetic exist in 03_PreValidation_KPI_Reconciliation_Contracts.sql and Registry.",
+      "management_approval_requirements": "Executive & Service Head written sign-off resolving OQ-07..OQ-10 and OQ-20 (PM14 disposition) before any formula design or coding."
+    },
+    {
+      "kpi_id": "REQ-KPI-04",
+      "name": "First-Time Fix Rate (FTFR) & Repeat-Visit Rate KPIs",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E4",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Measure diagnostic and repair completeness on corrective breakdowns by comparing explicit parent linkages, multi-visit dispatches, and repeat-visit flags.",
+      "entity_scope_and_grain": "APE service tickets + pre-aggregated service_assignments. Grain: 1 row per ticket_type in Q-KPI-04-A. Requires ape_etl_writer / ape_ddl_owner under Slice 2 RBAC.",
+      "dependencies": {
+        "ape_service.service_tickets": ["ticket_id", "unit_id", "amc_contract_id", "parent_ticket_id", "reported_at", "ticket_type", "is_warranty_claim", "first_time_fix_flag", "repeat_visit_flag"],
+        "ape_service.service_assignments": ["assignment_id", "ticket_id", "visit_number"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-07", "REQ-DAT-01", "REQ-DAT-03"],
+        "fld_ids": ["FLD-079", "FLD-080", "FLD-081", "FLD-082", "FLD-083", "FLD-086", "FLD-090", "FLD-092", "FLD-093", "FLD-100", "FLD-101", "FLD-103"],
+        "smap_ids": ["SMAP-040", "SMAP-054"],
+        "source_ids": ["SRC-06", "SRC-10"],
+        "vr_ids": ["VR-TKT-01", "VR-TKT-04", "VR-TKT-07", "VR-TKT-09", "VR-ASG-01", "VR-ASG-02", "VR-ASG-03"],
+        "pg_tests": ["PG-T05 (self-FK parent_ticket_id & chk_no_self_parent)"]
+      },
+      "sql_contracts": ["Q-KPI-04-A"],
+      "forbidden_logic_guards": ["No hardcoded repeat-visit day window (e.g., 14/30/60 days) permitted until MC-02 confirms BA-05 / OQ-15."],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Q-KPI-04-A exposes strictly structural counts (source_ftf_true/false/null, source_repeat_flag_true, explicit_parent_linked_count, and multi_visit_assignment_ticket_count via 1:1 CTE) without assuming an unconfirmed N-day window or coercing NULL first_time_fix_flag.",
+      "blockers_and_unknowns": ["MC-02 / BA-05 / OQ-15 (repeat-visit window N days & qualifying breakdown ticket_types)", "MC-04", "PM06 / PM10 flag completeness check", "Slice 2/3 PM11 SCR status if multi-visit assignments originate from PM11"],
+      "validation_and_reconciliation": "SUM(total_tickets) = COUNT(service_tickets.ticket_id); zero self-parent rows (parent_ticket_id = ticket_id); multi-visit assignments aggregated 1:1 per ticket_id before join.",
+      "management_approval_requirements": "Signed Service Head MC-02 definition for FTFR, repeat window N days, qualifying breakdown types, and PM06 sample reconciliation."
+    },
+    {
+      "kpi_id": "REQ-KPI-05",
+      "name": "Pareto Failure-Mode & Downtime Intensity KPIs",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E4",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Rank breakdown frequency and cumulative downtime hours by failure_mode, product_family, and model_type while surfacing 'UNCLASSIFIED' shares and >720h outliers (VR-TKT-05).",
+      "entity_scope_and_grain": "APE service tickets joined to equipment_master & ref_failure_modes. Grain: (product_family, model_type, failure_mode). Requires ape_etl_writer / ape_ddl_owner under Slice 2 RBAC.",
+      "dependencies": {
+        "ape_service.service_tickets": ["ticket_id", "unit_id", "amc_contract_id", "ticket_type", "failure_mode", "severity", "ticket_status", "is_warranty_claim", "downtime_hours"],
+        "ape_service.ref_failure_modes": ["failure_mode_code", "display_name", "classification_status", "active_flag"],
+        "ape_service.equipment_master": ["unit_id", "model_type", "product_family"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-06", "REQ-FUN-04", "REQ-DAT-04"],
+        "fld_ids": ["FLD-011", "FLD-012", "FLD-013", "FLD-014", "FLD-047", "FLD-048", "FLD-079", "FLD-080", "FLD-081", "FLD-086", "FLD-087", "FLD-088", "FLD-089", "FLD-090", "FLD-091", "FLD-171"],
+        "smap_ids": ["SMAP-041", "SMAP-048", "SMAP-050", "SMAP-180"],
+        "source_ids": ["SRC-06", "SRC-07", "SRC-08", "SRC-19"],
+        "vr_ids": ["VR-PK-01", "VR-REF-01", "VR-REF-02", "VR-TKT-04", "VR-TKT-05"],
+        "pg_tests": ["PG-T02 (FK insert ref_failure_modes)", "PG-S01 (UNCLASSIFIED classification_status='PROPOSED')"]
+      },
+      "sql_contracts": ["Q-KPI-05-A"],
+      "forbidden_logic_guards": ["Do NOT query unconfirmed EXT-08 (ref_failure_modes.attribution_group) in SQL.", "Note v_ticket_cost_summary lacks downtime_hours (D-04)."],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Groups service_tickets JOIN equipment_master LEFT JOIN ref_failure_modes by (product_family, model_type, failure_mode), summing COALESCE(downtime_hours, 0.00), averaging non-NULL downtime_hours, counting 'UNCLASSIFIED' share, and flagging downtime_hours > 720.00 outliers.",
+      "blockers_and_unknowns": ["MC-02 / BA-04 / OQ-16 (failure taxonomy curation beyond EV-027)", "EXT-08 (FLD-171 attribution_group / client utility separation pending PM06/PM19 & SCR)", "PM06 downtime precision inspection", "Slice 2 RBAC: ape_bi_reader lacks SELECT on service_tickets"],
+      "validation_and_reconciliation": "SUM(ticket_count) = COUNT(service_tickets.ticket_id); negative downtime = 0 (chk_downtime_nonneg); every failure_mode FK resolves in ref_failure_modes.",
+      "management_approval_requirements": "MC-02 confirmation of failure-mode taxonomy, utility-fault attribution decision (EXT-08 SCR), and Stage 3B PM06 downtime profiling."
+    },
+    {
+      "kpi_id": "REQ-KPI-06",
+      "name": "Warranty vs. Chargeable Service Cost & Override Rate KPIs",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E4",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Report Priority 1 warranty vs chargeable service expenses across travel, allowance, labour, and spare parts strictly from v_ticket_cost_summary without Cartesian fan-out, plus flag out-of-warranty claim overrides.",
+      "entity_scope_and_grain": "APE tickets strictly at 1:1 ticket_id grain via v_ticket_cost_summary. Grain: Q-KPI-06-A = (is_warranty_claim, travel_cost_source, parts_cost_source); Q-KPI-06-B = 1 global reconciliation row. Executable under ape_bi_reader.",
+      "dependencies": {
+        "ape_service.v_ticket_cost_summary": ["ticket_id", "unit_id", "reported_at", "is_warranty_claim", "authoritative_travel_cost_inr", "travel_cost_source", "authoritative_allowance_inr", "authoritative_labour_cost_inr", "authoritative_parts_cost_inr", "parts_cost_source", "authoritative_total_cost_inr", "travel_cost_variance_inr", "parts_cost_variance_inr"],
+        "ape_service.equipment_master": ["unit_id", "warranty_policy_id", "warranty_start_date", "warranty_end_date"],
+        "ape_service.warranty_reference": ["warranty_policy_id", "model_type", "standard_warranty_months", "parts_covered", "labour_covered", "travel_covered", "consumables_excluded", "exclusions_summary", "effective_from", "effective_to", "active_flag"],
+        "ape_service.service_tickets": ["ticket_id", "travel_cost_inr", "labour_cost_inr", "parts_cost_inr", "is_warranty_claim"],
+        "ape_service.service_assignments": ["assignment_id", "ticket_id", "visit_number", "assigned_at", "site_arrival_at", "site_departure_at", "travel_distance_km", "travel_cost_inr", "allowance_inr"],
+        "ape_service.spare_parts_usage": ["usage_id", "ticket_id", "part_sku", "quantity", "unit_cost_inr", "line_cost_inr", "is_warranty_covered", "actual_lead_time_days", "replaced_at"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-09", "REQ-SIM-10", "REQ-SIM-12", "REQ-SIM-18", "REQ-SIM-19", "REQ-SIM-20", "REQ-FUN-01", "REQ-FUN-03", "REQ-DAT-03", "REQ-NFR-02"],
+        "fld_ids": ["FLD-034", "FLD-035", "FLD-036", "FLD-037", "FLD-038", "FLD-039", "FLD-040", "FLD-041", "FLD-042", "FLD-043", "FLD-044", "FLD-052", "FLD-057", "FLD-058", "FLD-079", "FLD-081", "FLD-086", "FLD-090", "FLD-094", "FLD-095", "FLD-096", "FLD-100", "FLD-101", "FLD-103", "FLD-104", "FLD-105", "FLD-106", "FLD-108", "FLD-109", "FLD-110", "FLD-121", "FLD-122", "FLD-123", "FLD-124", "FLD-125", "FLD-126", "FLD-127", "FLD-128", "FLD-129", "FLD-137", "FLD-138", "FLD-139", "FLD-140", "FLD-141", "FLD-142", "FLD-143", "FLD-156", "FLD-157", "FLD-170", "FLD-173", "FLD-174"],
+        "smap_ids": ["SMAP-016", "SMAP-042", "SMAP-063", "SMAP-069", "SMAP-094", "SMAP-132", "SMAP-145"],
+        "source_ids": ["SRC-01", "SRC-04", "SRC-05", "SRC-06", "SRC-11", "SRC-12", "SRC-20"],
+        "vr_ids": ["VR-TKT-06", "VR-TKT-08", "VR-WAR-01", "VR-WAR-02", "VR-WAR-03", "VR-WAR-04", "VR-EQP-06", "VR-ASG-01", "VR-ASG-02", "VR-PRT-02"],
+        "pg_tests": ["PG-T08 (v_ticket_cost_summary HDR=6500, CHD=6600)", "PG-S06a (0-cost child fallback=2050)"]
+      },
+      "sql_contracts": ["Q-KPI-06-A", "Q-KPI-06-B"],
+      "forbidden_logic_guards": [
+        "NEVER join service_tickets directly to both service_assignments and spare_parts_usage in one SUM() query.",
+        "Do NOT assume dispatch vs install vs SAT warranty trigger (EXT-10 FLD-174) or GST adjustment (FLD-173).",
+        "Do NOT project unexposed EXT-03 CTE counts (assignment_count, parts_line_count) or EXT-07 (service_assignments.labour_cost_inr)."
+      ],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Queries strictly ape_service.v_ticket_cost_summary joined 1:1 on unit_id to equipment_master. Note: under active Slice 3 SCR_AUTHORIZATION_ENABLED=False (PM11/PM12 rejected), travel_cost_source and parts_cost_source resolve via TICKET_HEADER fallback until child Tier 2 datasets receive SCR approval.",
+      "blockers_and_unknowns": ["MC-02 / MC-03 (BA-07 cost precedence >0 vs genuine INR 0 child rows -> EXT-03, GST basis EXT-10 / OQ-14, per-visit labour EXT-07 / OQ-13)", "PM04 9-point checklist (BA-03 warranty start trigger FLD-174 / OQ-17, >120-month check BA-08)", "PM11/PM12 disabled absent SCR in Slice 3"],
+      "validation_and_reconciliation": "component_vs_total_delta_inr = 0.00 in Q-KPI-06-B; zero Cartesian join duplication; VR-TKT-08 flags non-zero header-vs-child variances.",
+      "management_approval_requirements": "Finance/Service written confirmation of GST basis (OQ-14), cost precedence rule (OQ-13), completed PM04 checklist (OQ-17), and SCRs if EXT-03/EXT-07/PM11/PM12 are required."
+    },
+    {
+      "kpi_id": "REQ-KPI-07",
+      "name": "AMC Fleet Coverage %, Renewal Pipeline (30/60/90 Days) & Contract Margin KPIs",
+      "priority": "P1 - Must Have (Pilot Core)",
+      "evidence_class": "E4",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Monitor installed fleet share across Active/Upcoming/Expired/Unavailable AMC states at guaranteed 1:1 unit grain, 30/60/90-day renewal pipeline, and contract fee vs servicing expense margin.",
+      "entity_scope_and_grain": "Q-KPI-07-A (ape_bi_reader): 1 row per derived_amc_status across 1:1 v_equipment_amc_status. Q-KPI-07-B (ape_etl_writer / ape_ddl_owner): 1 row per amc_contracts.amc_contract_id joined to pre-aggregated ticket_cost CTE + unlinked ticket audit.",
+      "dependencies": {
+        "ape_service.v_equipment_amc_status": ["unit_id", "derived_amc_status", "current_amc_contract_id", "contract_type", "contract_start_date", "contract_end_date", "annual_fee_inr", "entitled_pm_visits", "source_renewal_status", "total_contract_rows", "active_contract_count", "has_overlapping_active_contracts", "days_until_expiry"],
+        "ape_service.amc_contracts": ["amc_contract_id", "unit_id", "customer_id", "contract_type", "start_date", "end_date", "annual_fee_inr", "entitled_pm_visits", "renewal_status"],
+        "ape_service.ref_amc_contract_types": ["contract_type_code", "display_name", "classification_status", "active_flag"],
+        "ape_service.v_ticket_cost_summary": ["ticket_id", "unit_id", "amc_contract_id", "authoritative_total_cost_inr"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-11", "REQ-SIM-12", "REQ-BUS-02", "REQ-BUS-03", "REQ-FUN-03"],
+        "fld_ids": ["FLD-016", "FLD-017", "FLD-018", "FLD-019", "FLD-062", "FLD-063", "FLD-064", "FLD-065", "FLD-066", "FLD-067", "FLD-068", "FLD-069", "FLD-070", "FLD-131", "FLD-132", "FLD-133", "FLD-134", "FLD-135", "FLD-136", "FLD-143", "FLD-169", "FLD-173"],
+        "smap_ids": ["SMAP-023", "SMAP-082", "SMAP-095", "SMAP-156"],
+        "source_ids": ["SRC-05", "SRC-06", "SRC-16", "SRC-20"],
+        "vr_ids": ["VR-PK-01", "VR-REF-01", "VR-REF-02", "VR-AMC-01", "VR-AMC-02", "VR-AMC-03", "VR-AMC-04", "VR-AMC-05", "VR-AMC-06", "VR-TKT-08"],
+        "pg_tests": ["PG-T09 (1:1 grain & Active/Upcoming/Expired/Unavailable precedence)", "PG-T10a/b (CURRENT_DATE boundaries)", "PG-S06b (v_equipment_amc_status edge states)"]
+      },
+      "sql_contracts": ["Q-KPI-07-A", "Q-KPI-07-B"],
+      "forbidden_logic_guards": [
+        "Do NOT apply unconfirmed post-expiry grace days or adjust annual_fee_inr for GST until MC-02/03 confirms OQ-11 and OQ-14.",
+        "Do NOT assume blanket multi-unit AMC proration (EXT-06 FLD-169 remains unconfirmed)."
+      ],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Q-KPI-07-A partitions 100% of equipment_master via v_equipment_amc_status (Active > Upcoming > Expired > Unavailable) and counts 0..30, 31..60, 61..90 day expiry buckets. Q-KPI-07-B aggregates v_ticket_cost_summary by amc_contract_id prior to joining amc_contracts so annual_fee_inr never duplicates; commercial margin validity remains held on GST & blanket checks.",
+      "blockers_and_unknowns": ["MC-02 (BA-06 AMC existence, cancellation tokens, grace days OQ-11)", "EXT-06 / OQ-12 (blanket multi-unit AMCs FLD-169)", "MC-03 / OQ-14 / EXT-10 (GST-excl vs GST-incl parity FLD-173)", "PM05 sample receipt", "Unlinked ticket.amc_contract_id handling in PM06", "Slice 2 RBAC: ape_bi_reader lacks SELECT on amc_contracts"],
+      "validation_and_reconciliation": "SUM(unit_count) across 4 AMC states = COUNT(equipment_master.unit_id); overlapping_active_units flagged via VR-AMC-04; Q-KPI-07-B exposes unlinked tickets on Active AMC units.",
+      "management_approval_requirements": "MC-02 written confirmation of AMC programme, grace rules (OQ-11), blanket AMC rule (OQ-12), Finance GST basis (OQ-14), and PM05 inspection."
+    },
+    {
+      "kpi_id": "REQ-KPI-08",
+      "name": "Data Quality & Governance Scorecard KPIs",
+      "priority": "P2 - Should Have (Pilot Complete)",
+      "evidence_class": "E3",
+      "epistemic_status": "PROPOSED — TECHNICAL SPEC ONLY",
+      "business_purpose": "Provide end-to-end operational data quality and forensic governance visibility across batch mass-balance, orphan ticket quarantine rate (VR-TKT-02), missing install_date (VR-EQP-04), overlapping AMCs (VR-AMC-04), and cost variances (VR-TKT-08).",
+      "entity_scope_and_grain": "Split cleanly by RBAC tier: Q-KPI-08-A (ape_etl_writer / ape_ddl_owner) covers Slice 2 staging.ingestion_batch_log + staging.dq_quarantine (isolated PG 16.14 dev validated; Gate 8 prod PENDING); Q-KPI-08-B (ape_bi_reader) covers curated ape_service scalar DQ CTEs.",
+      "dependencies": {
+        "staging.ingestion_batch_log": ["batch_id", "source_dataset_id", "batch_status", "pii_scan_status", "source_row_count", "accepted_inserted_count", "accepted_updated_count", "quarantined_row_count", "received_at", "committed_at"],
+        "staging.dq_quarantine": ["quarantine_id", "batch_id", "source_dataset_id", "source_row_num", "target_table", "rule_id", "severity", "error_reason", "resolution_status"],
+        "ape_service.equipment_master": ["unit_id", "install_date"],
+        "ape_service.v_equipment_amc_status": ["active_contract_count", "has_overlapping_active_contracts"],
+        "ape_service.v_ticket_cost_summary": ["ticket_id", "travel_cost_source", "parts_cost_source", "travel_cost_variance_inr", "parts_cost_variance_inr"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-13", "REQ-SIM-17", "REQ-SIM-21", "REQ-SIM-23", "REQ-FUN-03", "REQ-DAT-01", "REQ-DAT-02", "REQ-NFR-02", "REQ-NFR-03", "REQ-NFR-04", "REQ-SEC-02"],
+        "fld_ids": ["FLD-055", "FLD-080", "FLD-134", "FLD-135", "FLD-144", "FLD-145", "FLD-146", "FLD-147", "FLD-148", "FLD-149", "FLD-150", "FLD-151", "FLD-152", "FLD-153", "FLD-154", "FLD-155"],
+        "smap_ids": ["SMAP-043", "SMAP-146", "SMAP-185", "SMAP-190"],
+        "source_ids": ["SRC-05", "SRC-06", "SRC-20", "SRC-22"],
+        "vr_ids": ["VR-EQP-04", "VR-AMC-04", "VR-TKT-02", "VR-TKT-08", "VR-STG-01", "VR-STG-02"],
+        "pg_tests": ["Slice 2 14/14 Matrix (staging mass-balance, PII_BLOCK, triggers, PG-R01..R07)", "PG-T08", "PG-T09b"]
+      },
+      "sql_contracts": ["Q-KPI-08-A", "Q-KPI-08-B"],
+      "forbidden_logic_guards": ["Do NOT grant ape_bi_reader direct SELECT on staging.* without explicit anonymised aggregate view SCR (preserves Slice 2 RBAC boundaries)."],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "Q-KPI-08-A computes batch mass_balance_delta = source_row_count - (accepted_inserted + accepted_updated + quarantined) and VR-TKT-02 orphan rate % from Slice 2 staging tables; Q-KPI-08-B computes missing_install_date_pct, overlapping_active_amc_units, and cost variance counts via isolated scalar CTEs.",
+      "blockers_and_unknowns": ["REM-TECH-01 / Gate 8 (shared/prod DB provisioning & Slice 2 deployment PENDING)", "MC-06 / Stage 3B real exports (0 batches loaded)", "BA-02 (PM06->PM01 orphan unit_id rate OQ-19)", "Discrepancy D-03 (05/07 lag Slice 2 staging DDL)", "Future SCR needed if BI readers consume staging aggregate summary views"],
+      "validation_and_reconciliation": "mass_balance_delta = 0 for every DRY_RUN_PASS / COMMITTED batch; quarantine row count matches staging.ingestion_batch_log.quarantined_row_count for strict single-dataset batches.",
+      "management_approval_requirements": "IT/DBA Gate 8 deployment sign-off (OQ-21), Stage 3B real-extract quarantine threshold agreement (Gate 5), and MC-05 Sponsor approval."
+    },
+    {
+      "kpi_id": "REQ-KPI-09",
+      "name": "Spare Parts Consumption, Warranty Part Share & Lead-Time KPIs [Conditional Tier 2]",
+      "priority": "P3 - Could Have (Tier 2 / Enhancement)",
+      "evidence_class": "E3",
+      "epistemic_status": "CONDITIONAL TIER 2",
+      "business_purpose": "Quantify replaced spare part quantities, generated line_cost_inr spend by part_category, warranty-covered parts share, and actual vs standard procurement lead-time variance strictly when Tier 2 PM12 extracts are approved and supplied.",
+      "entity_scope_and_grain": "APE spare parts master & usage log (PM12 / DS-APE-05). DISABLED under active Slice 3 SCR_AUTHORIZATION_ENABLED=False. Grain: Q-KPI-09-A = (part_category, is_warranty_covered); Q-KPI-09-B = global & per-ticket reconciliation retaining quantity and line_cost_inr per DEC-023.",
+      "dependencies": {
+        "ape_service.spare_parts_usage": ["usage_id", "ticket_id", "part_sku", "quantity", "unit_cost_inr", "line_cost_inr", "is_warranty_covered", "actual_lead_time_days", "replaced_at"],
+        "ape_service.spare_parts_master": ["part_sku", "part_name", "part_category", "uom", "standard_unit_cost_inr", "standard_lead_time_days", "criticality_tier", "active_flag"],
+        "ape_service.ref_part_categories": ["part_category_code", "display_name", "classification_status", "active_flag"],
+        "ape_service.v_ticket_cost_summary": ["ticket_id", "child_parts_cost_inr", "authoritative_parts_cost_inr", "parts_cost_source"]
+      },
+      "traceability": {
+        "upstream_reqs": ["REQ-SIM-10", "REQ-SIM-16", "REQ-DAT-03", "REQ-NFR-02"],
+        "fld_ids": ["FLD-021", "FLD-022", "FLD-023", "FLD-024", "FLD-112", "FLD-113", "FLD-114", "FLD-115", "FLD-116", "FLD-117", "FLD-118", "FLD-119", "FLD-121", "FLD-122", "FLD-123", "FLD-124", "FLD-125", "FLD-126", "FLD-127", "FLD-128", "FLD-129", "FLD-141"],
+        "smap_ids": ["SMAP-070", "SMAP-073"],
+        "source_ids": ["SRC-12", "SRC-13"],
+        "vr_ids": ["VR-PK-01", "VR-PK-03", "VR-REF-01", "VR-REF-02", "VR-PRT-01", "VR-PRT-02", "VR-PRT-03", "VR-TKT-08", "VR-NN-01"],
+        "pg_tests": ["PG-T08 (spare_parts_usage GENERATED ALWAYS AS (quantity * unit_cost_inr) STORED NOT NULL line_cost_inr=2400.00)", "PG-S03 (chk_usage_qty_pos quantity > 0)"]
+      },
+      "sql_contracts": ["Q-KPI-09-A", "Q-KPI-09-B"],
+      "forbidden_logic_guards": [
+        "MUST retain spare_parts_usage.quantity (FLD-124) and spare_parts_usage.line_cost_inr (FLD-126) in source dependencies, validation, and reconciliation contracts (DEC-023 clarification).",
+        "MUST remain DISABLED until PM12 is confirmed and a governed SCR authorizes PM12 past Slice 3 (SCR_AUTHORIZATION_ENABLED = True)."
+      ],
+      "formula_coded_in_sql": true,
+      "calculation_methodology": "When Tier 2 PM12 is enabled via SCR: aggregates SUM(spare_parts_usage.quantity), SUM(spare_parts_usage.line_cost_inr), warranty part spend share, and AVG(actual_lead_time_days - standard_lead_time_days) where both lead times are non-NULL; Q-KPI-09-B asserts three-way parity between SUM(ROUND(quantity * unit_cost_inr, 2)), SUM(line_cost_inr), and SUM(v_ticket_cost_summary.child_parts_cost_inr).",
+      "blockers_and_unknowns": ["MC-02 / MC-03 confirmation of PM12 spare-parts format & system (OQ-05)", "Formal SCR approval required to enable PM12 in Slice 3 gatekeeper (SCR_AUTHORIZATION_ENABLED=False)", "Discrepancy D-01 (07 FLD-124..126 & FLD-141 omit REQ-KPI-09 tag)", "Discrepancy D-02 (Data_Dictionary!Views_Summary omits child_parts_cost_inr)", "Slice 2 RBAC: ape_bi_reader lacks SELECT on spare_parts_*"],
+      "validation_and_reconciliation": "quantity > 0 (VR-PRT-02); unit_cost_inr >= 0; line_cost_inr = quantity * unit_cost_inr (DB generated NOT NULL); generated_col_delta_inr = 0.00 and usage_vs_view_child_parts_delta_inr = 0.00 (Q-KPI-09-B).",
+      "management_approval_requirements": "MC-02/MC-03 confirmation that PM12 exists and is extractable, formal Sponsor SCR activating PM12 in gatekeeper + RBAC views, and Stage 5 approval (Tier 2 remains optional/non-blocking for Stage 3B Pilot #1 unlock)."
+    }
+  ]
+}
