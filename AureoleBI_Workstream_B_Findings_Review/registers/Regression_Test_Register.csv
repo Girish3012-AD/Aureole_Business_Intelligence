@@ -1,0 +1,31 @@
+Test_ID,Finding_ID,Test_Objective,Test_Input,Expected_Result,Actual_Result,Test_Status
+REG-001,CF-01,Max valid 20-char customer_id across PM01 & PM05,"CUST_SYN_12345678901 (20 chars) in customer_reference, equipment_master, amc_contracts",Accepted cleanly in all 3 tables (0 errors),NOT EXECUTED,PLANNED
+REG-002,CF-01,Overflow 21-char & 30-char customer_id in PM01 & PM05,"21-char and 30-char customer_id across customer_reference, equipment_master, amc_contracts",Quarantined cleanly (22001) unless widened by SCR,NOT EXECUTED,PLANNED
+REG-003,CF-01,Valid 20-char customer_id regex edge check,CUST_99-A_0123456789 (20 chars),"Passes ANON-01, chk_customer_id_format, VARCHAR(20)",NOT EXECUTED,PLANNED
+REG-004,CF-02,"region boundary lengths 40, 50, 51 chars","Clean PM01 rows with region length 40, 50, 51",40 & 50 accepted; 51 rejected (22001),NOT EXECUTED,PLANNED
+REG-005,CF-02,Blank/whitespace-only region normalization vs CHECK,PM01 region='   ' and '',Mapped 'Unknown' cleanly or rejected 23514 if unmapped,NOT EXECUTED,PLANNED
+REG-006,CF-03,warranty_policy_id boundary 20 vs 21 chars across PM04 & PM01,20-char and 21-char warranty_policy_id on warranty_reference & equipment_master,20 accepted; 21 rejected (22001) unless SCR,NOT EXECUTED,PLANNED
+REG-007,CF-03,"Invalid warranty FK & months bounds 0, 120, 121",Non-existent WPOL FK & standard_warranty_months 0/120/121,0/120 pass; 121 fails 23514; missing FK quarantined 23503,NOT EXECUTED,PLANNED
+REG-008,CF-04,"severity boundary lengths 20, 30, 31 chars & whitespace","PM06 severity length 20, 30, 31, and '   '",20 & 30 pass VARCHAR(30); 31 fails 22001,NOT EXECUTED,PLANNED
+REG-009,CF-05,Missing vs valid vs malformed inline PM06.engineer_id scan,"PM06 CSVs: absent col, ENG_0001, EMP_RAW_01",Absent/ENG_0001 pass PASS_ZERO_PII; EMP_RAW_01 fails ANON-03,NOT EXECUTED,PLANNED
+REG-010,CF-05,PM06 inline engineer_id length 20 vs 21 & approved routing,PM06 rows with 20-char and 21-char ENG_* per chosen C1/C2/C3 rule,Follows approved Option with 0 silent drops,NOT EXECUTED,PLANNED
+REG-011,CF-05,Blocked PM11/PM12 scope & service_assignments RBAC parity,PM11/PM12 manifests w/ & w/o --approved-scr + ape_bi_reader checks,PM11/PM12 EXIT=3 absent governed SCR; RBAC verified,NOT EXECUTED,PLANNED
+REG-012,CF-06,"PM04 format matrix (.docx, scanned PDF, FlateDecode PDF, txt, xlsx, csv)",PM04 payload per format under PM04_BATCH_* names,Matches chosen policy Opt F1 or F2 fail-closed,NOT EXECUTED,PLANNED
+REG-013,CF-06,PM04 filename regex & SQL chk_stg_batch_filename_fmt parity,Receipt inserts across accepted PM04 extensions,SQL CHECK & Slice 3 regex agree 100%,NOT EXECUTED,PLANNED
+REG-014,CF-07,External authorized landing dir vs unapproved dir rejection,Authorized out-of-repo dir vs external unapproved dir,Authorized passes live profile; unapproved & default mode EXIT=3,NOT EXECUTED,PLANNED
+REG-015,CF-07,Path traversal attack vectors,"../, %2e%2e, UNC \server\share, double slash //",All traversal attempts EXIT=3 PATH_SECURITY_REJECTED,NOT EXECUTED,PLANNED
+REG-016,CF-07,Symlink & Windows NTFS junction rejection across path chain,"Symlinks/junctions on ancestor, base_dir, manifest, payload",Blocked pre-open EXIT=3 symlink/junction error,NOT EXECUTED,PLANNED
+REG-017,CF-07,Unauthorized dir & repo data/raw access block,"--base-dir data/raw, data/staging, data/processed",Blocked EXIT=3 with 0 bytes scanned,NOT EXECUTED,PLANNED
+REG-018,CF-07,Existing synthetic fixture backward compatibility,"All scripts/ingestion/fixtures/{clean,negative} + pytest suite",Existing 62/62 pytest & fixture exit codes intact,NOT EXECUTED,PLANNED
+REG-019,CF-07,Single-read immutable TOCTOU hash stability,Large CSV matching declared size & SHA-256,Hashed buffer equals scanned buffer deterministically,NOT EXECUTED,PLANNED
+REG-020,CF-08,Intra-batch normalization collision (same batch case+whitespace),"Single PM01 CSV with 'EQ_SYN_100', 'eq_syn_100', ' EQ_SYN_100 '",Collision caught pre-load & handled per owner rule,NOT EXECUTED,PLANNED
+REG-021,CF-08,Cross-batch normalization duplicate & PG canonical unique index,"Batch 1 'EQ_SYN_100', Batch 2 ' eq_syn_100 '",Caught by canonical UPPER(TRIM(unit_id)) rule,NOT EXECUTED,PLANNED
+REG-022,CF-08,Cross-table join parity across PM01/PM05/PM06 under mixed casing,"PM01 EQ_SYN_100, PM05 eq_syn_100, PM06 ' EQ_SYN_100 '",Canonical keys join cleanly without orphan FK drops,NOT EXECUTED,PLANNED
+REG-023,CF-08,Non-colliding whitespace trim vs blank rejection,Unique ' EQ_SYN_101 ' and blank '   ',Unique trimmed row succeeds; blank fails 23514 -> quarantined,NOT EXECUTED,PLANNED
+REG-024,CF-09,Reject synthetic/fake MC-06 token in live profile,Live mode manifest with SYNTH-DRYRUN-MC06-000 or FAKE_REF_9999,Blocked absent signed MC-06 registry entry,NOT EXECUTED,PLANNED
+REG-025,CF-09,Nullable install_date & manufacturing_year boundary checks,"PM01 NULL install_date + mfg_year 1994, 1995, 2035",NULL install & 1995/2035 accepted; 1994 fails 23514,NOT EXECUTED,PLANNED
+REG-026,CF-10,Two-script provisioning + IDENTICAL_RERUN & DRIFT_ABORT,Fresh PG 16 applying Database_Schema.sql then 02_Staging twice,"14+2 tables, 3 roles, IDENTICAL_RERUN pass; drifted triggers DRIFT_ABORT",NOT EXECUTED,PLANNED
+REG-027,CF-08/10,Idempotent reload (ON CONFLICT) & cross-tx updated_at trigger,Pass 1 insert + Pass 2 reload across separate transactions,"Pass 2 ins=0, upd=batch rows, updated_at > created_at",NOT EXECUTED,PLANNED
+REG-028,CF-10,RBAC least-privilege & PUBLIC 0-grant enforcement,"Queries under ape_bi_reader, ape_etl_writer, PUBLIC",PUBLIC 0 grants; bi_reader write denied 42501; etl DDL denied 42501,NOT EXECUTED,PLANNED
+REG-029,CF-05/08,Quarantine replay lifecycle & DELETE immutability,OPEN -> RESOLVED_BY_BATCH via PASS_ZERO_PII batch + DELETE attempt,Resolution succeeds once; second update & DELETE blocked by trigger,NOT EXECUTED,PLANNED
+REG-030,CF-07/09,Audit immutability & zero-PII 6-key JSONB payload contract,Valid 6-key PII_BLOCK vs forbidden PII key in dq_quarantine,6-key payload accepted on ABORTED batch; PII keys rejected by trigger,NOT EXECUTED,PLANNED

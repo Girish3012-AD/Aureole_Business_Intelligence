@@ -1,0 +1,11 @@
+Evidence_ID,Findings_Covered,Verification_Source_or_Command,Observed_Output,Conclusion
+EV-WB-01,BASELINE,git status/rev-parse/log/rev-list,Clean main @ d8f0a1edcdfd9f2e9681d0de42da51ea38798318; 0/0 sync; WA untracked,Baseline verified
+EV-WB-02,WA_INTEGRITY,SHA-256 check across WA 177-file manifest,"177/177 files matched, 0 missing/mismatched",Workstream A intact
+EV-WB-03,TRACK1_HASHES,SHA-256 check of 26 authoritative Track 1 files,26/26 hashes recorded and unchanged,Track 1 files authentic
+EV-WB-04,"CF-01,CF-03","PM01/PM04/PM05/Database_Schema.sql/07!ALN-06,07/DEF-018 CSV",PM05 lacks warranty_policy_id; DEF-018 kept WPOL_SYN_01 (11 chars),Verified conflicts & corrected attribution
+EV-WB-05,"CF-02,CF-04","PM01:L31, PM06:L32, Database_Schema.sql:L138,L267, WA CSVs","Max region=7, max severity=8 in WA; no overflow tests executed",Verified source doc deltas; flagged unexecuted bounds
+EV-WB-06,CF-05,_scan_verified_bytes PM06 ENG_0001/EMP_101 + CLI PM11 --approved-scr + DDL + WA ETL,EMP_101 failed ANON-03; PM11 EXIT=3; WA ETL dropped engineer_id; 20 vs 30 width gap,Verified mapping & RBAC gap
+EV-WB-07,CF-06,_scan_verified_bytes PM04 docx/csv/empty-pdf + SQL FILENAME_RE,docx -> UNSUPPORTED_FILE_FORMAT; empty pdf -> fail-closed; csv -> PASS_ZERO_PII,Verified .docx/OCR design limitation
+EV-WB-08,CF-07,CLI verify-receipt on WA external path + validate_permitted_base_dir('data/raw'),External CLI EXIT=3; data/raw blocked; logical relpath contract passes,Reproduced fixture containment lock
+EV-WB-09,CF-08,"Database_Schema.sql:L175,192 + TEMPLATE!MAP-046 + DEF-005 + WA ETL",MAP-046 omits UPPER(); binary PK equality; WA used defect-specific branch,Confirmed canonicalization defect
+EV-WB-10,"CF-09,CF-10",contracts.MC06_REF_RE check + 07!ALN-17 + Slice 2 SQL + DEC-020..025,MC06_REF_RE accepts FAKE_REF_9999; staging.* split in Slice 2 SQL,Verified intentional guard & frozen-doc split
