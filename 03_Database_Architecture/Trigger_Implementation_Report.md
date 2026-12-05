@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Trigger Function Definition (PostgreSQL 15+)
+## 1. Trigger Function Definition (validated on PostgreSQL 16.14)
 
 ```sql
 CREATE OR REPLACE FUNCTION ape_service.fn_set_updated_at()
@@ -48,6 +48,6 @@ To avoid unnecessary trigger overhead on append-only, versioned, or static refer
 
 ## 3. Validation Status
 
-- **Static Verification (`PASS`):** Verified in `verify_stage3a_v2.py` that the exact 4 tables containing `updated_at` match the 4 `BEFORE UPDATE` triggers in `Database_Schema.sql`, with 0 extra triggers on tables without `updated_at`.
-- **SQLite Behavioural Simulation (`PASS`):** Tested an equivalent SQLite trigger in-memory (`verify_stage3a_v2.py`); confirmed `UPDATE` refreshes `updated_at` while preserving `created_at`.
+- **Static Verification (`PASS`):** Verified via external agent-scratch script `verify_stage3a_v2.py` (`C:\Users\Lenovo\.gemini\antigravity\brain\0fda65d3-89b2-413f-84a8-f6ae814550a1\scratch\verify_stage3a_v2.py`, not archived in `D:\AureoleBI\`) that the exact 4 tables containing `updated_at` match the 4 `BEFORE UPDATE` triggers in `Database_Schema.sql`, with 0 extra triggers on tables without `updated_at`.
+- **SQLite Behavioural Simulation (`PASS`):** Tested an equivalent SQLite trigger in-memory (`verify_stage3a_v2.py`, external agent scratch); confirmed `UPDATE` refreshes `updated_at` while preserving `created_at`.
 - **PostgreSQL 16.14 Runtime (`PASS — ISS-3A-03` Closed):** Native `PL/pgSQL` compilation and cross-transaction `BEFORE UPDATE` trigger execution verified across **all 4 triggers** (`trg_customer_reference_set_updated_at`, `trg_equipment_master_set_updated_at`, `trg_amc_contracts_set_updated_at`, `trg_service_tickets_set_updated_at`) in `aureole_ape_dev` (`PG-T11` + `PG-S04`; see [PostgreSQL_16_Validation_Report.md](file:///D:/AureoleBI/03_Database_Architecture/Validation/PostgreSQL_16_Validation_Report.md)).

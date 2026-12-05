@@ -3,7 +3,7 @@
 **Issue Addressed:** `ISS-3A-04` (Duplicate Cost Storage and Aggregation Risk — `MEDIUM`)  
 **Date:** 2026-12-02  
 **Authoritative SQL View:** `ape_service.v_ticket_cost_summary` in [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql)  
-**Status:** `PROPOSED` (Pending `MC-02` & `MC-03` confirmation of APE ERP/service costing granularity)
+**Status:** `PROPOSED` (Pending `MC-02` & `MC-03` confirmation of APE ERP/service costing granularity) — *Technical behaviour verified on PG 16.14 (`PG-T08`, `PG-S06`); business rules pending `MC-02`/`MC-03`.*
 
 ---
 

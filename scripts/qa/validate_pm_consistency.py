@@ -1,5 +1,5 @@
 """
-Read-Only Project Management & Governance Consistency Validator (Batch 4, Slices 1–4 / DEC-024).
+Read-Only Project Management & Governance Consistency Validator (Batch 4, Slices 1–4 / DEC-024–DEC-025).
 
 Inspects the four authorised management records under 00_Project_Management/ alongside
 upstream evidence without modifying any repository file. Exits non-zero (1) on any failure.
@@ -459,9 +459,21 @@ def semantic_governance_checks(
 
 
 def check_decision_log_dec020(runner: QARunner, dec_text: str) -> None:
-    """Verifies DEC-001..DEC-024 preservation, DEC-020 guards, DEC-021..DEC-023 history, and DEC-024 Slice 4 closure."""
-    missing_decs = [f"DEC-{i:03d}" for i in range(1, 25) if f"DEC-{i:03d}" not in dec_text]
-    runner.check(not missing_decs, "Decision_Log.md contains sequential DEC-001 through DEC-024", f"missing={missing_decs}")
+    """Verifies DEC-001..DEC-025 preservation, DEC-020 guards, DEC-021..DEC-024 history, and DEC-025 documentation errata."""
+    missing_decs = [f"DEC-{i:03d}" for i in range(1, 26) if f"DEC-{i:03d}" not in dec_text]
+    runner.check(not missing_decs, "Decision_Log.md contains sequential DEC-001 through DEC-025", f"missing={missing_decs}")
+
+    for dec_id, needle, label in [
+        ("DEC-005", "Validated on PostgreSQL 16.14 only; 15 not tested; still pending MC-03.", "DEC-005 clarifies PG 16.14 validation & MC-03 pending"),
+        ("DEC-007", "SUPERSEDED (technical issues closed; ISS-3A-03 closed PASS per DEC-018)", "DEC-007 marked SUPERSEDED by DEC-018"),
+        ("DEC-013", "status line superseded by DEC-018", "DEC-013 status line marked superseded by DEC-018"),
+        ("DEC-014", "ISS-3A-03 \"remains OPEN\" superseded by DEC-018", "DEC-014 OPEN status marked superseded by DEC-018"),
+        ("DEC-015", "SUPERSEDED by DEC-018 (NOT EXECUTED result replaced by 17/17 PASS on PG 16.14)", "DEC-015 marked SUPERSEDED by DEC-018"),
+        ("DEC-017", "\"keep ISS-3A-03 OPEN\" superseded by DEC-018", "DEC-017 OPEN clause marked superseded by DEC-018"),
+    ]:
+        dm = re.search(rf"{dec_id}.*?(?=\n\| \*\*DEC-|\Z)", dec_text, re.DOTALL)
+        dclean = normalize_md(dm.group(0)) if dm else ""
+        runner.check(needle in dclean, label)
 
     dec20_match = re.search(r"DEC-020.*?(?=\n\| \*\*DEC-|\Z)", dec_text, re.DOTALL)
     dec20 = dec20_match.group(0) if dec20_match else ""
@@ -524,6 +536,17 @@ def check_decision_log_dec020(runner: QARunner, dec_text: str) -> None:
         ("Stage 3B" in dec24_clean and "BLOCKED" in dec24_clean and "Stage 5" in dec24_clean and "NOT STARTED" in dec24_clean and "Next Authorized Scope" in dec24_clean and "KPI promotion" in dec24_clean and "dashboard development" in dec24_clean.lower(), "DEC-024 preserves Stage 3B BLOCKED, Stage 5 NOT STARTED, and narrow next authorized scope"),
     ]
     for cond, label in dec24_checks:
+        runner.check(cond, label)
+
+    dec25_match = re.search(r"DEC-025.*?(?=\n\| \*\*DEC-|\Z)", dec_text, re.DOTALL)
+    dec25 = dec25_match.group(0) if dec25_match else ""
+    dec25_clean = normalize_md(dec25)
+    dec25_checks = [
+        ("APPROVED (Documentation Only)" in dec25_clean and "G-02–G-06" in dec25_clean and "S-01–S-03" in dec25_clean, "DEC-025 records approved documentation-only governance errata (G-02..G-06, S-01..S-03)"),
+        ("0/52" in dec25_clean and "0/9" in dec25_clean and "Stage 3B (BLOCKED)" in dec25_clean and "Stage 5 (NOT STARTED)" in dec25_clean and "10/10" in dec25_clean, "DEC-025 preserves unchanged MC/REQ/KPI/Stage/baseline statuses"),
+        ("not archived in" in dec25_clean and "verify_stage3a_v2.py" in dec25_clean and "build_data_dictionary.py" in dec25_clean, "DEC-025 documents external audit & scratch script provenance accurately"),
+    ]
+    for cond, label in dec25_checks:
         runner.check(cond, label)
 
 
@@ -590,6 +613,40 @@ def check_links_and_cross_consistency(runner: QARunner, texts: Dict[str, str]) -
     runner.check("julianday" in rem_txt and "unexecuted" in rem_txt.lower() and "browser" in rem_txt.lower() and "manifest" in rem_txt.lower(), "Remaining_Work_Register.md documents unresolved Track 2 historical caveats")
     for rem_id in ("REM-TECH-01", "REM-TECH-02", "REM-DOC-01", "REM-DOC-02"):
         runner.check(rem_id in rem_txt, f"Remaining_Work_Register.md preserves {rem_id}")
+
+    # Verify Project_Charter.md §5 Track 1 alignment & 2026-12-02 snapshot headers (DEC-025)
+    charter_txt = (PM_DIR / "Project_Charter.md").read_text(encoding="utf-8")
+    charter_dirs = [
+        "00_Project_Management/",
+        "01_Requirements_and_Stakeholders/",
+        "02_Business_Problems_and_Requirements/",
+        "02_Data_Readiness/",
+        "03_Database_Architecture/",
+        "03_Data_Requirements/",
+        "docs/",
+        "source_docs/",
+        "scripts/",
+    ]
+    runner.check(
+        all(d in charter_txt for d in charter_dirs)
+        and "PostgreSQL `16.14` (`ISS-3A-03` closed)" in charter_txt
+        and "Stage 3B remains `BLOCKED`" in charter_txt,
+        "Project_Charter.md §5 Track 1 aligns 9 root directories & PG 16.14 PASS (DEC-025)",
+    )
+    snapshot_files = [
+        "Immediate_Execution_Summary.md",
+        "Workspace_Inspection_Report.md",
+        "Management_Walkthrough_Guide.md",
+        "Management_Meeting_Agenda.md",
+        "Stakeholder_Responsibility_Matrix.md",
+    ]
+    for sf in snapshot_files:
+        first_line = (PM_DIR / sf).read_text(encoding="utf-8").splitlines()[0].strip()
+        runner.check(
+            first_line == "> Snapshot as of 2026-12-02. Current state: see Project_Status.md.",
+            f"{sf} starts with 2026-12-02 snapshot notice (DEC-025)",
+            f"actual={first_line!r}",
+        )
 
     # Verify no prohibited 04_Batch_4 dir created and all protected baselines unchanged
     runner.check(not (ROOT / "04_Batch_4").exists(), "No prohibited 04_Batch_4 directory created")

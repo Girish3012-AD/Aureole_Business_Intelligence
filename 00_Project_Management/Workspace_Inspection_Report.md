@@ -1,3 +1,5 @@
+> Snapshot as of 2026-12-02. Current state: see Project_Status.md.
+
 # Aureole Group BI & Data Science Initiative — Workspace Inspection Report
 
 **Inspection Date:** 2026-12-02  

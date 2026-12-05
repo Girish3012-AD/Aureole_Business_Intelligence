@@ -1,3 +1,5 @@
+> Snapshot as of 2026-12-02. Current state: see Project_Status.md.
+
 # Aureole BI Initiative — Stakeholder & Responsibility Matrix (Proposed)
 
 - **Document Status:** **`PROPOSED RESPONSIBILITIES REQUIRING MANAGEMENT CONFIRMATION`**

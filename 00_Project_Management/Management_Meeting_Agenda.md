@@ -1,3 +1,5 @@
+> Snapshot as of 2026-12-02. Current state: see Project_Status.md.
+
 # Aureole BI Initiative — Management Walkthrough Meeting Agenda
 
 - **Suggested Duration:** 40 Minutes (30–45 minute executive briefing & decision review)

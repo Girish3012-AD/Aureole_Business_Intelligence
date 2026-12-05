@@ -25,7 +25,7 @@
 
 ## 2. Automated Parity Validation Results
 
-Verified via automated Python parity script (`verify_stage3a_v2.py` + `build_data_dictionary.py`):
+Verified via external agent-scratch automation scripts (`C:\Users\Lenovo\.gemini\antigravity\brain\0fda65d3-89b2-413f-84a8-f6ae814550a1\scratch\verify_stage3a_v2.py` + `C:\Users\Lenovo\.gemini\antigravity\brain\0fda65d3-89b2-413f-84a8-f6ae814550a1\scratch\build_data_dictionary.py` — unarchived scratch utilities outside `D:\AureoleBI\`, with parity outputs embedded in `Data_Dictionary.xlsx!Parity_Validation_Report`):
 
 | Parity Metric | `v1.0` Baseline | `v2.0` Verified Result | Status |
 |---|---|---|---|

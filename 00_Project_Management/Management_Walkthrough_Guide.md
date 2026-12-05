@@ -1,3 +1,5 @@
+> Snapshot as of 2026-12-02. Current state: see Project_Status.md.
+
 # Aureole Group BI & Data Science Initiative — Management Walkthrough Guide
 
 - **Document Purpose:** Executive walkthrough briefing explaining the Aureole BI initiative, Stage 3A technical achievement, active blockers, the six management decisions required (`MC-01`–`MC-06`), and the phased path to authorised Stage 3B onboarding.

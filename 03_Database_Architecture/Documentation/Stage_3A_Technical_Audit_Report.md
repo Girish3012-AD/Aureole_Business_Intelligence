@@ -24,7 +24,7 @@ The initial `v1.0` audit recommended **`REQUIRES TECHNICAL CHANGES`** due to:
 
 | Check Area | `v1.0` Result | `v2.0` Post-Remediation Result | Verification Method |
 |---|---|---|---|
-| Data Dictionary Parity (`ISS-3A-01`) | **FAIL** (74/105 cols) | **PASS** (14/14 tables, 105 core + 25 ref = 130/130 cols, 2 views, 0 mismatches; includes epistemic status & management-confirmation flags) | Automated parity check (`verify_stage3a_v2.py` + `Parity_Validation_Report` sheet) |
+| Data Dictionary Parity (`ISS-3A-01`) | **FAIL** (74/105 cols) | **PASS** (14/14 tables, 105 core + 25 ref = 130/130 cols, 2 views, 0 mismatches; includes epistemic status & management-confirmation flags) | Automated parity check (external scratch `C:\Users\Lenovo\.gemini\antigravity\brain\0fda65d3-89b2-413f-84a8-f6ae814550a1\scratch\verify_stage3a_v2.py`, not archived in repo + `Parity_Validation_Report` sheet) |
 | Business Constraints (`ISS-3A-02`) | **FAIL** (unverified enums + `install_date NOT NULL`) | **PASS (Technical)** — 5 `ref_*` tables with `PROPOSED` tags; unverified enums relaxed to non-blank checks; `install_date` nullable | Static SQL + SQLite constraint & `NULL install_date` simulation |
 | PostgreSQL 15+ Runtime (`ISS-3A-03`) | **FAIL (Unavailable)** | **OPEN** — Local `psql` absent, Docker daemon stopped. **SQLite simulation does NOT prove PostgreSQL compatibility.** | Local tool check; static SQL check passed |
 | Cost Dual-Storage (`ISS-3A-04`) | **PARTIAL** | **PASS (Technical)** — `v_ticket_cost_summary` enforces child-over-header precedence & reports variances | SQLite simulation (`TKT-HDR` = 6500.0, `TKT-CHD` = 6600.0) |

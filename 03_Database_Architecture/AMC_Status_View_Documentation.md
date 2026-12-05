@@ -3,7 +3,7 @@
 **Issue Addressed:** `ISS-3A-06` (AMC Status Reporting View Missing — `MEDIUM`)  
 **View Name:** `ape_service.v_equipment_amc_status`  
 **Definition Location:** [Database_Schema.sql](file:///D:/AureoleBI/03_Database_Architecture/SQL/Database_Schema.sql) (`v2.0`, Section 5)  
-**Status:** `PROPOSED` *(Unconfirmed business rules require `MC-02` validation in Stage 3B)*
+**Status:** `PROPOSED` *(Unconfirmed business rules require `MC-02` validation in Stage 3B)* — *Technical behaviour verified on PG 16.14 (`PG-T09`, `PG-T10`, `PG-S06`); business rules pending `MC-02`.*
 
 ---
 

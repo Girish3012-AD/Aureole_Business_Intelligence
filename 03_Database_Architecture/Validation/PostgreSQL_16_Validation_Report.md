@@ -168,7 +168,7 @@ Executed verbatim with `psql -v ON_ERROR_STOP=1`: **`SUITE_EXIT=0`** — **11/11
 | `PG-T06a/b` | Orphan `unit_id` FK (`23503`) & self-referencing `parent_ticket_id` (`23514`) rejection | Both rejected | `PASS` |
 | `PG-T07` | Duplicate `(ticket_id, visit_number, engineer_id)` rejected by `uq_ticket_visit_engineer` | `PG-T07 PASS: uq_ticket_visit_engineer rejected duplicate visit` (`23505`) | `PASS` |
 | `PG-T08` | `line_cost_inr` generated `STORED NOT NULL` (`2400.00`), `v_ticket_cost_summary` fallback (`6500.00`), child precedence (`6600.00`), variances (`-300.00/+600.00`) | `PG-T08 PASS: HDR=6500.00, CHD=6600.00, line_cost=2400.00, variances=-300.00/+600.00` | `PASS` |
-| `PG-T09` & `PG-T10` | `v_equipment_amc_status` 1:1 grain (`7/7`), 6 AMC states, overlaps, & exact `CURRENT_DATE` (`+0`, `+365`, `+1`, `-1`) boundaries | `PG-T09 & PG-T10 PASS: All AMC status cases & date boundaries verified at 1:1 grain.` | `PASS` |
+| `PG-T09` & `PG-T10` | `v_equipment_amc_status` 1:1 grain (`7/7`), 6 scenarios covering 4 AMC statuses, overlaps, & exact `CURRENT_DATE` (`+0`, `+365`, `+1`, `-1`) boundaries | `PG-T09 & PG-T10 PASS: All AMC status cases & date boundaries verified at 1:1 grain.` | `PASS` |
 | `PG-T11` | `ROLLBACK` fixture cleanup + cross-transaction `UPDATE` trigger check on `customer_reference` (`2026-12-02 07:10:31.896146+00` > `07:10:31.839151+00`) + `DELETE 1` | `PG-T11 PASS: ...` | `PASS` |
 
 ### 5.2 Proposed & Executed Supplemental Tests — [PostgreSQL_Supplemental_Validation_Tests.sql](file:///D:/AureoleBI/03_Database_Architecture/Validation/PostgreSQL_Supplemental_Validation_Tests.sql)
