@@ -1,8 +1,8 @@
 # Aureole Group BI & Data Science Initiative — Project Status
 
-- **Last Updated:** `2026-12-05` *(Batch 4, Slice 2 Closure & Slice 3 Authorisation — `DEC-022`)*
-- **Git Anchor at Slice Start:** `a8e39d2b92b265b7bde9b4d6719b4616656a8d25` (`main`)
-- **Current Phase:** **Stage 3A Complete (Technical Validation PostgreSQL `16.14` PASS)** | **Batches 1–3 Complete (Workstream A Prep)** | **Stage 3B `BLOCKED`** | **Batch 4 (`Slices 1–2` Accepted & Closed; `Slice 3` Approved Scope — In Progress; `Slice 4` Not Started)**
+- **Last Updated:** `2026-12-05` *(Batch 4, Slice 3 Closure & Slice 4 Authorisation — `DEC-023`)*
+- **Verified Git Commit (Slice 3):** `6709d34858d861657f34b28e308bf9898e5af4fb` (`main`; preceded by `DEC-022` `61473e064caa525ba4104a6246913602302635fe` & onboarding `a8e39d2b92b265b7bde9b4d6719b4616656a8d25`)
+- **Current Phase:** **Stage 3A Complete (Technical Validation PostgreSQL `16.14` PASS)** | **Batches 1–3 Complete (Workstream A Prep)** | **Stage 3B `BLOCKED`** | **Batch 4 (`Slices 1–3` Accepted & Closed; `Slice 4` Approved Scope — Authorized to Start)**
 - **Pilot Target (Proposed):** Aureole Process Equipment Pvt. Ltd. (`CR-01` / APE) — Service Operations, Warranty, AMC & Spare Parts Analytics
 - **Intended Target Stack (`Track 1`):** `FastAPI + Python` backend, `React + TypeScript` frontend, `PostgreSQL 16` (`ape_service` schema)
 
@@ -22,13 +22,13 @@
 - **Workstream A (Technical & Analytical Preparation — Unblocked in Isolated Env):**
   - PostgreSQL `16.14` technical DDL validation (`ISS-3A-03`) passed cleanly (`17/17` groups, `0` failed).
   - Batch 1–3 engineering baselines (`01`–`07`, `16`) and automated Batch 3 QA (`91/91` passed) are complete and committed at `a7cd02b`.
-  - Four sequential technical/governance prep slices (**Batch 4 Slices 1–4**, `DEC-020` / `DEC-021` / `DEC-022`) are approved as scoped work (`Slices 1–2` formally accepted & closed; `Slice 3` approved scope — in progress; `Slice 4` not started).
+  - Four sequential technical/governance prep slices (**Batch 4 Slices 1–4**, `DEC-020` / `DEC-021` / `DEC-022` / `DEC-023`) are approved as scoped work (`Slices 1–3` formally accepted & closed; `Slice 4` authorized to start under `DEC-023` — pre-validation KPI spec & structural QA only, `0/9` KPIs approved).
 - **Workstream B (Company Validation, Approvals & Real Data — Strictly `BLOCKED`):**
   - **`MC-01`–`MC-06`:** All **`6/6` remain `PENDING MANAGEMENT RESPONSE`**.
   - **Requirements Sign-Off:** **`0/52` approved** (Batch 1 `REQ-SIM-01`–`24` remain `E4` hypothetical; Batch 2 `52` requirements remain unapproved `E3`/`E4`).
   - **Company Data Receipt:** **`0` operational files received** (`PM01` Equipment Master, `PM06` Service Tickets, `PM05` AMC Register, and documentary `PM04` Warranty Terms all unreceived; `PM11`/`PM12`/`M01`–`M18`/`I01`–`I14` excluded absent formal `SCR`).
   - **Real-Data Ingestion & Stage 3B:** **`NOT STARTED` / `BLOCKED`** (`1/10` Stage 3B entry gates `MET`, `4/10` `PARTIAL/PREPARED`, `5/10` `NOT MET`).
-  - **Production Deployment / Least-Privilege DB Users / Git Push:** **`NOT AUTHORISED`**.
+  - **Dashboard Implementation / Production Deployment / Least-Privilege DB Users / Git Push:** **`NOT AUTHORISED`**.
 
 ---
 
@@ -72,8 +72,8 @@ Batch 4 comprises **four sequential Workstream A preparation slices** using exis
 
 1. **Slice 1 — Project Management & Governance Synchronisation:** **`ACCEPTED & COMPLETED (Closed 2026-12-03 — DEC-021; commit `5ea69bbed1455c8bdb0ed134ed68d873d54231de`)`** *(Reconciled under Gate 1 Option B `2026-12-04` via [Batch4_Slice1_Final_Verification_Report.md](file:///D:/AureoleBI/00_Project_Management/Batch4_Slice1_Final_Verification_Report.md): **`139/139`** PM QA PASS incl. live Excel `16.0` COM `B25:B30` — historically `137/137` pre-`DEC-021` & `124/124` pre-remediation — `91/91` Batch 3 QA PASS, `208/208` baseline hashes intact).*
 2. **Slice 2 — Proposed PostgreSQL Staging & RBAC SQL Extensions (`REM-TECH-01`, `EXT-01/02`):** **`ACCEPTED & CLOSED (2026-12-05 — DEC-022; commit `b161c69092d2ee690fa6ad2414ea6407af5449bb`)`** *(Isolated PG `16.14` dev validation PASS: `14/14` test matrix, `9/9` drift probes, `17/17` Stage 3A non-regression, `11/11` zero-count catalog security invariants, and `ape_etl_writer` trigger/ACL checks; `Database_Schema.sql` `v2.0` untouched; shared/prod deploy blocked pending `Gate 8`).*
-3. **Slice 3 — Pre-Ingestion Export Receipt & PII Gatekeeper CLI (`Stage 3B Steps 2 & 5`):** **`APPROVED SCOPE — IN PROGRESS (Authorized 2026-12-05 — DEC-022)`** *(Synthetic fixtures only; strictly Track 1 `PM01`, `PM04`, `PM05`, `PM06` — `PM11`/`PM12` rejected absent `SCR`; Stage 3B remains `BLOCKED`).*
-4. **Slice 4 — Proposed Pre-Validation KPI & Analytical Specification (`REQ-KPI-01`–`09`):** **`APPROVED SCOPE — NOT STARTED`** *(Gated on Slice 3 review; `MTBF`/SLA/GST formulas strictly held `BLOCKED`).*
+3. **Slice 3 — Pre-Ingestion Export Receipt & PII Gatekeeper CLI (`Stage 3B Steps 2 & 5`):** **`ACCEPTED & CLOSED (2026-12-05 — DEC-023; commit `6709d34858d861657f34b28e308bf9898e5af4fb`)`** *(Synchronized `DEC-022` closure `61473e064caa525ba4104a6246913602302635fe` + [Batch4_Slice3_Final_Security_Audit_Report.md](file:///D:/AureoleBI/00_Project_Management/Batch4_Slice3_Final_Security_Audit_Report.md); `AUD-01`–`07` & `NEW-01`–`03` fixed, `62/62` `pytest`, pre-commit `17/17` CLI matrix, `91/91` Batch 3 QA, `149/149` PM QA, `10/10` protected hashes unchanged; synthetic only — `PM11`/`PM12` rejected absent `SCR`, Stage 3B `BLOCKED`).*
+4. **Slice 4 — Proposed Pre-Validation KPI & Analytical Specification (`REQ-KPI-01`–`09`):** **`APPROVED SCOPE — AUTHORIZED TO START (Authorized 2026-12-05 — DEC-023)`** *(Limited strictly to pre-validation KPI spec & structural QA scope; `REQ-KPI-09` retains `quantity` and `line_cost_inr` as source fields for reconciliation and validation; `MTBF`/`MC-04`, SLA calendars, warranty trigger & GST formulas strictly held `BLOCKED`; `0/9` KPIs approved; zero dashboard implementation).*
 
 ---
 
@@ -94,12 +94,12 @@ Batch 4 comprises **four sequential Workstream A preparation slices** using exis
 
 ## 7. Complete Workspace Inventory (`Track 1` & `Track 2`)
 
-- `00_Project_Management/` — `Project_Charter.md`, `Project_Status.md`, `Decision_Log.md` (`DEC-001`–`022`), `Master_Roadmap.xlsx`, `Remaining_Work_Register.md`, `Immediate_Execution_Summary.md`, `Management_Walkthrough_Guide.md`, `Management_Meeting_Agenda.md`, `Stakeholder_Responsibility_Matrix.md`, `Workspace_Inspection_Report.md`, `Batch4_Slice1_QA_Report.md` *(Slice 1)*, `Batch4_Slice1_Final_Verification_Report.md` *(Slice 1 Acceptance)*, & `archive/`
+- `00_Project_Management/` — `Project_Charter.md`, `Project_Status.md`, `Decision_Log.md` (`DEC-001`–`023`), `Master_Roadmap.xlsx`, `Remaining_Work_Register.md`, `Immediate_Execution_Summary.md`, `Management_Walkthrough_Guide.md`, `Management_Meeting_Agenda.md`, `Stakeholder_Responsibility_Matrix.md`, `Workspace_Inspection_Report.md`, `Batch4_Slice1_QA_Report.md` *(Slice 1)*, `Batch4_Slice1_Final_Verification_Report.md` *(Slice 1 Acceptance)*, `Batch4_Slice3_Final_Security_Audit_Report.md` *(Slice 3 Audit)*, & `archive/`
 - `01_Requirements_and_Stakeholders/` — Batch 1 deliverables `01`, `02`, `03`, `16`, & `Batch1_Final_Verification_Report.md`
 - `02_Business_Problems_and_Requirements/` — Batch 2 deliverables `04`, `05`, `Batch2_QA_Report.md`, `Batch2_Independent_Audit_Report.md`, `Batch2_Final_Correction_Report.md`
 - `02_Data_Readiness/` — `Management_Confirmation_Request.md`, `Initial_Data_Request_Checklist.xlsx`, `Data_Collection_Execution_Guide.md`, `Data_Collection_Tracker.xlsx`, `Data_Governance_and_Anonymisation_Checklist.md`, `Data_Request_Communication_Templates.md`, `Batch4_MC_Confirmation_Register.md`, `Batch4_PM_Data_Request_Package.md` *(Track 1 Onboarding)*, & `Stage_3B_Specifications/` (`PM01`, `PM04`, `PM05`, `PM06`)
 - `03_Database_Architecture/` — `SQL/` (`Database_Schema.sql` v2.0, `02_Staging_and_RBAC_Extensions.sql` *(Slice 2)*, `PostgreSQL_Validation_Test_Suite.sql`), `Data_Dictionary/Data_Dictionary.xlsx`, `ERD/Database_ERD.mmd`, `Documentation/`, `Validation/` (`PostgreSQL_16_Validation_Report.md`, `PostgreSQL_Supplemental_Validation_Tests.sql`, `Slice2_Implementation_and_Test_Report.md`, `Slice2_Independent_DB_Verification_Report.md`, `Slice2_SHA256_Manifest.md`, `Slice2_SQL_Execution_Log.md`, `Slice2_Staging_and_RBAC_Tests.sql`), `Stage_3B_Preparation/` (workflows, checklists, readiness reports, 6 Templates A–F), & `archive/`
 - `03_Data_Requirements/` — Batch 3 deliverables `06`, `07`, `Batch3_QA_Report.md`, `Batch3_Independent_Audit_Report.md`, `Batch3_Correction_Report.md`
 - `docs/` & `source_docs/` — Stage 1/2 registers, opportunity matrix, data inventory/readiness reports, & recovered `6/6` Research Pack
-- `scripts/qa/` — `validate_batch3_remediation.py` (`91/91` Batch 3 QA) & `validate_pm_consistency.py` *(Slice 1/DEC-022)*; `scripts/ingestion/` *(Slice 3 Gatekeeper — In Progress)*
+- `scripts/qa/` — `validate_batch3_remediation.py` (`91/91` Batch 3 QA) & `validate_pm_consistency.py` *(Slice 1/DEC-022/DEC-023)*; `scripts/ingestion/` *(Slice 3 Gatekeeper — Closed `6709d34`)*
 - `AureoleBI_Project_Handover/` — Track 2 isolated synthetic sandbox (`DEC-016` / `DEC-017` quarantined)
