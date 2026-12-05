@@ -1,0 +1,17 @@
+{
+  "batch_id": "BATCH_20261205_106",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM06",
+  "file_format": "XLSX",
+  "file_relpath": "02_Valid_Datasets/PM06_BATCH_20261205_106_dec46fda.xlsx",
+  "file_size_bytes": 25299,
+  "mc06_release_ref": "SYNTH-DRYRUN-MC06-000",
+  "notes": "180 valid service tickets XLSX",
+  "original_filename": "PM06_BATCH_20261205_106_dec46fda.xlsx",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_106/PM06_BATCH_20261205_106_dec46fda.xlsx",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "dec46fda86251e7a12b7a5e409b9d6880e25ab36218e3d2395521bb0a013a9fe",
+  "source_system_tag": "SYNTH_SVC_DESK_SIM",
+  "target_entity_code": "APE",
+  "workstream_classification": "WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN"
+}

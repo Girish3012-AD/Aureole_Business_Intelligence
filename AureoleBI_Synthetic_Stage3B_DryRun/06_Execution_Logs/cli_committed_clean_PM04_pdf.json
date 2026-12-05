@@ -1,0 +1,52 @@
+{
+  "command": "gatekeep",
+  "gate_version": "slice3-1.1",
+  "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+  "outcome": "PASS_ZERO_PII",
+  "receipt": {
+    "accepted": true,
+    "actual_sha256": "d3fd98a6060b2758bc8f495aea4225452e08beef1b7b76cda905cc7c8a307a30",
+    "batch_id": "BATCH_20261205_002",
+    "data_classification": "SYNTHETIC_FIXTURE",
+    "dataset_id": "PM04",
+    "errors": [],
+    "file_format": "PDF",
+    "file_size_bytes": 776,
+    "mc06_release_ref": "SYNTH-MC06-002",
+    "original_filename": "PM04_BATCH_20261205_002_d3fd98a6.pdf",
+    "raw_storage_relpath": "data/raw/BATCH_20261205_002/PM04_BATCH_20261205_002_d3fd98a6.pdf",
+    "received_date": "2026-12-05",
+    "resolved_path": "D:\\AureoleBI\\scripts\\ingestion\\fixtures\\clean\\PM04_BATCH_20261205_002_d3fd98a6.pdf",
+    "scr_override_ref": null,
+    "source_system_tag": "SYNTH_POLICY_PDF",
+    "status": "RECEIPT_VERIFIED"
+  },
+  "receipt_register_row": {
+    "Anonymisation Verified (CP-02)?": "YES",
+    "Authorised By (MC-06)": "SYNTH-MC06-002",
+    "Batch ID": "BATCH_20261205_002",
+    "Column Count": 1,
+    "Dataset ID (PMxx / DS-APE-xx)": "PM04 / DS-APE-03 (Doc)",
+    "Entity": "APE",
+    "Format": "PDF",
+    "Ingestion Status": "PASS_ZERO_PII",
+    "Notes": "Classification=SYNTHETIC_FIXTURE",
+    "Received Date": "2026-12-05",
+    "Received Filename": "PM04_BATCH_20261205_002_d3fd98a6.pdf",
+    "Row Count": 3,
+    "SHA-256 Checksum": "d3fd98a6060b2758bc8f495aea4225452e08beef1b7b76cda905cc7c8a307a30",
+    "Source System (MC-03)": "SYNTH_POLICY_PDF",
+    "Storage Location (Restricted)": "data/raw/BATCH_20261205_002/PM04_BATCH_20261205_002_d3fd98a6.pdf"
+  },
+  "scan": {
+    "column_count": 1,
+    "dataset_id": "PM04",
+    "file_format": "PDF",
+    "flagged_row_count": 0,
+    "row_count": 3,
+    "sql_quarantine_payload": null,
+    "status": "PASS_ZERO_PII",
+    "total_violation_hits": 0,
+    "violations": []
+  }
+}

@@ -1,0 +1,20 @@
+﻿=== BEFORE_LAUNCH_CONTAINERS ===
+NAMES               IMAGE                  STATUS                           PORTS
+graphguard-ai       graphguard-ai:latest   Up 1 second (health: starting)   0.0.0.0:3000->80/tcp, [::]:3000->80/tcp
+mock-api-1          mock-api               Exited (255) 3 months ago        0.0.0.0:8000->8000/tcp
+interviewos-mysql   mysql:8.0              Exited (0) 3 weeks ago           
+aios-db             postgres:16-alpine     Created                          
+9cbb1da77b7ba5a6b774f8c8ac4c1f555e3ca6cd1de15f330cec02f97ce06017
+=== DURING_RUN_CONTAINER ===
+NAMES                     IMAGE                STATUS         PORTS
+aureole_ape_pg16_dryrun   postgres:16-alpine   Up 2 seconds   127.0.0.1:55432->5432/tcp
+=== TEARDOWN ===
+aureole_ape_pg16_dryrun
+=== AFTER_CLEANUP_DRYRUN_FILTER ===
+NONE (aureole_ape_pg16_dryrun removed cleanly)
+=== AFTER_CLEANUP_ALL_CONTAINERS ===
+NAMES               IMAGE                  STATUS
+graphguard-ai       graphguard-ai:latest   Up 14 seconds (healthy)
+mock-api-1          mock-api               Exited (255) 3 months ago
+interviewos-mysql   mysql:8.0              Exited (0) 3 weeks ago
+aios-db             postgres:16-alpine     Created

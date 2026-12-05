@@ -1,0 +1,16 @@
+{
+  "classification": "WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN",
+  "valid_row_targets": {
+    "customer_reference": 40,
+    "warranty_reference": 18,
+    "equipment_master": 120,
+    "equipment_null_install_date": 20,
+    "amc_contracts": 64,
+    "amc_active_overlap_units": 2,
+    "service_tickets": 180,
+    "service_ticket_child_rows": 10,
+    "service_ticket_open_rows": 12,
+    "pm04_documentary_files": 18
+  },
+  "defect_count": 41
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_201",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_01.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_01.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_201_6b0fcd65.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_201_SYNTHETIC_manifest.json",
+    "sha256": "6b0fcd65b00d066eb1acd99a0b64674025e0099599194942981be3445a6c534a",
+    "size_bytes": 678
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_202",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_02.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_02.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_202_3367d607.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_202_SYNTHETIC_manifest.json",
+    "sha256": "3367d60740823d17189973d99dbe29d276ad7b506a9cf58f18f3e82d5e15df8f",
+    "size_bytes": 686
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_203",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_03.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_03.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_203_3212115a.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_203_SYNTHETIC_manifest.json",
+    "sha256": "3212115a8f81df5709d3f640c650ce779b5a4b309821488ec60e86189751d83d",
+    "size_bytes": 687
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_204",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_04.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_04.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_204_98c69d44.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_204_SYNTHETIC_manifest.json",
+    "sha256": "98c69d442cdd8c9465650ff51ba393b6f26538b43af57f1054dd438fe3c47e37",
+    "size_bytes": 676
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_205",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_05.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_05.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_205_d7427957.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_205_SYNTHETIC_manifest.json",
+    "sha256": "d7427957643dab1ca7cd19ba01419ea1adddc7d17c2d3774d26efde3c8f224bf",
+    "size_bytes": 680
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_206",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_06.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_06.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_206_109cbdd6.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_206_SYNTHETIC_manifest.json",
+    "sha256": "109cbdd61754df991b5f3191be045d160d9e106494d060455d7da4fc54dc4bd8",
+    "size_bytes": 674
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_207",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_07.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_07.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_207_0cab3fb8.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_207_SYNTHETIC_manifest.json",
+    "sha256": "0cab3fb85008e2a54a57a046fd725b12b2da348999de6ded116f5e60501095b3",
+    "size_bytes": 678
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_208",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_08.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_08.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_208_6e54514c.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_208_SYNTHETIC_manifest.json",
+    "sha256": "6e54514ce1d29bd42b1f0ed8daf0e380caceb6ac9f13a4a4c38be89115bb8eac",
+    "size_bytes": 686
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_209",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_09.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_09.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_209_9cc89d0d.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_209_SYNTHETIC_manifest.json",
+    "sha256": "9cc89d0db71f97e1ddaa38cd77df1e2030bd11eff4c3b7b6f461630e193c9f0a",
+    "size_bytes": 687
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_210",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_10.txt",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_10.txt",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_210_4126e979.txt",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_210_SYNTHETIC_manifest.json",
+    "sha256": "4126e979d1fe86738454ce71690e3ab56588ce5d9ec08427cc434c7d69dca753",
+    "size_bytes": 676
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_211",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_11.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_11.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_211_c8247c52.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_211_SYNTHETIC_manifest.json",
+    "sha256": "c8247c52b3bd780deecf5baeb967a3af05c31d0a0d40aaa15161132065c23b39",
+    "size_bytes": 816
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_212",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_12.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_12.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_212_87fd3392.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_212_SYNTHETIC_manifest.json",
+    "sha256": "87fd33926ec58d702fed400c22bfb294cdc730cfc2e9f208b207a6ab4452032c",
+    "size_bytes": 817
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_213",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_13.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_13.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_213_038d12e2.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_213_SYNTHETIC_manifest.json",
+    "sha256": "038d12e25e903ea6bf2804679d0435f33ce31642d68e5e6bcc40ff98fece0202",
+    "size_bytes": 825
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_214",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_14.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_14.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_214_ff517bda.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_214_SYNTHETIC_manifest.json",
+    "sha256": "ff517bdad7647e59c15090726611ec22e26de73042ff6d308ef896979f316b29",
+    "size_bytes": 827
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_215",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_15.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_15.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_215_4d52aa5c.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_215_SYNTHETIC_manifest.json",
+    "sha256": "4d52aa5cbe755bb04ed0cc91b3a85c940226680ef5edde077fe79a0c3e029bb5",
+    "size_bytes": 825
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_216",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_16.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_16.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_216_dd40c137.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_216_SYNTHETIC_manifest.json",
+    "sha256": "dd40c137f80e4bfa0d4af0f88dd6e791dde960a9425c24dc9cd9881049e300e6",
+    "size_bytes": 820
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_217",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_17.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_17.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_217_9e74b217.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_217_SYNTHETIC_manifest.json",
+    "sha256": "9e74b217c081fffa4f1afcb8f04c1946e0efdd3b2b3132fd200ac93fb8c8c99a",
+    "size_bytes": 816
+  },
+  {
+    "dataset_id": "PM04",
+    "batch_id": "BATCH_20261205_218",
+    "source_file": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_18.pdf",
+    "valid_file": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_18.pdf",
+    "canonical_file": "02_Valid_Datasets/PM04_BATCH_20261205_218_ca2e7b57.pdf",
+    "manifest_file": "02_Valid_Datasets/PM04_BATCH_20261205_218_SYNTHETIC_manifest.json",
+    "sha256": "ca2e7b57e37618b2e304041d9a9e54b82a1c1fe4f48465ff72c80d64486cf90b",
+    "size_bytes": 817
+  },
+  {
+    "dataset_id": "PM01",
+    "batch_id": "BATCH_20261205_101",
+    "source_file": "01_Source_Files/PM01/PM01_SYNTHETIC_VALID.csv",
+    "valid_file": "02_Valid_Datasets/PM01_SYNTHETIC_VALID.csv",
+    "canonical_file": "02_Valid_Datasets/PM01_BATCH_20261205_101_14aa599c.csv",
+    "manifest_file": "02_Valid_Datasets/PM01_BATCH_20261205_101_SYNTHETIC_manifest.json",
+    "sha256": "14aa599cb2103dcaa20a447c651ac4e7233c5100d08e117eb1eaa39b8e69461f",
+    "size_bytes": 22740
+  },
+  {
+    "dataset_id": "PM01",
+    "batch_id": "BATCH_20261205_102",
+    "source_file": "01_Source_Files/PM01/PM01_SYNTHETIC_VALID.xlsx",
+    "valid_file": "02_Valid_Datasets/PM01_SYNTHETIC_VALID.xlsx",
+    "canonical_file": "02_Valid_Datasets/PM01_BATCH_20261205_102_ff282097.xlsx",
+    "manifest_file": "02_Valid_Datasets/PM01_BATCH_20261205_102_SYNTHETIC_manifest.json",
+    "sha256": "ff28209753b9752245d6296fa97f288f5ca2fa63581d906f7709ce645623d20b",
+    "size_bytes": 16323
+  },
+  {
+    "dataset_id": "PM05",
+    "batch_id": "BATCH_20261205_103",
+    "source_file": "01_Source_Files/PM05/PM05_SYNTHETIC_VALID.csv",
+    "valid_file": "02_Valid_Datasets/PM05_SYNTHETIC_VALID.csv",
+    "canonical_file": "02_Valid_Datasets/PM05_BATCH_20261205_103_b3076523.csv",
+    "manifest_file": "02_Valid_Datasets/PM05_BATCH_20261205_103_SYNTHETIC_manifest.json",
+    "sha256": "b30765230556e709e5d69c363e21879f020d344b7ce06f8610c2a400e626875c",
+    "size_bytes": 6274
+  },
+  {
+    "dataset_id": "PM05",
+    "batch_id": "BATCH_20261205_104",
+    "source_file": "01_Source_Files/PM05/PM05_SYNTHETIC_VALID.xlsx",
+    "valid_file": "02_Valid_Datasets/PM05_SYNTHETIC_VALID.xlsx",
+    "canonical_file": "02_Valid_Datasets/PM05_BATCH_20261205_104_3dcabf7a.xlsx",
+    "manifest_file": "02_Valid_Datasets/PM05_BATCH_20261205_104_SYNTHETIC_manifest.json",
+    "sha256": "3dcabf7a24ce330ce827a5d395e2f05d87101322ab3023947dbcb2bca018a544",
+    "size_bytes": 8589
+  },
+  {
+    "dataset_id": "PM06",
+    "batch_id": "BATCH_20261205_105",
+    "source_file": "01_Source_Files/PM06/PM06_SYNTHETIC_VALID.csv",
+    "valid_file": "02_Valid_Datasets/PM06_SYNTHETIC_VALID.csv",
+    "canonical_file": "02_Valid_Datasets/PM06_BATCH_20261205_105_b3e633fe.csv",
+    "manifest_file": "02_Valid_Datasets/PM06_BATCH_20261205_105_SYNTHETIC_manifest.json",
+    "sha256": "b3e633fe5fa9e3b198bb9d558b76f183edaebb15f69496110688096dc62cea53",
+    "size_bytes": 60083
+  },
+  {
+    "dataset_id": "PM06",
+    "batch_id": "BATCH_20261205_106",
+    "source_file": "01_Source_Files/PM06/PM06_SYNTHETIC_VALID.xlsx",
+    "valid_file": "02_Valid_Datasets/PM06_SYNTHETIC_VALID.xlsx",
+    "canonical_file": "02_Valid_Datasets/PM06_BATCH_20261205_106_dec46fda.xlsx",
+    "manifest_file": "02_Valid_Datasets/PM06_BATCH_20261205_106_SYNTHETIC_manifest.json",
+    "sha256": "dec46fda86251e7a12b7a5e409b9d6880e25ab36218e3d2395521bb0a013a9fe",
+    "size_bytes": 25299
+  }
+]

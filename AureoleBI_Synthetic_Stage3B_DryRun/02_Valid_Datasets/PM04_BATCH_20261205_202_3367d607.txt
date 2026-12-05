@@ -1,0 +1,9 @@
+SYNTHETIC TEST DOCUMENT - NOT AN ACTUAL APE RECORD
+Classification: WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN
+Policy Identifier: WPOL_SYN_02 | Target Entity: APE
+Covered Equipment Model: Vertical Autoclave
+Standard Warranty Duration: 12 months from dispatch/commissioning gate (pending MC-02/BA-03)
+Coverage Terms: parts_covered=True, labour_covered=True, travel_covered=False, consumables_excluded=True
+Effective Window: 2025-02-01 to OPEN_ENDED | Active=True
+Exclusions Clause: Consumable seals and safety valves subject to normal wear. Applies strictly to Ape/APE service operations; no field PII stored.
+Approval Status: SYNTHETIC MOCK DOCUMENT ONLY - ZERO COMPANY SIGNATURE OR SEAL

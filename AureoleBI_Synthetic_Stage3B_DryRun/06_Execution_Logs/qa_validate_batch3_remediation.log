@@ -1,0 +1,93 @@
+[PASS] File exists: 03_Data_Requirements\06_Enterprise_Data_Source_Inventory.xlsx
+[PASS] File exists: 03_Data_Requirements\07_Field_Level_Data_Requirements.xlsx
+[PASS] File exists: 02_Business_Problems_and_Requirements\05_Comprehensive_Business_Requirements_Catalogue.xlsx
+[PASS] File exists: 03_Database_Architecture\SQL\Database_Schema.sql
+[PASS] File exists: 03_Database_Architecture\Data_Dictionary\Data_Dictionary.xlsx
+[PASS] File exists: 03_Data_Requirements\Batch3_Independent_Audit_Report.md
+[PASS] Immutable baseline unchanged: 01_Company_Research_and_Evidence_Report.md: sha256=b006f1595ac5147a...
+[PASS] Immutable baseline unchanged: 16_Executive_Requirements_Summary.md: sha256=6612fef7976b46d0...
+[PASS] Immutable baseline unchanged: 04_Business_Problem_and_Opportunity_Register.xlsx: sha256=88ac864be1a21e4c...
+[PASS] Immutable baseline unchanged: 05_Comprehensive_Business_Requirements_Catalogue.xlsx: sha256=da2bf298a7fa136a...
+[PASS] Immutable baseline unchanged: Database_Schema.sql: sha256=75f157612e691ed7...
+[PASS] Immutable baseline unchanged: Data_Dictionary.xlsx: sha256=c0f4f1350672560a...
+[PASS] Immutable baseline unchanged: Database_ERD.mmd: sha256=8bd4fb8ef445ad0f...
+[PASS] Immutable baseline unchanged: Batch3_Independent_Audit_Report.md: sha256=d882d44088176106...
+[PASS] SQL DDL base table count: tables=14
+[PASS] SQL DDL base column count: cols=130
+[PASS] SQL DDL view count: views=['v_equipment_amc_status', 'v_ticket_cost_summary']
+[PASS] SQL DDL PK count: pks=14
+[PASS] SQL DDL FK count: fks=16
+[PASS] SQL DDL UNIQUE count: unique=['uq_ticket_visit_engineer']
+[PASS] SQL DDL CHECK count: checks=38
+[PASS] SQL DDL trigger count: triggers=4
+[PASS] Data_Dictionary Column_Dictionary parity: rows=130
+[PASS] Batch 2 requirement count: reqs=52
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx sheets: actual=['Inventory_Summary', 'Source_Inventory', 'Source_to_Requirement_Mapping', 'Source_Availability_Readiness', 'Extraction_Integration_Reqs', 'Data_Ownership_Responsibility', 'Source_Quality_Assessment', 'Dependencies_and_Constraints', 'Open_Questions_Validation']
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx formula presence: formulas=1036
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx cached formula values: uncached=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx zero formula errors: errors=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx zero grouped cols: grouped=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx explicit col widths: missing=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx no 13.0 fallback widths: fallback13=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx no hidden rows/cols: hidR=[], hidC=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx all text cells wrap_text=True: unwrapped=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx zero clipped rows: clips=[]
+[PASS] 06_Enterprise_Data_Source_Inventory.xlsx valid DataValidation lists: dv_errors=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx sheets: actual=['Field_Catalogue_Summary', 'Field_Requirements', 'Source_to_Target_Mapping', 'Data_Dictionary_Alignment', 'Data_Validation_Rules', 'Data_Quality_Dimensions', 'Transformation_Requirements', 'Sensitive_Data_Classification', 'Requirement_Traceability', 'Proposed_Schema_Extensions', 'Open_Questions']
+[PASS] 07_Field_Level_Data_Requirements.xlsx formula presence: formulas=1509
+[PASS] 07_Field_Level_Data_Requirements.xlsx cached formula values: uncached=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx zero formula errors: errors=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx zero grouped cols: grouped=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx explicit col widths: missing=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx no 13.0 fallback widths: fallback13=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx no hidden rows/cols: hidR=[], hidC=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx all text cells wrap_text=True: unwrapped=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx zero clipped rows: clips=[]
+[PASS] 07_Field_Level_Data_Requirements.xlsx valid DataValidation lists: dv_errors=[]
+[PASS] 06 Source_Inventory 30 sequential sources: count=30
+[PASS] 06 Source_Inventory SRC-04 (PM04) documentary checklist & 0-docs status accurate
+[PASS] 06 Source_Inventory SRC-11/12 (PM11/PM12) Tier 2 optional status accurate
+[PASS] 06 Source_Inventory SRC-28/29/30 non-pilot/public/benchmark isolation accurate
+[PASS] 06 SMAP strict ID preservation (128 original kept verbatim + 67 appended SMAP-131..197, SMAP-123/125 retired): total=195, first=['SMAP-001', 'SMAP-002', 'SMAP-003'], gap_check=True, last=['SMAP-195', 'SMAP-196', 'SMAP-197']
+[PASS] 06 SMAP zero duplicate (SRC, REQ) pairs: unique=195
+[PASS] 06 SMAP unsupported SRC-28 mappings removed
+[PASS] 06 SMAP covers 52/52 Batch 2 REQs: covered=52
+[PASS] 06 SMAP covers 30/30 sources: covered=30
+[PASS] 06 SMAP relationship evidence classes & rationales populated: counts={'Actual (E1/E2)': 51, 'Simulated (E4)': 71, 'Inferred (E3)': 45, 'Unknown (E5)': 28}
+[PASS] 06 Source_Inventory Col P synced to SMAP: mismatches=[]
+[PASS] 06 Inventory_Summary counts reconcile to 195 SMAP rows: B9=195, B45=195
+[PASS] 06 Ownership R19 matches SRC-14
+[PASS] 06 Ownership R19 (SRC-14) free of PARTIAL/READY/ACTIVE status
+[PASS] 06 Ownership R20 matches SRC-15
+[PASS] 06 Ownership R20 (SRC-15) free of PARTIAL/READY/ACTIVE status
+[PASS] 06 Ownership R22 matches SRC-17
+[PASS] 06 Ownership R22 (SRC-17) free of PARTIAL/READY/ACTIVE status
+[PASS] 06 Ownership R19 (SRC-14) clarifies 21 CFR Part 11 NDA scoping caveat without asserting certification
+[PASS] 06 Open_Questions_Validation F16 OQ-11 classified E5: actual='E5'
+[PASS] 07 Field_Requirements 174 sequential fields
+[PASS] 07 Field_Requirements valid E1-E5 tags: bad=[]
+[PASS] 07 Field_Requirements valid impl statuses: counts={'EXISTING_DDL_V2_PROPOSED': 130, 'EXISTING_VIEW_V2_PROPOSED': 15, 'PROPOSED_SCHEMA_EXTENSION': 14, 'DEFERRED': 9, 'UNKNOWN_REQUIRES_CONFIRMATION': 6}
+[PASS] 07 Field_Requirements 130 DDL columns 3-way parity with Data_Dictionary & SQL: diff_dd=set(), diff_sql=set()
+[PASS] 07 Field_Requirements covers all 44 data-bearing Batch 2 REQs (with 8 non-field governance/NFR REQs tracked in 07!RT with COUNTIF=0): covered=44, diff=set()
+[PASS] 07 Field_Requirements (SRC, REQ) pairs 100% backed by 06 SMAP: orphans=set()
+[PASS] 07 Requirement_Traceability Col F 52/52 formulas: static=[]
+[PASS] 07 Requirement_Traceability Col I zero range shorthands: shorthand=[]
+[PASS] 07 Requirement_Traceability Col I zero drift vs 06 SMAP: drift=[]
+[PASS] 07 Source_to_Target_Mapping relationship evidence complete (174 rows): counts={'Unknown (E5)': 104, 'Actual (E1/E2)': 35, 'Inferred (E3)': 34, 'Simulated (E4)': 1}
+[PASS] 07 Field_Catalogue_Summary Sec 6 reconciles to 174 rows: B59=174
+[PASS] 07 Field_Catalogue_Summary!A49 typo fixed: actual='Total Fields Covered in DQ Dimensions Sum'
+[PASS] 07 Data_Validation_Rules 48 unique rule IDs: count=48
+[PASS] 07 Data_Validation_Rules uses strictly all 9 pure categories: counts={'Primary-key constraint': 7, 'SQL CHECK constraint': 24, 'Business-level validation rule': 2, 'Foreign-key constraint': 8, 'Derived or analytical validation rule': 2, 'Unique constraint': 1, 'NOT NULL constraint': 1, 'Trigger-enforced rule': 1, 'Proposed staging validation rule': 2}
+[PASS] 07 Field_Catalogue_Summary!B48 matches Data_Validation_Rules count: B48=48
+[PASS] All 38 SQL CHECK constraints covered inside 'SQL CHECK constraint' rows: missing=[]
+[PASS] SQL CHECK constraint rows do not mix PK/FK declarations: mixed=[]
+[PASS] All 14 base tables covered under 'Primary-key constraint': missing=[]
+[PASS] All Foreign-key targets covered under 'Foreign-key constraint': missing=[]
+[PASS] SQL UNIQUE constraint covered under 'Unique constraint'
+[PASS] NOT NULL + GENERATED STORED + DEC-009 documented under 'NOT NULL constraint'
+[PASS] All 4 BEFORE UPDATE triggers covered under 'Trigger-enforced rule': missing=[]
+[PASS] Proposed staging validation rules clearly tagged non-DDL
+[PASS] Both PostgreSQL analytical views covered under 'Derived or analytical validation rule'
+[PASS] No legacy mixed DVR category labels remain
+
+SUMMARY: passed=91, failed=0

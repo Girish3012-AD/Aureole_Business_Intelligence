@@ -1,0 +1,887 @@
+[
+  {
+    "relative_path": "01_Source_Files/PM01/PM01_SYNTHETIC_VALID.csv",
+    "size_bytes": 22740,
+    "sha256": "14aa599cb2103dcaa20a447c651ac4e7233c5100d08e117eb1eaa39b8e69461f"
+  },
+  {
+    "relative_path": "01_Source_Files/PM01/PM01_SYNTHETIC_VALID.xlsx",
+    "size_bytes": 16323,
+    "sha256": "ff28209753b9752245d6296fa97f288f5ca2fa63581d906f7709ce645623d20b"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_01.txt",
+    "size_bytes": 678,
+    "sha256": "6b0fcd65b00d066eb1acd99a0b64674025e0099599194942981be3445a6c534a"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_02.txt",
+    "size_bytes": 686,
+    "sha256": "3367d60740823d17189973d99dbe29d276ad7b506a9cf58f18f3e82d5e15df8f"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_03.txt",
+    "size_bytes": 687,
+    "sha256": "3212115a8f81df5709d3f640c650ce779b5a4b309821488ec60e86189751d83d"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_04.txt",
+    "size_bytes": 676,
+    "sha256": "98c69d442cdd8c9465650ff51ba393b6f26538b43af57f1054dd438fe3c47e37"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_05.txt",
+    "size_bytes": 680,
+    "sha256": "d7427957643dab1ca7cd19ba01419ea1adddc7d17c2d3774d26efde3c8f224bf"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_06.txt",
+    "size_bytes": 674,
+    "sha256": "109cbdd61754df991b5f3191be045d160d9e106494d060455d7da4fc54dc4bd8"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_07.txt",
+    "size_bytes": 678,
+    "sha256": "0cab3fb85008e2a54a57a046fd725b12b2da348999de6ded116f5e60501095b3"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_08.txt",
+    "size_bytes": 686,
+    "sha256": "6e54514ce1d29bd42b1f0ed8daf0e380caceb6ac9f13a4a4c38be89115bb8eac"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_09.txt",
+    "size_bytes": 687,
+    "sha256": "9cc89d0db71f97e1ddaa38cd77df1e2030bd11eff4c3b7b6f461630e193c9f0a"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_10.txt",
+    "size_bytes": 676,
+    "sha256": "4126e979d1fe86738454ce71690e3ab56588ce5d9ec08427cc434c7d69dca753"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_11.pdf",
+    "size_bytes": 816,
+    "sha256": "c8247c52b3bd780deecf5baeb967a3af05c31d0a0d40aaa15161132065c23b39"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_12.pdf",
+    "size_bytes": 817,
+    "sha256": "87fd33926ec58d702fed400c22bfb294cdc730cfc2e9f208b207a6ab4452032c"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_13.pdf",
+    "size_bytes": 825,
+    "sha256": "038d12e25e903ea6bf2804679d0435f33ce31642d68e5e6bcc40ff98fece0202"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_14.pdf",
+    "size_bytes": 827,
+    "sha256": "ff517bdad7647e59c15090726611ec22e26de73042ff6d308ef896979f316b29"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_15.pdf",
+    "size_bytes": 825,
+    "sha256": "4d52aa5cbe755bb04ed0cc91b3a85c940226680ef5edde077fe79a0c3e029bb5"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_16.pdf",
+    "size_bytes": 820,
+    "sha256": "dd40c137f80e4bfa0d4af0f88dd6e791dde960a9425c24dc9cd9881049e300e6"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_17.pdf",
+    "size_bytes": 816,
+    "sha256": "9e74b217c081fffa4f1afcb8f04c1946e0efdd3b2b3132fd200ac93fb8c8c99a"
+  },
+  {
+    "relative_path": "01_Source_Files/PM04/PM04_SYNTHETIC_WARRANTY_18.pdf",
+    "size_bytes": 817,
+    "sha256": "ca2e7b57e37618b2e304041d9a9e54b82a1c1fe4f48465ff72c80d64486cf90b"
+  },
+  {
+    "relative_path": "01_Source_Files/PM05/PM05_SYNTHETIC_VALID.csv",
+    "size_bytes": 6274,
+    "sha256": "b30765230556e709e5d69c363e21879f020d344b7ce06f8610c2a400e626875c"
+  },
+  {
+    "relative_path": "01_Source_Files/PM05/PM05_SYNTHETIC_VALID.xlsx",
+    "size_bytes": 8589,
+    "sha256": "3dcabf7a24ce330ce827a5d395e2f05d87101322ab3023947dbcb2bca018a544"
+  },
+  {
+    "relative_path": "01_Source_Files/PM06/PM06_SYNTHETIC_VALID.csv",
+    "size_bytes": 60083,
+    "sha256": "b3e633fe5fa9e3b198bb9d558b76f183edaebb15f69496110688096dc62cea53"
+  },
+  {
+    "relative_path": "01_Source_Files/PM06/PM06_SYNTHETIC_VALID.xlsx",
+    "size_bytes": 25299,
+    "sha256": "dec46fda86251e7a12b7a5e409b9d6880e25ab36218e3d2395521bb0a013a9fe"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM01_BATCH_20261205_101_14aa599c.csv",
+    "size_bytes": 22740,
+    "sha256": "14aa599cb2103dcaa20a447c651ac4e7233c5100d08e117eb1eaa39b8e69461f"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM01_BATCH_20261205_101_SYNTHETIC_manifest.json",
+    "size_bytes": 813,
+    "sha256": "5fe49ad7b172fec4b696c207f8cf37ff97869f98db70464be074d6e2a0741c2b"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM01_BATCH_20261205_102_ff282097.xlsx",
+    "size_bytes": 16323,
+    "sha256": "ff28209753b9752245d6296fa97f288f5ca2fa63581d906f7709ce645623d20b"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM01_BATCH_20261205_102_SYNTHETIC_manifest.json",
+    "size_bytes": 788,
+    "sha256": "c186be10e33476162218ad79b6c990c1e79b92c29f95161f1fa78eadb7f66674"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM01_SYNTHETIC_VALID.csv",
+    "size_bytes": 22740,
+    "sha256": "14aa599cb2103dcaa20a447c651ac4e7233c5100d08e117eb1eaa39b8e69461f"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM01_SYNTHETIC_VALID.xlsx",
+    "size_bytes": 16323,
+    "sha256": "ff28209753b9752245d6296fa97f288f5ca2fa63581d906f7709ce645623d20b"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_201_6b0fcd65.txt",
+    "size_bytes": 678,
+    "sha256": "6b0fcd65b00d066eb1acd99a0b64674025e0099599194942981be3445a6c534a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_201_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "f3d70e718dd27ae302fdf0170fdb2c8d4a3cd331864f54d35d01e4b418459e8b"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_202_3367d607.txt",
+    "size_bytes": 686,
+    "sha256": "3367d60740823d17189973d99dbe29d276ad7b506a9cf58f18f3e82d5e15df8f"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_202_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "b96fe4423a49cc268868a486779610821750fd4ab7d033a55307729ac1c90e25"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_203_3212115a.txt",
+    "size_bytes": 687,
+    "sha256": "3212115a8f81df5709d3f640c650ce779b5a4b309821488ec60e86189751d83d"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_203_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "416c5f80bee2d644b735cc484ccc2f0096b2b3d11b8738a1aa5b97fd6cd4f56a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_204_98c69d44.txt",
+    "size_bytes": 676,
+    "sha256": "98c69d442cdd8c9465650ff51ba393b6f26538b43af57f1054dd438fe3c47e37"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_204_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "9e1fb70d66f4b7ac6dee289fc8296e504a7e07c3d2cd543eef93a0948549b8ba"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_205_d7427957.txt",
+    "size_bytes": 680,
+    "sha256": "d7427957643dab1ca7cd19ba01419ea1adddc7d17c2d3774d26efde3c8f224bf"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_205_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "864458f5dfb1aa570e2c59c511354035d1745a93dd03c3b47a149777f4fb80c8"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_206_109cbdd6.txt",
+    "size_bytes": 674,
+    "sha256": "109cbdd61754df991b5f3191be045d160d9e106494d060455d7da4fc54dc4bd8"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_206_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "677c0727b08c7cbbfff8d584a8a20a03b9ded1872d0a7d34c64fdf0fc9d340ef"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_207_0cab3fb8.txt",
+    "size_bytes": 678,
+    "sha256": "0cab3fb85008e2a54a57a046fd725b12b2da348999de6ded116f5e60501095b3"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_207_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "50131f57856b06debbc451097c86b3e4f37592f4cb65c132240557c207b2ca2a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_208_6e54514c.txt",
+    "size_bytes": 686,
+    "sha256": "6e54514ce1d29bd42b1f0ed8daf0e380caceb6ac9f13a4a4c38be89115bb8eac"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_208_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "b45817abe61767bb0e855f73476a7e3c63760e54921e94147a45a9d0b7beba61"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_209_9cc89d0d.txt",
+    "size_bytes": 687,
+    "sha256": "9cc89d0db71f97e1ddaa38cd77df1e2030bd11eff4c3b7b6f461630e193c9f0a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_209_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "15b170dc1e969ebe95a9eea07ce9230a468aeec2e18f3ff94dfa9a7bb7854f85"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_210_4126e979.txt",
+    "size_bytes": 676,
+    "sha256": "4126e979d1fe86738454ce71690e3ab56588ce5d9ec08427cc434c7d69dca753"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_210_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "3e1c51741da6314f66bf4ba6de99f86989f6ccec584764c034ee59055d7378f2"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_211_c8247c52.pdf",
+    "size_bytes": 816,
+    "sha256": "c8247c52b3bd780deecf5baeb967a3af05c31d0a0d40aaa15161132065c23b39"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_211_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "3ec4dbf1571343875c0f0e7ca0295bdb1d87b54020ba7d0eb6fb633d9bb81099"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_212_87fd3392.pdf",
+    "size_bytes": 817,
+    "sha256": "87fd33926ec58d702fed400c22bfb294cdc730cfc2e9f208b207a6ab4452032c"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_212_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "90d236c8618289e86fed4732700ac2fa5e3635dbeaa66bef7a2c725ae77f6934"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_213_038d12e2.pdf",
+    "size_bytes": 825,
+    "sha256": "038d12e25e903ea6bf2804679d0435f33ce31642d68e5e6bcc40ff98fece0202"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_213_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "22a96918124a1f1b49f030f96e16b166e4b722f5bd76c3d83bb917434a67fab1"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_214_ff517bda.pdf",
+    "size_bytes": 827,
+    "sha256": "ff517bdad7647e59c15090726611ec22e26de73042ff6d308ef896979f316b29"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_214_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "b0176eb2cb15c4d48c7c0030be7f9f071a08172d3ad4ee39d3f0b2133515802a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_215_4d52aa5c.pdf",
+    "size_bytes": 825,
+    "sha256": "4d52aa5cbe755bb04ed0cc91b3a85c940226680ef5edde077fe79a0c3e029bb5"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_215_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "a53323051f7f6fb3e4c12b7c8fe6df1ca485559498a6b877c64a9e3cc4016ac4"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_216_dd40c137.pdf",
+    "size_bytes": 820,
+    "sha256": "dd40c137f80e4bfa0d4af0f88dd6e791dde960a9425c24dc9cd9881049e300e6"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_216_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "43975eec8150255fa9eac47550a8951771e06ee68af22f8786c4f0af2b220e37"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_217_9e74b217.pdf",
+    "size_bytes": 816,
+    "sha256": "9e74b217c081fffa4f1afcb8f04c1946e0efdd3b2b3132fd200ac93fb8c8c99a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_217_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "a5708e3419500371d63b3156b7b0a5d3f305c7998f58c623104bdbcd5368415f"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_218_ca2e7b57.pdf",
+    "size_bytes": 817,
+    "sha256": "ca2e7b57e37618b2e304041d9a9e54b82a1c1fe4f48465ff72c80d64486cf90b"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_BATCH_20261205_218_SYNTHETIC_manifest.json",
+    "size_bytes": 784,
+    "sha256": "d099ff07451f9a08e2915929582b881306109d83adad23427898cb5bf531050d"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_01.txt",
+    "size_bytes": 678,
+    "sha256": "6b0fcd65b00d066eb1acd99a0b64674025e0099599194942981be3445a6c534a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_02.txt",
+    "size_bytes": 686,
+    "sha256": "3367d60740823d17189973d99dbe29d276ad7b506a9cf58f18f3e82d5e15df8f"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_03.txt",
+    "size_bytes": 687,
+    "sha256": "3212115a8f81df5709d3f640c650ce779b5a4b309821488ec60e86189751d83d"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_04.txt",
+    "size_bytes": 676,
+    "sha256": "98c69d442cdd8c9465650ff51ba393b6f26538b43af57f1054dd438fe3c47e37"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_05.txt",
+    "size_bytes": 680,
+    "sha256": "d7427957643dab1ca7cd19ba01419ea1adddc7d17c2d3774d26efde3c8f224bf"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_06.txt",
+    "size_bytes": 674,
+    "sha256": "109cbdd61754df991b5f3191be045d160d9e106494d060455d7da4fc54dc4bd8"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_07.txt",
+    "size_bytes": 678,
+    "sha256": "0cab3fb85008e2a54a57a046fd725b12b2da348999de6ded116f5e60501095b3"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_08.txt",
+    "size_bytes": 686,
+    "sha256": "6e54514ce1d29bd42b1f0ed8daf0e380caceb6ac9f13a4a4c38be89115bb8eac"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_09.txt",
+    "size_bytes": 687,
+    "sha256": "9cc89d0db71f97e1ddaa38cd77df1e2030bd11eff4c3b7b6f461630e193c9f0a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_10.txt",
+    "size_bytes": 676,
+    "sha256": "4126e979d1fe86738454ce71690e3ab56588ce5d9ec08427cc434c7d69dca753"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_11.pdf",
+    "size_bytes": 816,
+    "sha256": "c8247c52b3bd780deecf5baeb967a3af05c31d0a0d40aaa15161132065c23b39"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_12.pdf",
+    "size_bytes": 817,
+    "sha256": "87fd33926ec58d702fed400c22bfb294cdc730cfc2e9f208b207a6ab4452032c"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_13.pdf",
+    "size_bytes": 825,
+    "sha256": "038d12e25e903ea6bf2804679d0435f33ce31642d68e5e6bcc40ff98fece0202"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_14.pdf",
+    "size_bytes": 827,
+    "sha256": "ff517bdad7647e59c15090726611ec22e26de73042ff6d308ef896979f316b29"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_15.pdf",
+    "size_bytes": 825,
+    "sha256": "4d52aa5cbe755bb04ed0cc91b3a85c940226680ef5edde077fe79a0c3e029bb5"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_16.pdf",
+    "size_bytes": 820,
+    "sha256": "dd40c137f80e4bfa0d4af0f88dd6e791dde960a9425c24dc9cd9881049e300e6"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_17.pdf",
+    "size_bytes": 816,
+    "sha256": "9e74b217c081fffa4f1afcb8f04c1946e0efdd3b2b3132fd200ac93fb8c8c99a"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_18.pdf",
+    "size_bytes": 817,
+    "sha256": "ca2e7b57e37618b2e304041d9a9e54b82a1c1fe4f48465ff72c80d64486cf90b"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM04_SYNTHETIC_WARRANTY_EXTRACTED.csv",
+    "size_bytes": 3444,
+    "sha256": "086f5662d334772ec00cf6ea6dc78cb641c1edc2aa98aa0f0f02b2220e69221c"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM05_BATCH_20261205_103_b3076523.csv",
+    "size_bytes": 6274,
+    "sha256": "b30765230556e709e5d69c363e21879f020d344b7ce06f8610c2a400e626875c"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM05_BATCH_20261205_103_SYNTHETIC_manifest.json",
+    "size_bytes": 800,
+    "sha256": "647478cfda05aa1eafbfb5704498ee20c6e80f6f68e3b135960400300fcd190e"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM05_BATCH_20261205_104_3dcabf7a.xlsx",
+    "size_bytes": 8589,
+    "sha256": "3dcabf7a24ce330ce827a5d395e2f05d87101322ab3023947dbcb2bca018a544"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM05_BATCH_20261205_104_SYNTHETIC_manifest.json",
+    "size_bytes": 773,
+    "sha256": "d08fee81b184ebb32a458cf514ebe6e47e3f52d295e1a5db417d610879ac2762"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM05_SYNTHETIC_VALID.csv",
+    "size_bytes": 6274,
+    "sha256": "b30765230556e709e5d69c363e21879f020d344b7ce06f8610c2a400e626875c"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM05_SYNTHETIC_VALID.xlsx",
+    "size_bytes": 8589,
+    "sha256": "3dcabf7a24ce330ce827a5d395e2f05d87101322ab3023947dbcb2bca018a544"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM06_BATCH_20261205_105_b3e633fe.csv",
+    "size_bytes": 60083,
+    "sha256": "b3e633fe5fa9e3b198bb9d558b76f183edaebb15f69496110688096dc62cea53"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM06_BATCH_20261205_105_SYNTHETIC_manifest.json",
+    "size_bytes": 812,
+    "sha256": "f1f2f42ba02da21dceeda8058bd3b3df0263bae8d96f2c70ae189ceedf7d6d62"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM06_BATCH_20261205_106_dec46fda.xlsx",
+    "size_bytes": 25299,
+    "sha256": "dec46fda86251e7a12b7a5e409b9d6880e25ab36218e3d2395521bb0a013a9fe"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM06_BATCH_20261205_106_SYNTHETIC_manifest.json",
+    "size_bytes": 778,
+    "sha256": "e4564a79247366b58ece4bfd3f42d6fda8f0eb724ab5bdaa28cdd77da246f3f1"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM06_SYNTHETIC_VALID.csv",
+    "size_bytes": 60083,
+    "sha256": "b3e633fe5fa9e3b198bb9d558b76f183edaebb15f69496110688096dc62cea53"
+  },
+  {
+    "relative_path": "02_Valid_Datasets/PM06_SYNTHETIC_VALID.xlsx",
+    "size_bytes": 25299,
+    "sha256": "dec46fda86251e7a12b7a5e409b9d6880e25ab36218e3d2395521bb0a013a9fe"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF001_missing_customer_id.csv",
+    "size_bytes": 461,
+    "sha256": "b984a17ca99c8c1a36ddcc10d6eac74c1d1bca51fe478ccc2b3519cced424e8a"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF002_forbidden_pii_headers.csv",
+    "size_bytes": 536,
+    "sha256": "f04af31ff52bc0b0830d7944db7cac38fd19e9ccaec124dbc6fbdd7a0a9b998c"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF004_null_and_whitespace.csv",
+    "size_bytes": 840,
+    "sha256": "224b0667768ee4c72f3f443f5347784fe8e6583ecd2d2aa57d3f7a7c4c62c576"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF005_duplicate_pks.csv",
+    "size_bytes": 676,
+    "sha256": "3d5dd77f35f686c2282caba2b1cf8890d498647269dcbaf25f1aa6661dd394ba"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF007_orphan_warranty_fk.csv",
+    "size_bytes": 487,
+    "sha256": "783af1c4331e490dce0da77e496371e9391f3d432f07dab215d716739cb57478"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF010_bad_dates.csv",
+    "size_bytes": 1072,
+    "sha256": "b4a7a28852a6fab294518f71a3bd9b639d593e219129a794d27462f00cafbe42"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF014_bad_numerics.csv",
+    "size_bytes": 879,
+    "sha256": "12c5e5a05f331dda99c469da52b94eb83227a3e4f0a80672a973cf74eb4ab8c9"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF018_excess_length.csv",
+    "size_bytes": 722,
+    "sha256": "e08292136beb83274dc5656aacc5b27335b68bb7885dd93087abbc8e908be42b"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF019_unmapped_segment.csv",
+    "size_bytes": 502,
+    "sha256": "748edc29f4bc945aa2c4fea4a11c95b164f3b1ee99692df8a1d199249c74999a"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF020_bad_encoding.csv",
+    "size_bytes": 24,
+    "sha256": "0445f8d88df16d6560d6a31899829579144ef6e02f6caa3d28cde0bb5c36b5a7"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF020B_nul_byte.csv",
+    "size_bytes": 40,
+    "sha256": "6adf879300bd5c8fe5387f546181f759a0631bc3ef80050c7627cb8a4ba793fa"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF027_bad_cust_and_pin.csv",
+    "size_bytes": 500,
+    "sha256": "99e36d85d4256c1a9a8f7f1070ab62dbc11b5c3fe46bb6e8788bbd1c2ed517ba"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF029_non_ape_entity.csv",
+    "size_bytes": 506,
+    "sha256": "7fbf7481988d2ee7c48f4094beb2e3aba39e7bbf84a10009de02d2848e1c2e78"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM01_SYNTHETIC_DEF035_bad_manifest.json",
+    "size_bytes": 607,
+    "sha256": "7bf0bafd3ad9456600790a7aac8de338b967a1e14288351fdaa4cc6d34bed589"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM04_SYNTHETIC_DEF013_invalid_warranty_rules.csv",
+    "size_bytes": 380,
+    "sha256": "7678a26b0028c6e439cb37aa9730e9bd1f6a62fb50f81ef01d98af6c4e08952d"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM04_SYNTHETIC_DEF030_encrypted.pdf",
+    "size_bytes": 368,
+    "sha256": "6a7deb898ab669e1c19126c8d8971abe341155c18e843073618029f1caee80c9"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM04_SYNTHETIC_DEF031_lzw_filter.pdf",
+    "size_bytes": 291,
+    "sha256": "99efb1751f251affdf50d8c2af9dcaec53c0478fc93a97f0b64a8320d11488f0"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM04_SYNTHETIC_DEF032_empty.pdf",
+    "size_bytes": 142,
+    "sha256": "554f5147984d75fe7e43c6f15d08e3d52097907a122299c06613e84b3b4c8749"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM04_SYNTHETIC_DEF032B_hex_pii.pdf",
+    "size_bytes": 377,
+    "sha256": "e68251457695b14f39a274579d6a677d169ba75a244053d03fab05e01227299b"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM04_SYNTHETIC_DEF033_nul.txt",
+    "size_bytes": 25,
+    "sha256": "9dd1213da3b31fa3b56b9ac6e225de930300a14609f72fa326c50836dc4f45b4"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF003_bad_headers.csv",
+    "size_bytes": 275,
+    "sha256": "1a583474430472187c3627e822e98f2cda5e2641e9c73704a5aa8d1ac209f7a2"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF006_duplicate_amc.csv",
+    "size_bytes": 226,
+    "sha256": "1396e725a470187402270656750273d5e07ce6eef48d42a78de31421394f160a"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF008_orphan_fks.csv",
+    "size_bytes": 327,
+    "sha256": "1a1bbfe7621553d13689199bb0849f6d01c76f8639243f10a5ccbf79941e92f7"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF011_inverted_dates.csv",
+    "size_bytes": 229,
+    "sha256": "e76cc859ffdeda2723751fa2a6a1362a0caf8f8883315e7caafe73a3b14c79b9"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF015_bad_numerics.csv",
+    "size_bytes": 425,
+    "sha256": "84d4d4a2cdb1ae842da5024a52cfb399b8539952511aff784d026da4a0fa11b2"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF022_corrupt_archive.xlsx",
+    "size_bytes": 28,
+    "sha256": "b6b5377bf42a74ff7b0c27bea698b132a844b07f00464cff3ab474b11f44600a"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF023_duplicate_zip_entry.xlsx",
+    "size_bytes": 8725,
+    "sha256": "395e677293724eca04376a7e2c1f9aca53ecc90e120b98977fea4247b87a2c71"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM05_SYNTHETIC_DEF024_macro_vba.xlsx",
+    "size_bytes": 8733,
+    "sha256": "88bfc53d4af27b5cd52aebbc34efeb3f63abf64b18723b22d13ab207747ccd03"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF006B_duplicate_ticket.csv",
+    "size_bytes": 645,
+    "sha256": "23a33bea53f299de28f4e3580102e71fcf97d61123a409e9478fec9e0410475c"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF009_orphan_and_selfparent.csv",
+    "size_bytes": 1720,
+    "sha256": "57edcc89e00a6f9e4814518de6b46ef157b792f6cb82c102072b1be80f5aff47"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF012_inverted_timestamps.csv",
+    "size_bytes": 994,
+    "sha256": "c2a90d97b153ec3119670e3d67a40e69cc6d91e0e8c3dabc79ef8e64b8fa30cd"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF016_bad_numerics.csv",
+    "size_bytes": 1343,
+    "sha256": "16b174a3bd55a2095bf4bd26c2dc326f9f901f4dcd5d2c73ddaf254379f07466"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF017_extreme_downtime_warn.csv",
+    "size_bytes": 650,
+    "sha256": "2ac734ef49b47bcee24d447ee5c633f598f0e507ad4556208963a7bc90066b01"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF019B_unmapped_enums.csv",
+    "size_bytes": 660,
+    "sha256": "b41a03af919ed3d95acfbd1f7f9502b1ca70efc1505a33ff0adbe1f12c62bbca"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF021_jagged_extra_cells.csv",
+    "size_bytes": 667,
+    "sha256": "2ada9e2d71bdb06f8daa7926dc8e8aea2957b84c3e2906bb2a19e676a7ac76c8"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF025_email_mobile_pii.csv",
+    "size_bytes": 586,
+    "sha256": "028d284c74743a243c0227bde9f087657fa37c1fd1159d84cc4f7fc2d904c37e"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF026_ids_pii.csv",
+    "size_bytes": 598,
+    "sha256": "a9ad615bb04b4a0c3264cf0e4cc48e68e97c88968202350ec71a66560d046310"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM06_SYNTHETIC_DEF028_bad_engineer_id.csv",
+    "size_bytes": 651,
+    "sha256": "698bad6fb56b619bddc625727dd0c89e6027bdf078007c9f5279d81c53fb3204"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM11_SYNTHETIC_DEF034_unapproved_pm11.csv",
+    "size_bytes": 44,
+    "sha256": "970babe89b6ef63674580ffd765e8b6a45b56122e0154a890947baf9d21c3bb4"
+  },
+  {
+    "relative_path": "03_Adversarial_Datasets/PM12_SYNTHETIC_DEF034B_unapproved_pm12.csv",
+    "size_bytes": 39,
+    "sha256": "5fe1e79b5527dd09aebb9743c656da2693bcbb1d42a258b3970c90db1800d720"
+  },
+  {
+    "relative_path": "04_Defect_Register/Defect_Register.csv",
+    "size_bytes": 17958,
+    "sha256": "d3d287c5749d97d6f5aa4b0cf16adc3f3a8e7ac91aeab515bd676f4dc4006435"
+  },
+  {
+    "relative_path": "04_Defect_Register/Defect_Register.md",
+    "size_bytes": 12887,
+    "sha256": "c5e3a9027fe8783d6ca6aa367696fc2d12b96c7685bd4186e15d3de931f3d5a3"
+  },
+  {
+    "relative_path": "05_Expected_Results/Dataset_Inventory.json",
+    "size_bytes": 11974,
+    "sha256": "0519b3a5b6038302df57e230336b18f222e99c94d678d7abeed7cb9308b59c33"
+  },
+  {
+    "relative_path": "05_Expected_Results/Expected_Outcomes.json",
+    "size_bytes": 456,
+    "sha256": "016e92d3b1814b3f7e0f3dd2625fabc77593cb64c58aef701463dbc3f77a2bb6"
+  },
+  {
+    "relative_path": "05_Expected_Results/Source_to_Field_Matrix.csv",
+    "size_bytes": 7833,
+    "sha256": "2c68fdfe81103e7bbac8f0c2c93c5ceb250a89f1792f62da1cf6125b587d2a5b"
+  },
+  {
+    "relative_path": "05_Expected_Results/Source_to_Field_Matrix.md",
+    "size_bytes": 19553,
+    "sha256": "9be8e88425f14ca74005a4b0128ae5f1bd30fbed40552aaf491914fdbd0deb09"
+  },
+  {
+    "relative_path": "05_Expected_Results/Stage3B_Synthetic_Config.json",
+    "size_bytes": 1344,
+    "sha256": "3c11bc1300b7d5001411dd68203681adf68a978fd3416bff992af602b7c9287a"
+  },
+  {
+    "relative_path": "05_Expected_Results/Synthetic_Data_Dictionary.md",
+    "size_bytes": 4648,
+    "sha256": "658641b5e7e22ce85f28a1047209785afae25fb4741c7ac0d7b90e8f264350e7"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_committed_clean_PM01.json",
+    "size_bytes": 1966,
+    "sha256": "9c2cd14138af7d20624b17dd89873a22ca628a84773d7e60f9a638351e32a31c"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_committed_clean_PM04_pdf.json",
+    "size_bytes": 1968,
+    "sha256": "b121fa451b6a078072a023af799c1ee075439fa911b19446b24a72802ff235e3"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_committed_neg_PM06_pii.json",
+    "size_bytes": 2950,
+    "sha256": "fe7e2702d2e46f8283741771aa1bdcc587e484acb5b437958d3d2fdd68bd7b6e"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_committed_neg_PM11_scope.json",
+    "size_bytes": 1801,
+    "sha256": "8705c55a3d06ff43283a63b75dbb39407e6cf9e36a04949afdfac709f1cf2a95"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_receipt_clean_PM01.xlsx",
+    "size_bytes": 5309,
+    "sha256": "0153228350c46e67a47cbfc8645170302f95b964f91f76b27a8c321500aecd4e"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_receipt_clean_PM04_pdf.xlsx",
+    "size_bytes": 5317,
+    "sha256": "319a5689b17cada23af3fa4ba71f11fdf8b586356eb87cff18a1d34075a6dfb5"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_receipt_neg_PM06_pii.xlsx",
+    "size_bytes": 5310,
+    "sha256": "c28fd8bcb4adcb24d057fed619c8d40a5b6722e3765c63d9622d11a715fe4eb4"
+  },
+  {
+    "relative_path": "06_Execution_Logs/cli_receipt_neg_PM11_scope.xlsx",
+    "size_bytes": 5276,
+    "sha256": "917629671f284e1038c3010b931bb1a44116bf075040020a02fe7adbde63b730"
+  },
+  {
+    "relative_path": "06_Execution_Logs/docker_and_pg_lifecycle.log",
+    "size_bytes": 1221,
+    "sha256": "ac1d152b5158ea1cd691cccbc87b7933e626c8aea60dd28de64dfe019b65ccd3"
+  },
+  {
+    "relative_path": "06_Execution_Logs/dryrun_assertions_results.json",
+    "size_bytes": 2879,
+    "sha256": "9afcd053d66744aeb891d7e590de7e79f18c35e67e495fdabd012cc68a4f5e54"
+  },
+  {
+    "relative_path": "06_Execution_Logs/dryrun_pipeline_summary.json",
+    "size_bytes": 7987,
+    "sha256": "0ce6ef241e34cf1ad0c13df8ef2cf1b565ae2748ce3328393d97dbf30e3f4ee7"
+  },
+  {
+    "relative_path": "06_Execution_Logs/pg_init_and_stage3a_baseline.json",
+    "size_bytes": 1717,
+    "sha256": "8da34277205287481c44b8e0c553f969ec1a028bfb374f1802a7503ea0666dfb"
+  },
+  {
+    "relative_path": "06_Execution_Logs/pg_live_query_evidence.txt",
+    "size_bytes": 2258,
+    "sha256": "fc952cb9926ee2b4c579b3d8a1c0533cc2b06d7642c8ae52a7b1a232d93803ff"
+  },
+  {
+    "relative_path": "06_Execution_Logs/pg_reconciliation_results.json",
+    "size_bytes": 1024,
+    "sha256": "98ebdf23fbea820efc9432f91bb14435293c59253d1fd8056b50e3682b117f59"
+  },
+  {
+    "relative_path": "06_Execution_Logs/qa_pytest_slice3_ingestion.log",
+    "size_bytes": 1407,
+    "sha256": "509bdd782e1cce38fa1dce02c0e41347459c69e5a14575db3ef005255877a5f3"
+  },
+  {
+    "relative_path": "06_Execution_Logs/qa_validate_batch3_remediation.log",
+    "size_bytes": 8285,
+    "sha256": "9dc8181c479c515b262bb5072c7b9245e07cd44d2bda0f1348c7248428585eab"
+  },
+  {
+    "relative_path": "06_Execution_Logs/qa_validate_pm_consistency.log",
+    "size_bytes": 18825,
+    "sha256": "184a06125e1ba5a474d54fe2355ec49bc984a08dc2ea3e3f7a729fd779817ff8"
+  },
+  {
+    "relative_path": "06_Execution_Logs/qa_validate_slice4_kpi_spec.log",
+    "size_bytes": 16389,
+    "sha256": "e9adfd317ee24fe9b990404aa3d40248e70a5bef42b5063f9b8367722218b5cf"
+  },
+  {
+    "relative_path": "06_Execution_Logs/qa_validate_slice4_kpi_spec_selftest.log",
+    "size_bytes": 2776,
+    "sha256": "96d63872397bdfa81d61e27d16327ff0906ed590cb8a0e46bd34f718f0591889"
+  },
+  {
+    "relative_path": "06_Execution_Logs/repo_qa_regression_summary.json",
+    "size_bytes": 2514,
+    "sha256": "1f8b83ffbd6c71a83e4fe39c1d2e78832598c1d96b33e4de846fd4b8f31a953f"
+  },
+  {
+    "relative_path": "06_Execution_Logs/slice3_gatekeeper_results.json",
+    "size_bytes": 7099,
+    "sha256": "815a7544d296eda21ab79d8c0592e4b1180daef23d98cecffba1194a0c20b472"
+  },
+  {
+    "relative_path": "07_Reports/AureoleBI_Synthetic_Stage3B_DryRun_Execution_Summary.json",
+    "size_bytes": 14781,
+    "sha256": "f58a09a2768eb2bbfb1a9443b81df99723ab208cde7f24e64188a2cb86fbcf7d"
+  },
+  {
+    "relative_path": "07_Reports/AureoleBI_Synthetic_Stage3B_DryRun_Report.md",
+    "size_bytes": 31456,
+    "sha256": "84f18627d7a7d330678c364fdb8fa337e55e14a143ac22ce70b51f4ce6303244"
+  },
+  {
+    "relative_path": "07_Reports/Source_Discovery_Report.md",
+    "size_bytes": 5694,
+    "sha256": "cb4149519a1de9d05d605d6caa9703f769a27f8b7c85ba6fb6b35859644e0d49"
+  },
+  {
+    "relative_path": "07_Reports/Synthetic_Data_Profiling_Report.md",
+    "size_bytes": 5964,
+    "sha256": "ab49fca2a745e6fc878e610cf8123439d1cbe792a208bee4c291da9e84e9f731"
+  },
+  {
+    "relative_path": "07_Reports/Synthetic_Data_Quality_Report.md",
+    "size_bytes": 1841,
+    "sha256": "7b67b1826759cccbc7e1f57f447a8fa10e473e1199a2f7d79e460aa4b760267b"
+  },
+  {
+    "relative_path": "07_Reports/Synthetic_Data_Validation_Results.md",
+    "size_bytes": 1898,
+    "sha256": "a54c25e67dec76d3e8aee4930c25112daa3158274ce922e3254863a423981787"
+  },
+  {
+    "relative_path": "scripts/build_reports_and_manifests.py",
+    "size_bytes": 29157,
+    "sha256": "e404bb2b2b10cfe8813dbc1ce82fbd259f37f8b8c05e10d8be6ef8c5961fef42"
+  },
+  {
+    "relative_path": "scripts/generate_synthetic_dryrun.py",
+    "size_bytes": 57082,
+    "sha256": "fc28fba98cd5df61a18519a8ce1f9506b983395d4b5e62d4bec8a60024827e03"
+  },
+  {
+    "relative_path": "scripts/run_all_qa_regressions.py",
+    "size_bytes": 2190,
+    "sha256": "9a5bb4c3bd220b654d3dc5eec980bbf9f466101186718465888a99f41098e60c"
+  },
+  {
+    "relative_path": "scripts/run_dryrun_pipeline.py",
+    "size_bytes": 53087,
+    "sha256": "d7dfe96fc225f72425b8e49be4afec4f54742f9a1f562c34e5a07928a5ed6cb3"
+  },
+  {
+    "relative_path": "scripts/run_dryrun_tests.py",
+    "size_bytes": 5224,
+    "sha256": "57f0122039e19ff5a576e04142cb322cf0e4447b74fd93b11074b9c9107cca98"
+  }
+]

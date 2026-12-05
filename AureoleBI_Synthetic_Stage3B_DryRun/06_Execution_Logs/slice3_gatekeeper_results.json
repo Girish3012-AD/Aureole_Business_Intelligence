@@ -1,0 +1,210 @@
+{
+  "committed_fixtures": [
+    {
+      "label": "clean_PM01",
+      "expected_rc": 0,
+      "actual_rc": 0,
+      "status": null,
+      "pass": true
+    },
+    {
+      "label": "clean_PM04_pdf",
+      "expected_rc": 0,
+      "actual_rc": 0,
+      "status": null,
+      "pass": true
+    },
+    {
+      "label": "neg_PM06_pii",
+      "expected_rc": 2,
+      "actual_rc": 2,
+      "status": null,
+      "pass": true
+    },
+    {
+      "label": "neg_PM11_scope",
+      "expected_rc": 3,
+      "actual_rc": 3,
+      "status": null,
+      "pass": true
+    }
+  ],
+  "external_containment": {
+    "exit_code": 3,
+    "status": null,
+    "reason": "{'command': 'gatekeep', 'gate_version': 'slice3-1.1', 'governance_mode': 'SYNTHETIC_FIXTURE_ONLY', 'outcome': 'REJECTED_CONTRACT_OR_RECEIPT', 'receipt': {'accepted': False, 'status': 'REJECTED_CONTRACT_OR_RECEIPT', 'errors': ['PATH_SECURITY_REJECTED: manifest_path escapes permitted synthetic fixtures directory'], 'batch_id': None, 'dataset_id': None, 'original_filename': None, 'file_format': None, 'resolved_path': None, 'raw_storage_relpath': None, 'actual_sha256': None, 'file_size_bytes': None, 'data_classification': None, 'scr_override_ref': None, 'source_system_tag': None, 'mc06_release_ref': None, 'received_date': None}, 'scan': None, 'receipt_register_row': {'Batch ID': '', 'Dataset ID (PMxx / DS-APE-xx)': 'UNKNOWN', 'Entity': 'APE', 'Received Filename': '', 'Format': '', 'Source System (MC-03)': '', 'Authorised By (MC-06)': '', 'Received Date': '', 'Row Count': 0, 'Column Count': 0, 'Anonymisation Verified (CP-02)?': 'NO', 'SHA-256 Checksum': '', 'Storage Location (Restricted)': '', 'Ingestion Status': 'REJECTED_CONTRACT_OR_RECEIPT', 'Notes': 'Classification=UNKNOWN'}}",
+    "pass": true
+  },
+  "synthetic_scans": [
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_201_6b0fcd65.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_202_3367d607.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_203_3212115a.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_204_98c69d44.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_205_d7427957.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_206_109cbdd6.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_207_0cab3fb8.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_208_6e54514c.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_209_9cc89d0d.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_210_4126e979.txt",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_211_c8247c52.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_212_87fd3392.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_213_038d12e2.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_214_ff517bda.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_215_4d52aa5c.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_216_dd40c137.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_217_9e74b217.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM04_BATCH_20261205_218_ca2e7b57.pdf",
+      "dataset_id": "PM04",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 9
+    },
+    {
+      "file": "02_Valid_Datasets/PM01_BATCH_20261205_101_14aa599c.csv",
+      "dataset_id": "PM01",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 120
+    },
+    {
+      "file": "02_Valid_Datasets/PM01_BATCH_20261205_102_ff282097.xlsx",
+      "dataset_id": "PM01",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 120
+    },
+    {
+      "file": "02_Valid_Datasets/PM05_BATCH_20261205_103_b3076523.csv",
+      "dataset_id": "PM05",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 64
+    },
+    {
+      "file": "02_Valid_Datasets/PM05_BATCH_20261205_104_3dcabf7a.xlsx",
+      "dataset_id": "PM05",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 64
+    },
+    {
+      "file": "02_Valid_Datasets/PM06_BATCH_20261205_105_b3e633fe.csv",
+      "dataset_id": "PM06",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 180
+    },
+    {
+      "file": "02_Valid_Datasets/PM06_BATCH_20261205_106_dec46fda.xlsx",
+      "dataset_id": "PM06",
+      "manifest_contract_ok": true,
+      "pii_status": "PASS_ZERO_PII",
+      "rows_scanned": 180
+    }
+  ],
+  "valid_pass_count": 24,
+  "valid_total_count": 24
+}

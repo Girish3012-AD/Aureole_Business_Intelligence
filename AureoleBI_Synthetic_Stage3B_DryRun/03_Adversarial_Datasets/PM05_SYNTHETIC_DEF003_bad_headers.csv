@@ -1,0 +1,2 @@
+amc_contract_id,unit_id,customer_id,contract_type,start_date,end_date,annual_fee_inr,entitled_pm_visits,renewal_status,target_entity,,renewal_status,unexpected_note
+AMC_SYN_0001,EQ_SYN_0001,CUST_0001,Comprehensive,2026-08-06,2027-08-05,80820.20,4,Active,APE,val,Active,extra

@@ -1,0 +1,47 @@
+{
+  "rollback_dryrun_clean": true,
+  "table_counts": {
+    "customer_reference": 40,
+    "warranty_reference": 18,
+    "equipment_master": 120,
+    "equipment_null_install_date": 20,
+    "amc_contracts": 64,
+    "service_tickets": 180,
+    "service_ticket_child_rows": 10,
+    "service_ticket_open_rows": 12
+  },
+  "v_equipment_amc_status": {
+    "total_units": 120,
+    "overlapping_active_units": 2
+  },
+  "v_ticket_cost_summary": {
+    "csv_source_total_inr": "1567543.68",
+    "view_header_total_inr": "1567543.68",
+    "view_effective_total_inr": "1567543.68",
+    "delta_inr": "0.00"
+  },
+  "trigger_updated_at_count_on_pass2": 120,
+  "quarantine_counts_by_severity": {
+    "ERROR": 34,
+    "PII_BLOCK": 1,
+    "WARNING": 3
+  },
+  "def36_checks": [
+    [
+      "mass_balance_check",
+      true
+    ],
+    [
+      "prevent_audit_delete",
+      true
+    ],
+    [
+      "pii_block_6key_trigger",
+      true
+    ],
+    [
+      "ape_bi_reader_read_only",
+      true
+    ]
+  ]
+}

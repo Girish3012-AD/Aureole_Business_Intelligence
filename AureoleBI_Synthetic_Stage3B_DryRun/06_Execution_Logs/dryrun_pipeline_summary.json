@@ -1,0 +1,234 @@
+{
+  "classification": "WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN",
+  "timings_seconds": {
+    "slice3_sec": 0.776,
+    "pg_dryrun_sec": 3.633,
+    "total_sec": 4.415
+  },
+  "pg_baseline": {
+    "pg_version": "PostgreSQL 16.14 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+    "database": "aureole_ape_dev_dryrun",
+    "ape_service_tables": 14,
+    "staging_tables": 2,
+    "roles_created": [
+      "ape_bi_reader",
+      "ape_ddl_owner",
+      "ape_etl_writer"
+    ],
+    "slice2_rerun_notices": [
+      "WARNING:  there is already a transaction in progress",
+      "NOTICE:  IDENTICAL_RERUN: All Slice 2 roles, objects, definitions, and exact ACLs verified; 0 mutations applied."
+    ],
+    "stage3a_suite_notices": [
+      "NOTICE:  PG-T01 PASS: 14 tables, 130 cols, 16 FKs, 15 indexes, 4 triggers, 2 views",
+      "NOTICE:  PG-T03 PASS: NULL unit_id rejected (23502)",
+      "NOTICE:  PG-T04a PASS: unmasked customer_id rejected by chk_customer_id_format",
+      "NOTICE:  PG-T04b PASS: unmasked engineer_id rejected by chk_engineer_id_format",
+      "NOTICE:  PG-T04c PASS: whitespace region rejected by chk_cust_geo_nonblank",
+      "NOTICE:  PG-T05a PASS: install_date < dispatch_date rejected",
+      "NOTICE:  PG-T05b PASS: resolved_at < reported_at rejected",
+      "NOTICE:  PG-T05c PASS: negative cost rejected",
+      "NOTICE:  PG-T06a PASS: orphan unit_id rejected (23503)",
+      "NOTICE:  PG-T06b PASS: self-referencing parent_ticket_id rejected",
+      "NOTICE:  PG-T07 PASS: uq_ticket_visit_engineer rejected duplicate visit",
+      "NOTICE:  PG-T08 PASS: HDR=6500.00, CHD=6600.00, line_cost=2400.00, variances=-300.00/+600.00",
+      "NOTICE:  PG-T09 & PG-T10 PASS: All AMC status cases & date boundaries verified at 1:1 grain.",
+      "NOTICE:  PG-T11 PASS: updated_at (2026-12-05 13:07:13.273566+00) > created_at (2026-12-05 13:07:13.219359+00) after cross-transaction UPDATE."
+    ]
+  },
+  "valid_pass_1": {
+    "PM04": {
+      "source": 18,
+      "inserted": 18,
+      "updated": 0,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_291"
+    },
+    "PM01": {
+      "source": 120,
+      "inserted": 120,
+      "updated": 0,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_101"
+    },
+    "PM05": {
+      "source": 64,
+      "inserted": 64,
+      "updated": 0,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_103"
+    },
+    "PM06": {
+      "source": 180,
+      "inserted": 180,
+      "updated": 0,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_105"
+    }
+  },
+  "valid_pass_2_idempotent": {
+    "PM04": {
+      "source": 18,
+      "inserted": 0,
+      "updated": 18,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_292"
+    },
+    "PM01": {
+      "source": 120,
+      "inserted": 0,
+      "updated": 120,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_102"
+    },
+    "PM05": {
+      "source": 64,
+      "inserted": 0,
+      "updated": 64,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_104"
+    },
+    "PM06": {
+      "source": 180,
+      "inserted": 0,
+      "updated": 180,
+      "quarantined": 0,
+      "batch_id": "BATCH_20261205_106"
+    }
+  },
+  "reconciliation": {
+    "rollback_dryrun_clean": true,
+    "table_counts": {
+      "customer_reference": 40,
+      "warranty_reference": 18,
+      "equipment_master": 120,
+      "equipment_null_install_date": 20,
+      "amc_contracts": 64,
+      "service_tickets": 180,
+      "service_ticket_child_rows": 10,
+      "service_ticket_open_rows": 12
+    },
+    "v_equipment_amc_status": {
+      "total_units": 120,
+      "overlapping_active_units": 2
+    },
+    "v_ticket_cost_summary": {
+      "csv_source_total_inr": "1567543.68",
+      "view_header_total_inr": "1567543.68",
+      "view_effective_total_inr": "1567543.68",
+      "delta_inr": "0.00"
+    },
+    "trigger_updated_at_count_on_pass2": 120,
+    "quarantine_counts_by_severity": {
+      "ERROR": 34,
+      "PII_BLOCK": 1,
+      "WARNING": 3
+    },
+    "def36_checks": [
+      [
+        "mass_balance_check",
+        true
+      ],
+      [
+        "prevent_audit_delete",
+        true
+      ],
+      [
+        "pii_block_6key_trigger",
+        true
+      ],
+      [
+        "ape_bi_reader_read_only",
+        true
+      ]
+    ]
+  },
+  "defects_total": 41,
+  "defects_passed": 41,
+  "workflow_14_steps": [
+    {
+      "step": 1,
+      "name": "Intake Verification & SHA-256 Receipt Log",
+      "status": "BLOCKED (REAL) / EXECUTED (SYNTHETIC)",
+      "details": "0 real APE files; 24/24 synthetic manifests & SHA-256 verified; external CLI containment FAIL-CLOSED verified (EXIT=3)."
+    },
+    {
+      "step": 2,
+      "name": "Register Batch in staging.ingestion_batch_log",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Registered batches cleanly in staging.ingestion_batch_log as ape_etl_writer."
+    },
+    {
+      "step": 3,
+      "name": "Prerequisite Gate Check (MC-01..MC-06)",
+      "status": "BLOCKED / NOT EXECUTED",
+      "details": "Real MC-01..MC-06 remain PENDING; synthetic token SYNTH-DRYRUN-MC06-000 used strictly inside disposable sandbox."
+    },
+    {
+      "step": 4,
+      "name": "Pre-Ingestion Zero-PII & Anonymisation Scan",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Slice 3 scanner verified 24/24 clean files & blocked all PII/scope adversarial inputs."
+    },
+    {
+      "step": 5,
+      "name": "Profiling & Vocabulary Discovery",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Profiled PM01 (120 rows, 20 NULL install_date), PM04 (18 docs), PM05 (64 contracts), PM06 (180 tickets)."
+    },
+    {
+      "step": 6,
+      "name": "Populate Source-to-Target & Reference Value Mapping",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "100% column parity confirmed against DDL v2.0; unmapped enum WARNING fallback validated."
+    },
+    {
+      "step": 7,
+      "name": "PM04 Warranty Extraction Checklist Execution",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "18 mock documentary TXT/PDF files extracted cleanly to warranty_reference (18 policies)."
+    },
+    {
+      "step": 8,
+      "name": "Staging Normalization & Pre-Load DQ Validation",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Normalized TRIM(UPPER(unit_id)) & caught duplicates, nulls, bad dates, negative numerics, FK orphans, excess lengths."
+    },
+    {
+      "step": 9,
+      "name": "Topological Idempotent Dry Run (BEGIN..ROLLBACK)",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Rollback isolation verified clean (rb_cnt == 0); Pass 1 inserts & Pass 2 idempotent updates passed."
+    },
+    {
+      "step": 10,
+      "name": "Quarantine Exception Logging & Unmapped Handling",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Quarantine severity counts: {'ERROR': 34, 'PII_BLOCK': 1, 'WARNING': 3}; DELETE prevention trigger confirmed."
+    },
+    {
+      "step": 11,
+      "name": "Reconciliation & Reporting View Verification",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "v_ticket_cost_summary delta=0.00 INR; v_equipment_amc_status overlaps=2 units."
+    },
+    {
+      "step": 12,
+      "name": "Mass Balance & Commit Batch Audit",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "All COMMITTED batches satisfied source == inserted + updated + quarantined; negative imbalance rejected (23514)."
+    },
+    {
+      "step": 13,
+      "name": "Issue Profiling, DQ & PG Validation Reports",
+      "status": "EXECUTED (SYNTHETIC)",
+      "details": "Reports emitted in 07_Reports/."
+    },
+    {
+      "step": 14,
+      "name": "Business Sponsor Sign-off",
+      "status": "BLOCKED / NOT EXECUTED",
+      "details": "Stage 3B remains BLOCKED; zero real business validation or sponsor sign-off."
+    }
+  ]
+}

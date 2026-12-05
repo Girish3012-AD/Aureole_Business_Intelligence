@@ -1,0 +1,37 @@
+﻿=== LIVE PG QUERY EVIDENCE (BEFORE TEARDOWN) ===
+                                         version                                          
+------------------------------------------------------------------------------------------
+ PostgreSQL 16.14 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+(1 row)
+
+   unit_id   | derived_amc_status | current_amc_contract_id | has_overlapping_active_contracts | active_contract_count 
+-------------+--------------------+-------------------------+----------------------------------+-----------------------
+ EQ_SYN_0001 | Active             | AMC_SYN_0061            | t                                |                     2
+ EQ_SYN_0002 | Active             | AMC_SYN_0062            | t                                |                     2
+ EQ_SYN_0045 | Upcoming           | AMC_SYN_0045            | f                                |                     0
+ EQ_SYN_0055 | Expired            | AMC_SYN_0055            | f                                |                     0
+ EQ_SYN_0060 | Unavailable        |                         | f                                |                     0
+ EQ_SYN_0100 | Unavailable        |                         | f                                |                     0
+(6 rows)
+
+ source_dataset_id | batch_status | count | src | ins | upd | quar 
+-------------------+--------------+-------+-----+-----+-----+------
+ PM01              | COMMITTED    |     2 | 240 | 120 | 120 |    0
+ PM01              | DRY_RUN_PASS |     7 |  16 |   1 |   0 |   15
+ PM01              | RECEIVED     |     1 |   0 |   0 |   0 |    0
+ PM04              | COMMITTED    |     2 |  36 |  18 |  18 |    0
+ PM04              | DRY_RUN_PASS |     1 |   2 |   0 |   0 |    2
+ PM05              | COMMITTED    |     2 | 128 |  64 |  64 |    0
+ PM05              | DRY_RUN_PASS |     4 |   7 |   0 |   0 |    7
+ PM06              | ABORTED      |     1 |   0 |   0 |   0 |    0
+ PM06              | COMMITTED    |     2 | 360 | 180 | 180 |    0
+ PM06              | DRY_RUN_PASS |     6 |  12 |   2 |   0 |   10
+(10 rows)
+
+ severity  | count 
+-----------+-------
+ ERROR     |    34
+ PII_BLOCK |     1
+ WARNING   |     3
+(3 rows)
+

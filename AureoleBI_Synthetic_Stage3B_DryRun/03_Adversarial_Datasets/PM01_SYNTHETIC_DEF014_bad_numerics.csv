@@ -1,0 +1,4 @@
+unit_id,model_type,product_family,chamber_capacity_liters,control_type,customer_id,client_segment,region,state_or_country,is_key_account,active_flag,warranty_policy_id,manufacturing_year,dispatch_date,install_date,sat_date,warranty_start_date,warranty_end_date,lifecycle_status,target_entity
+EQ_SYN_BAD_014A,Horizontal Autoclave,Autoclave,-250,Unknown,CUST_0001,Pharma,West,Maharashtra,False,True,WPOL_SYN_01,2022,2022-01-23,2022-01-28,2022-01-29,2022-01-28,2023-01-23,Under_Warranty,APE
+EQ_SYN_BAD_014B,Horizontal Autoclave,Autoclave,500L,Unknown,CUST_0001,Pharma,West,Maharashtra,False,True,WPOL_SYN_01,2022,2022-01-23,2022-01-28,2022-01-29,2022-01-28,2023-01-23,Under_Warranty,APE
+EQ_SYN_BAD_014C,Horizontal Autoclave,Autoclave,250,Unknown,CUST_0001,Pharma,West,Maharashtra,False,True,WPOL_SYN_01,1980,2022-01-23,2022-01-28,2022-01-29,2022-01-28,2023-01-23,Under_Warranty,APE

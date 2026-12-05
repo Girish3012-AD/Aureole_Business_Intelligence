@@ -1,0 +1,32 @@
+{
+  "validate_pm_consistency": {
+    "exit_code": 0,
+    "passed": true,
+    "elapsed_sec": 11.29,
+    "summary": "[PASS] Protected baseline untouched: 03_Database_Architecture\\SQL\\Database_Schema.sql: sha256=75f157612e691ed7... | [PASS] Protected baseline untouched: 03_Database_Architecture\\Data_Dictionary\\Data_Dictionary.xlsx: sha256=c0f4f1350672560a... | SUMMARY: passed=178, failed=0"
+  },
+  "validate_slice4_kpi_spec": {
+    "exit_code": 0,
+    "passed": true,
+    "elapsed_sec": 1.429,
+    "summary": "[PASS] Retired mapping 'SMAP-125' cited strictly as retired/excluded: ctx='\"total_kpis\": 9, \"retired_smap_ids_excluded\": [\"SMAP-123\", \"SMAP-125\"], \"excluded_track2_paths\": [\"AureoleBI_Project_Handover/\", \"aureole_synth\"], \"' | [PASS] Markdown internal file:// links resolve cleanly: total=19, broken=[] | SUMMARY: passed=148, failed=0"
+  },
+  "validate_slice4_kpi_spec_selftest": {
+    "exit_code": 0,
+    "passed": true,
+    "elapsed_sec": 1.692,
+    "summary": "[SELF-TEST PASS] Probe10_SQL_Only_EXT07_Invented_Col: rejected as expected (1 failures; first=[FAIL] Q-KPI-04-A (REQ-KPI-04) SQL table/view/column checks pass cleanly: errors=[\"Invented/non-existent column 'sa.labour_cost_inr' -> resolved 'ape_service.service_assignments' has columns ['allowance_inr', 'assigned_at', 'assignment_id', 'created_at', 'engineer_id', 'site_arrival_at', 'site_departure_at', 'ticket_id', 'travel_cost_inr', 'travel_distance_km', 'visit_number', 'visit_outcome']\"]) | [SELF-TEST PASS] Probe11_Track2_Positive_Leak: rejected as expected (1 failures; first=[FAIL] Track 2 token 'aureole_synth' cited strictly as excluded/prohibited: ctx='BI/scripts/qa/validate_slice4_kpi_spec.py).\\n\\n- KPI source pulled directly from `aureole_synth` table `v_equipment_coverage`.\\n\\n{\"metadata\": {\"slice\": \"Batch 4 - Slice 4\", \"au') | SELF-TEST SUMMARY: passed=11, failed=0"
+  },
+  "validate_batch3_remediation": {
+    "exit_code": 0,
+    "passed": true,
+    "elapsed_sec": 1.773,
+    "summary": "[PASS] Both PostgreSQL analytical views covered under 'Derived or analytical validation rule' | [PASS] No legacy mixed DVR category labels remain | SUMMARY: passed=91, failed=0"
+  },
+  "pytest_slice3_ingestion": {
+    "exit_code": 0,
+    "passed": true,
+    "elapsed_sec": 16.24,
+    "summary": "return self._open_to_write(zinfo, force_zip64=force_zip64) | -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 62 passed, 4 warnings in 15.18s"
+  }
+}

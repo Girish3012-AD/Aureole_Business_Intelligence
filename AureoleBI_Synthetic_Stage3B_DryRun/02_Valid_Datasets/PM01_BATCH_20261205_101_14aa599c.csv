@@ -1,0 +1,121 @@
+﻿unit_id,model_type,product_family,chamber_capacity_liters,control_type,customer_id,client_segment,region,state_or_country,is_key_account,active_flag,warranty_policy_id,manufacturing_year,dispatch_date,install_date,sat_date,warranty_start_date,warranty_end_date,lifecycle_status,target_entity
+EQ_SYN_0001,Horizontal Autoclave,Autoclave,250,Unknown,CUST_0001,Pharma,West,Maharashtra,False,True,WPOL_SYN_01,2022,2022-01-23,2022-01-28,2022-01-29,2022-01-28,2023-01-23,Under_Warranty,APE
+EQ_SYN_0002,Vertical Autoclave,Autoclave,150,Microprocessor,CUST_0002,Biotech,West,Gujarat,False,True,WPOL_SYN_02,2022,2022-01-28,2022-02-18,2022-02-27,2022-02-18,2023-02-13,Active,APE
+EQ_SYN_0003,Pure Steam Generator,PSG,1200,Relay_Logic,CUST_0003,Hospital,South,Karnataka,False,True,WPOL_SYN_03,2022,2022-02-07,2022-03-01,2022-03-02,2022-03-01,2023-08-23,Under_Warranty,APE
+EQ_SYN_0004,ETO Sterilizer,ETO_Sterilizer,800,Unknown,CUST_0004,Research,South,Telangana,False,True,WPOL_SYN_04,2022,2022-02-18,2022-03-05,2022-03-09,2022-03-05,2023-02-28,Active,APE
+EQ_SYN_0005,Multi-Column Distillation,Distillation,500,PLC_HMI,CUST_0005,Chemical,North,Himachal Pradesh,True,True,WPOL_SYN_05,2022,2022-02-25,2022-03-10,2022-03-16,2022-03-10,2024-02-28,Decommissioned,APE
+EQ_SYN_0006,Lab Autoclave Benchtop,Autoclave,100,Microprocessor,CUST_0006,Pharma,Central,Madhya Pradesh,False,True,WPOL_SYN_06,2022,2022-03-10,,,2022-03-10,2023-03-05,Decommissioned,APE
+EQ_SYN_0007,Horizontal Autoclave,Autoclave,1000,Unknown,CUST_0007,Biotech,Export,UAE,False,True,WPOL_SYN_01,2022,2022-03-14,2022-04-03,2022-04-10,2022-04-03,2023-03-29,Active,APE
+EQ_SYN_0008,Vertical Autoclave,Autoclave,200,PLC_HMI,CUST_0008,Hospital,West,Maharashtra,False,True,WPOL_SYN_02,2022,2022-03-27,2022-04-11,2022-04-21,2022-04-11,2023-04-06,Decommissioned,APE
+EQ_SYN_0009,Pure Steam Generator,PSG,1200,Unknown,CUST_0009,Research,West,Gujarat,False,True,WPOL_SYN_03,2022,2022-04-02,2022-04-09,2022-04-10,2022-04-09,2023-10-01,Active,APE
+EQ_SYN_0010,ETO Sterilizer,ETO_Sterilizer,800,Unknown,CUST_0010,Chemical,South,Karnataka,True,True,WPOL_SYN_04,2022,2022-04-10,2022-04-21,2022-04-24,2022-04-21,2023-04-16,Active,APE
+EQ_SYN_0011,Multi-Column Distillation,Distillation,2000,PLC_HMI,CUST_0011,Pharma,South,Telangana,False,True,WPOL_SYN_05,2022,2022-04-24,2022-05-17,2022-05-23,2022-05-17,2024-05-06,Active,APE
+EQ_SYN_0012,Lab Autoclave Benchtop,Autoclave,50,Unknown,CUST_0012,Biotech,North,Himachal Pradesh,False,True,WPOL_SYN_06,2022,2022-05-02,,,2022-05-02,2023-04-27,Decommissioned,APE
+EQ_SYN_0013,Horizontal Autoclave,Autoclave,500,Unknown,CUST_0013,Hospital,Central,Madhya Pradesh,False,True,WPOL_SYN_01,2022,2022-05-08,2022-05-20,2022-05-28,2022-05-20,2023-05-15,Active,APE
+EQ_SYN_0014,Vertical Autoclave,Autoclave,200,Unknown,CUST_0014,Research,Export,UAE,False,True,WPOL_SYN_02,2022,2022-05-17,2022-05-25,2022-06-04,2022-05-25,2023-05-20,Active,APE
+EQ_SYN_0015,Pure Steam Generator,PSG,300,Relay_Logic,CUST_0015,Chemical,West,Maharashtra,True,True,WPOL_SYN_03,2022,2022-05-28,2022-06-08,2022-06-18,2022-06-08,2023-11-30,Active,APE
+EQ_SYN_0016,ETO Sterilizer,ETO_Sterilizer,400,Relay_Logic,CUST_0016,Pharma,West,Gujarat,False,True,WPOL_SYN_04,2022,2022-06-05,2022-06-20,2022-06-25,2022-06-20,2023-06-15,Active,APE
+EQ_SYN_0017,Multi-Column Distillation,Distillation,500,PLC_HMI,CUST_0017,Biotech,South,Karnataka,False,True,WPOL_SYN_05,2022,2022-06-13,2022-07-07,2022-07-16,2022-07-07,2024-06-26,Decommissioned,APE
+EQ_SYN_0018,Lab Autoclave Benchtop,Autoclave,50,Microprocessor,CUST_0018,Hospital,South,Telangana,False,True,WPOL_SYN_06,2022,2022-06-24,,,2022-06-24,2023-06-19,Under_Warranty,APE
+EQ_SYN_0019,Horizontal Autoclave,Autoclave,500,Microprocessor,CUST_0019,Research,North,Himachal Pradesh,False,True,WPOL_SYN_01,2022,2022-07-01,2022-07-19,2022-07-28,2022-07-19,2023-07-14,Under_Warranty,APE
+EQ_SYN_0020,Vertical Autoclave,Autoclave,100,PLC_HMI,CUST_0020,Chemical,Central,Madhya Pradesh,True,True,WPOL_SYN_02,2022,2022-07-13,2022-07-21,2022-07-24,2022-07-21,2023-07-16,Active,APE
+EQ_SYN_0021,Pure Steam Generator,PSG,500,Relay_Logic,CUST_0021,Pharma,Export,UAE,False,True,WPOL_SYN_03,2022,2022-07-23,2022-08-02,2022-08-07,2022-08-02,2024-01-24,Active,APE
+EQ_SYN_0022,ETO Sterilizer,ETO_Sterilizer,800,Unknown,CUST_0022,Biotech,West,Maharashtra,False,True,WPOL_SYN_04,2022,2022-07-29,2022-08-13,2022-08-15,2022-08-13,2023-08-08,Active,APE
+EQ_SYN_0023,Multi-Column Distillation,Distillation,2000,Microprocessor,CUST_0023,Hospital,West,Gujarat,False,True,WPOL_SYN_05,2022,2022-08-08,2022-08-25,2022-08-28,2022-08-25,2024-08-14,Active,APE
+EQ_SYN_0024,Lab Autoclave Benchtop,Autoclave,50,Microprocessor,CUST_0024,Research,South,Karnataka,False,True,WPOL_SYN_06,2022,2022-08-14,,,2022-08-14,2023-08-09,Decommissioned,APE
+EQ_SYN_0025,Horizontal Autoclave,Autoclave,1000,PLC_HMI,CUST_0025,Chemical,South,Telangana,True,True,WPOL_SYN_01,2022,2022-08-26,2022-09-03,2022-09-11,2022-09-03,2023-08-29,Under_Warranty,APE
+EQ_SYN_0026,Vertical Autoclave,Autoclave,150,PLC_HMI,CUST_0026,Pharma,North,Himachal Pradesh,False,True,WPOL_SYN_02,2022,2022-09-05,2022-09-17,2022-09-25,2022-09-17,2023-09-12,Active,APE
+EQ_SYN_0027,Pure Steam Generator,PSG,500,Relay_Logic,CUST_0027,Biotech,Central,Madhya Pradesh,False,True,WPOL_SYN_03,2022,2022-09-13,2022-09-20,2022-09-25,2022-09-20,2024-03-13,Active,APE
+EQ_SYN_0028,ETO Sterilizer,ETO_Sterilizer,800,Relay_Logic,CUST_0028,Hospital,Export,UAE,False,True,WPOL_SYN_04,2022,2022-09-24,2022-10-05,2022-10-06,2022-10-05,2023-09-30,Active,APE
+EQ_SYN_0029,Multi-Column Distillation,Distillation,2000,Microprocessor,CUST_0029,Research,West,Maharashtra,False,True,WPOL_SYN_05,2022,2022-10-02,2022-10-24,2022-10-25,2022-10-24,2024-10-13,Under_Warranty,APE
+EQ_SYN_0030,Lab Autoclave Benchtop,Autoclave,100,Unknown,CUST_0030,Chemical,West,Gujarat,True,True,WPOL_SYN_06,2022,2022-10-10,,,2022-10-10,2023-10-05,Decommissioned,APE
+EQ_SYN_0031,Horizontal Autoclave,Autoclave,250,Unknown,CUST_0031,Pharma,South,Karnataka,False,True,WPOL_SYN_01,2022,2022-10-20,2022-11-11,2022-11-18,2022-11-11,2023-11-06,Active,APE
+EQ_SYN_0032,Vertical Autoclave,Autoclave,200,Relay_Logic,CUST_0032,Biotech,South,Telangana,False,True,WPOL_SYN_02,2022,2022-10-25,2022-11-12,2022-11-16,2022-11-12,2023-11-07,Under_Warranty,APE
+EQ_SYN_0033,Pure Steam Generator,PSG,1200,PLC_HMI,CUST_0033,Hospital,North,Himachal Pradesh,False,True,WPOL_SYN_03,2022,2022-11-07,2022-11-27,2022-12-04,2022-11-27,2024-05-20,Under_Warranty,APE
+EQ_SYN_0034,ETO Sterilizer,ETO_Sterilizer,400,Relay_Logic,CUST_0034,Research,Central,Madhya Pradesh,False,True,WPOL_SYN_04,2022,2022-11-17,2022-12-09,2022-12-17,2022-12-09,2023-12-04,Under_Warranty,APE
+EQ_SYN_0035,Multi-Column Distillation,Distillation,2000,PLC_HMI,CUST_0035,Chemical,Export,UAE,True,True,WPOL_SYN_05,2022,2022-11-21,2022-11-27,2022-12-06,2022-11-27,2024-11-16,Active,APE
+EQ_SYN_0036,Lab Autoclave Benchtop,Autoclave,50,Relay_Logic,CUST_0036,Pharma,West,Maharashtra,False,True,WPOL_SYN_06,2022,2022-12-02,,,2022-12-02,2023-11-27,Decommissioned,APE
+EQ_SYN_0037,Horizontal Autoclave,Autoclave,1000,Unknown,CUST_0037,Biotech,West,Gujarat,False,True,WPOL_SYN_01,2022,2022-12-10,2022-12-20,2022-12-23,2022-12-20,2023-12-15,Under_Warranty,APE
+EQ_SYN_0038,Vertical Autoclave,Autoclave,200,Relay_Logic,CUST_0038,Hospital,South,Karnataka,False,True,WPOL_SYN_02,2022,2022-12-21,2023-01-03,2023-01-11,2023-01-03,2023-12-29,Under_Warranty,APE
+EQ_SYN_0039,Pure Steam Generator,PSG,300,Unknown,CUST_0039,Research,South,Telangana,False,True,WPOL_SYN_03,2023,2023-01-01,2023-01-25,2023-01-29,2023-01-25,2024-07-18,Active,APE
+EQ_SYN_0040,ETO Sterilizer,ETO_Sterilizer,400,Unknown,CUST_0040,Chemical,North,Himachal Pradesh,True,True,WPOL_SYN_04,2023,2023-01-10,2023-01-31,2023-02-09,2023-01-31,2024-01-26,Active,APE
+EQ_SYN_0041,Multi-Column Distillation,Distillation,500,Unknown,CUST_0001,Pharma,West,Maharashtra,False,True,WPOL_SYN_05,2023,2023-01-17,2023-02-04,2023-02-07,2023-02-04,2025-01-24,Active,APE
+EQ_SYN_0042,Lab Autoclave Benchtop,Autoclave,50,Unknown,CUST_0002,Biotech,West,Gujarat,False,True,WPOL_SYN_06,2023,2023-01-27,,,2023-01-27,2024-01-22,Under_Warranty,APE
+EQ_SYN_0043,Horizontal Autoclave,Autoclave,1000,Relay_Logic,CUST_0003,Hospital,South,Karnataka,False,True,WPOL_SYN_01,2023,2023-02-05,2023-03-02,2023-03-04,2023-03-02,2024-02-25,Under_Warranty,APE
+EQ_SYN_0044,Vertical Autoclave,Autoclave,100,Unknown,CUST_0004,Research,South,Telangana,False,True,WPOL_SYN_02,2023,2023-02-14,2023-02-24,2023-03-02,2023-02-24,2024-02-19,Active,APE
+EQ_SYN_0045,Pure Steam Generator,PSG,500,Unknown,CUST_0005,Chemical,North,Himachal Pradesh,True,True,WPOL_SYN_03,2023,2023-02-20,2023-03-03,2023-03-07,2023-03-03,2024-08-24,Decommissioned,APE
+EQ_SYN_0046,ETO Sterilizer,ETO_Sterilizer,1500,PLC_HMI,CUST_0006,Pharma,Central,Madhya Pradesh,False,True,WPOL_SYN_04,2023,2023-03-04,2023-03-19,2023-03-23,2023-03-19,2024-03-13,Active,APE
+EQ_SYN_0047,Multi-Column Distillation,Distillation,1000,Relay_Logic,CUST_0007,Biotech,Export,UAE,False,True,WPOL_SYN_05,2023,2023-03-10,2023-03-30,2023-04-09,2023-03-30,2025-03-19,Active,APE
+EQ_SYN_0048,Lab Autoclave Benchtop,Autoclave,75,Unknown,CUST_0008,Hospital,West,Maharashtra,False,True,WPOL_SYN_06,2023,2023-03-20,,,2023-03-20,2024-03-14,Active,APE
+EQ_SYN_0049,Horizontal Autoclave,Autoclave,1000,Unknown,CUST_0009,Research,West,Gujarat,False,True,WPOL_SYN_01,2023,2023-03-28,2023-04-13,2023-04-14,2023-04-13,2024-04-07,Active,APE
+EQ_SYN_0050,Vertical Autoclave,Autoclave,100,Relay_Logic,CUST_0010,Chemical,South,Karnataka,True,True,WPOL_SYN_02,2023,2023-04-07,2023-04-22,2023-04-24,2023-04-22,2024-04-16,Active,APE
+EQ_SYN_0051,Pure Steam Generator,PSG,500,PLC_HMI,CUST_0011,Pharma,South,Telangana,False,True,WPOL_SYN_03,2023,2023-04-17,2023-04-24,2023-04-25,2023-04-24,2024-10-15,Under_Warranty,APE
+EQ_SYN_0052,ETO Sterilizer,ETO_Sterilizer,1500,PLC_HMI,CUST_0012,Biotech,North,Himachal Pradesh,False,True,WPOL_SYN_04,2023,2023-04-27,2023-05-15,2023-05-17,2023-05-15,2024-05-09,Under_Warranty,APE
+EQ_SYN_0053,Multi-Column Distillation,Distillation,2000,Microprocessor,CUST_0013,Hospital,Central,Madhya Pradesh,False,True,WPOL_SYN_05,2023,2023-05-04,2023-05-14,2023-05-23,2023-05-14,2025-05-03,Active,APE
+EQ_SYN_0054,Lab Autoclave Benchtop,Autoclave,100,Relay_Logic,CUST_0014,Research,Export,UAE,False,True,WPOL_SYN_06,2023,2023-05-12,,,2023-05-12,2024-05-06,Active,APE
+EQ_SYN_0055,Horizontal Autoclave,Autoclave,500,PLC_HMI,CUST_0015,Chemical,West,Maharashtra,True,True,WPOL_SYN_01,2023,2023-05-24,2023-06-07,2023-06-08,2023-06-07,2024-06-01,Active,APE
+EQ_SYN_0056,Vertical Autoclave,Autoclave,150,Relay_Logic,CUST_0016,Pharma,West,Gujarat,False,True,WPOL_SYN_02,2023,2023-06-01,2023-06-11,2023-06-19,2023-06-11,2024-06-05,Active,APE
+EQ_SYN_0057,Pure Steam Generator,PSG,1200,Unknown,CUST_0017,Biotech,South,Karnataka,False,True,WPOL_SYN_03,2023,2023-06-10,2023-06-23,2023-07-02,2023-06-23,2024-12-14,Active,APE
+EQ_SYN_0058,ETO Sterilizer,ETO_Sterilizer,400,Relay_Logic,CUST_0018,Hospital,South,Telangana,False,True,WPOL_SYN_04,2023,2023-06-20,2023-06-25,2023-06-27,2023-06-25,2024-06-19,Active,APE
+EQ_SYN_0059,Multi-Column Distillation,Distillation,2000,Unknown,CUST_0019,Research,North,Himachal Pradesh,False,True,WPOL_SYN_05,2023,2023-06-30,2023-07-07,2023-07-08,2023-07-07,2025-06-26,Active,APE
+EQ_SYN_0060,Lab Autoclave Benchtop,Autoclave,75,Microprocessor,CUST_0020,Chemical,Central,Madhya Pradesh,True,True,WPOL_SYN_06,2023,2023-07-05,,,2023-07-05,2024-06-29,Decommissioned,APE
+EQ_SYN_0061,Horizontal Autoclave,Autoclave,250,Unknown,CUST_0021,Pharma,Export,UAE,False,True,WPOL_SYN_01,2023,2023-07-15,2023-08-05,2023-08-07,2023-08-05,2024-07-30,Active,APE
+EQ_SYN_0062,Vertical Autoclave,Autoclave,100,PLC_HMI,CUST_0022,Biotech,West,Maharashtra,False,True,WPOL_SYN_02,2023,2023-07-26,2023-08-06,2023-08-12,2023-08-06,2024-07-31,Under_Warranty,APE
+EQ_SYN_0063,Pure Steam Generator,PSG,500,PLC_HMI,CUST_0023,Hospital,West,Gujarat,False,True,WPOL_SYN_03,2023,2023-08-02,2023-08-13,2023-08-20,2023-08-13,2025-02-03,Active,APE
+EQ_SYN_0064,ETO Sterilizer,ETO_Sterilizer,400,Unknown,CUST_0024,Research,South,Karnataka,False,True,WPOL_SYN_04,2023,2023-08-09,2023-08-19,2023-08-24,2023-08-19,2024-08-13,Decommissioned,APE
+EQ_SYN_0065,Multi-Column Distillation,Distillation,500,Unknown,CUST_0025,Chemical,South,Telangana,True,True,WPOL_SYN_05,2023,2023-08-19,2023-08-31,2023-09-06,2023-08-31,2025-08-20,Active,APE
+EQ_SYN_0066,Lab Autoclave Benchtop,Autoclave,50,Relay_Logic,CUST_0026,Pharma,North,Himachal Pradesh,False,True,WPOL_SYN_06,2023,2023-08-30,,,2023-08-30,2024-08-24,Under_Warranty,APE
+EQ_SYN_0067,Horizontal Autoclave,Autoclave,250,Microprocessor,CUST_0027,Biotech,Central,Madhya Pradesh,False,True,WPOL_SYN_01,2023,2023-09-08,2023-09-21,2023-10-01,2023-09-21,2024-09-15,Active,APE
+EQ_SYN_0068,Vertical Autoclave,Autoclave,150,Unknown,CUST_0028,Hospital,Export,UAE,False,True,WPOL_SYN_02,2023,2023-09-14,2023-10-06,2023-10-14,2023-10-06,2024-09-30,Under_Warranty,APE
+EQ_SYN_0069,Pure Steam Generator,PSG,500,Unknown,CUST_0029,Research,West,Maharashtra,False,True,WPOL_SYN_03,2023,2023-09-23,2023-10-13,2023-10-19,2023-10-13,2025-04-05,Under_Warranty,APE
+EQ_SYN_0070,ETO Sterilizer,ETO_Sterilizer,400,Microprocessor,CUST_0030,Chemical,West,Gujarat,True,True,WPOL_SYN_04,2023,2023-10-03,2023-10-19,2023-10-22,2023-10-19,2024-10-13,Under_Warranty,APE
+EQ_SYN_0071,Multi-Column Distillation,Distillation,500,Unknown,CUST_0031,Pharma,South,Karnataka,False,True,WPOL_SYN_05,2023,2023-10-14,2023-10-25,2023-10-27,2023-10-25,2025-10-14,Under_Warranty,APE
+EQ_SYN_0072,Lab Autoclave Benchtop,Autoclave,75,Microprocessor,CUST_0032,Biotech,South,Telangana,False,True,WPOL_SYN_06,2023,2023-10-22,,,2023-10-22,2024-10-16,Active,APE
+EQ_SYN_0073,Horizontal Autoclave,Autoclave,250,PLC_HMI,CUST_0033,Hospital,North,Himachal Pradesh,False,True,WPOL_SYN_01,2023,2023-10-31,2023-11-21,2023-11-23,2023-11-21,2024-11-15,Under_Warranty,APE
+EQ_SYN_0074,Vertical Autoclave,Autoclave,150,Microprocessor,CUST_0034,Research,Central,Madhya Pradesh,False,True,WPOL_SYN_02,2023,2023-11-07,2023-11-14,2023-11-22,2023-11-14,2024-11-08,Under_Warranty,APE
+EQ_SYN_0075,Pure Steam Generator,PSG,500,Microprocessor,CUST_0035,Chemical,Export,UAE,True,True,WPOL_SYN_03,2023,2023-11-19,2023-11-24,2023-11-27,2023-11-24,2025-05-17,Active,APE
+EQ_SYN_0076,ETO Sterilizer,ETO_Sterilizer,1500,Unknown,CUST_0036,Pharma,West,Maharashtra,False,True,WPOL_SYN_04,2023,2023-11-30,2023-12-16,2023-12-23,2023-12-16,2024-12-10,Active,APE
+EQ_SYN_0077,Multi-Column Distillation,Distillation,500,Relay_Logic,CUST_0037,Biotech,West,Gujarat,False,True,WPOL_SYN_05,2023,2023-12-06,2023-12-14,2023-12-21,2023-12-14,2025-12-03,Active,APE
+EQ_SYN_0078,Lab Autoclave Benchtop,Autoclave,75,Microprocessor,CUST_0038,Hospital,South,Karnataka,False,True,WPOL_SYN_06,2023,2023-12-14,,,2023-12-14,2024-12-08,Active,APE
+EQ_SYN_0079,Horizontal Autoclave,Autoclave,500,Microprocessor,CUST_0039,Research,South,Telangana,False,True,WPOL_SYN_01,2023,2023-12-22,2024-01-16,2024-01-17,2024-01-16,2025-01-10,Active,APE
+EQ_SYN_0080,Vertical Autoclave,Autoclave,200,Relay_Logic,CUST_0040,Chemical,North,Himachal Pradesh,True,True,WPOL_SYN_02,2024,2024-01-03,2024-01-28,2024-02-06,2024-01-28,2025-01-22,Active,APE
+EQ_SYN_0081,Pure Steam Generator,PSG,300,PLC_HMI,CUST_0001,Pharma,West,Maharashtra,False,True,WPOL_SYN_03,2024,2024-01-14,2024-01-22,2024-02-01,2024-01-22,2025-07-15,Under_Warranty,APE
+EQ_SYN_0082,ETO Sterilizer,ETO_Sterilizer,1500,PLC_HMI,CUST_0002,Biotech,West,Gujarat,False,True,WPOL_SYN_04,2024,2024-01-20,2024-02-03,2024-02-05,2024-02-03,2025-01-28,Active,APE
+EQ_SYN_0083,Multi-Column Distillation,Distillation,1000,PLC_HMI,CUST_0003,Hospital,South,Karnataka,False,True,WPOL_SYN_05,2024,2024-01-28,2024-02-06,2024-02-16,2024-02-06,2026-01-26,Under_Warranty,APE
+EQ_SYN_0084,Lab Autoclave Benchtop,Autoclave,100,Unknown,CUST_0004,Research,South,Telangana,False,True,WPOL_SYN_06,2024,2024-02-05,,,2024-02-05,2025-01-30,Decommissioned,APE
+EQ_SYN_0085,Horizontal Autoclave,Autoclave,1000,Unknown,CUST_0005,Chemical,North,Himachal Pradesh,True,True,WPOL_SYN_01,2024,2024-02-18,2024-03-04,2024-03-09,2024-03-04,2025-02-27,Active,APE
+EQ_SYN_0086,Vertical Autoclave,Autoclave,200,Relay_Logic,CUST_0006,Pharma,Central,Madhya Pradesh,False,True,WPOL_SYN_02,2024,2024-02-26,2024-03-13,2024-03-14,2024-03-13,2025-03-08,Active,APE
+EQ_SYN_0087,Pure Steam Generator,PSG,1200,PLC_HMI,CUST_0007,Biotech,Export,UAE,False,True,WPOL_SYN_03,2024,2024-03-06,2024-03-14,2024-03-16,2024-03-14,2025-09-05,Active,APE
+EQ_SYN_0088,ETO Sterilizer,ETO_Sterilizer,400,Microprocessor,CUST_0008,Hospital,West,Maharashtra,False,True,WPOL_SYN_04,2024,2024-03-17,2024-04-11,2024-04-12,2024-04-11,2025-04-06,Active,APE
+EQ_SYN_0089,Multi-Column Distillation,Distillation,1000,Relay_Logic,CUST_0009,Research,West,Gujarat,False,True,WPOL_SYN_05,2024,2024-03-24,2024-03-30,2024-04-07,2024-03-30,2026-03-20,Active,APE
+EQ_SYN_0090,Lab Autoclave Benchtop,Autoclave,50,Microprocessor,CUST_0010,Chemical,South,Karnataka,True,True,WPOL_SYN_06,2024,2024-04-02,,,2024-04-02,2025-03-28,Decommissioned,APE
+EQ_SYN_0091,Horizontal Autoclave,Autoclave,250,Microprocessor,CUST_0011,Pharma,South,Telangana,False,True,WPOL_SYN_01,2024,2024-04-12,2024-04-20,2024-04-23,2024-04-20,2025-04-15,Decommissioned,APE
+EQ_SYN_0092,Vertical Autoclave,Autoclave,100,Unknown,CUST_0012,Biotech,North,Himachal Pradesh,False,True,WPOL_SYN_02,2024,2024-04-21,2024-05-08,2024-05-11,2024-05-08,2025-05-03,Active,APE
+EQ_SYN_0093,Pure Steam Generator,PSG,300,Relay_Logic,CUST_0013,Hospital,Central,Madhya Pradesh,False,True,WPOL_SYN_03,2024,2024-04-28,2024-05-16,2024-05-19,2024-05-16,2025-11-07,Under_Warranty,APE
+EQ_SYN_0094,ETO Sterilizer,ETO_Sterilizer,800,PLC_HMI,CUST_0014,Research,Export,UAE,False,True,WPOL_SYN_04,2024,2024-05-10,2024-06-01,2024-06-08,2024-06-01,2025-05-27,Under_Warranty,APE
+EQ_SYN_0095,Multi-Column Distillation,Distillation,2000,PLC_HMI,CUST_0015,Chemical,West,Maharashtra,True,True,WPOL_SYN_05,2024,2024-05-16,2024-06-10,2024-06-16,2024-06-10,2026-05-31,Active,APE
+EQ_SYN_0096,Lab Autoclave Benchtop,Autoclave,75,PLC_HMI,CUST_0016,Pharma,West,Gujarat,False,True,WPOL_SYN_06,2024,2024-05-23,,,2024-05-23,2025-05-18,Active,APE
+EQ_SYN_0097,Horizontal Autoclave,Autoclave,500,Relay_Logic,CUST_0017,Biotech,South,Karnataka,False,True,WPOL_SYN_01,2024,2024-06-06,2024-06-29,2024-07-04,2024-06-29,2025-06-24,Active,APE
+EQ_SYN_0098,Vertical Autoclave,Autoclave,100,Unknown,CUST_0018,Hospital,South,Telangana,False,True,WPOL_SYN_02,2024,2024-06-15,2024-07-08,2024-07-13,2024-07-08,2025-07-03,Active,APE
+EQ_SYN_0099,Pure Steam Generator,PSG,500,PLC_HMI,CUST_0019,Research,North,Himachal Pradesh,False,True,WPOL_SYN_03,2024,2024-06-24,2024-07-06,2024-07-15,2024-07-06,2025-12-28,Decommissioned,APE
+EQ_SYN_0100,ETO Sterilizer,ETO_Sterilizer,400,Relay_Logic,CUST_0020,Chemical,Central,Madhya Pradesh,True,True,WPOL_SYN_04,2024,2024-07-02,2024-07-20,2024-07-21,2024-07-20,2025-07-15,Under_Warranty,APE
+EQ_SYN_0101,Multi-Column Distillation,Distillation,500,Relay_Logic,CUST_0021,Pharma,Export,UAE,False,True,WPOL_SYN_05,2024,2024-07-09,2024-07-15,2024-07-16,2024-07-15,2026-07-05,Under_Warranty,APE
+EQ_SYN_0102,Lab Autoclave Benchtop,Autoclave,100,PLC_HMI,CUST_0022,Biotech,West,Maharashtra,False,True,WPOL_SYN_06,2024,2024-07-19,,,2024-07-19,2025-07-14,Decommissioned,APE
+EQ_SYN_0103,Horizontal Autoclave,Autoclave,250,Unknown,CUST_0023,Hospital,West,Gujarat,False,True,WPOL_SYN_01,2024,2024-07-28,2024-08-22,2024-08-25,2024-08-22,2025-08-17,Active,APE
+EQ_SYN_0104,Vertical Autoclave,Autoclave,150,Unknown,CUST_0024,Research,South,Karnataka,False,True,WPOL_SYN_02,2024,2024-08-03,2024-08-08,2024-08-13,2024-08-08,2025-08-03,Active,APE
+EQ_SYN_0105,Pure Steam Generator,PSG,300,Microprocessor,CUST_0025,Chemical,South,Telangana,True,True,WPOL_SYN_03,2024,2024-08-14,2024-09-03,2024-09-11,2024-09-03,2026-02-25,Active,APE
+EQ_SYN_0106,ETO Sterilizer,ETO_Sterilizer,1500,Unknown,CUST_0026,Pharma,North,Himachal Pradesh,False,True,WPOL_SYN_04,2024,2024-08-23,2024-09-07,2024-09-16,2024-09-07,2025-09-02,Active,APE
+EQ_SYN_0107,Multi-Column Distillation,Distillation,2000,PLC_HMI,CUST_0027,Biotech,Central,Madhya Pradesh,False,True,WPOL_SYN_05,2024,2024-09-01,2024-09-18,2024-09-21,2024-09-18,2026-09-08,Decommissioned,APE
+EQ_SYN_0108,Lab Autoclave Benchtop,Autoclave,100,PLC_HMI,CUST_0028,Hospital,Export,UAE,False,True,WPOL_SYN_06,2024,2024-09-08,,,2024-09-08,2025-09-03,Under_Warranty,APE
+EQ_SYN_0109,Horizontal Autoclave,Autoclave,250,PLC_HMI,CUST_0029,Research,West,Maharashtra,False,True,WPOL_SYN_01,2024,2024-09-21,2024-10-11,2024-10-15,2024-10-11,2025-10-06,Under_Warranty,APE
+EQ_SYN_0110,Vertical Autoclave,Autoclave,100,Unknown,CUST_0030,Chemical,West,Gujarat,True,True,WPOL_SYN_02,2024,2024-09-26,2024-10-16,2024-10-18,2024-10-16,2025-10-11,Under_Warranty,APE
+EQ_SYN_0111,Pure Steam Generator,PSG,1200,Relay_Logic,CUST_0031,Pharma,South,Karnataka,False,True,WPOL_SYN_03,2024,2024-10-10,2024-10-18,2024-10-27,2024-10-18,2026-04-11,Decommissioned,APE
+EQ_SYN_0112,ETO Sterilizer,ETO_Sterilizer,400,Microprocessor,CUST_0032,Biotech,South,Telangana,False,True,WPOL_SYN_04,2024,2024-10-15,2024-11-04,2024-11-10,2024-11-04,2025-10-30,Decommissioned,APE
+EQ_SYN_0113,Multi-Column Distillation,Distillation,1000,PLC_HMI,CUST_0033,Hospital,North,Himachal Pradesh,False,True,WPOL_SYN_05,2024,2024-10-28,2024-11-16,2024-11-26,2024-11-16,2026-11-06,Active,APE
+EQ_SYN_0114,Lab Autoclave Benchtop,Autoclave,50,Microprocessor,CUST_0034,Research,Central,Madhya Pradesh,False,True,WPOL_SYN_06,2024,2024-11-01,,,2024-11-01,2025-10-27,Decommissioned,APE
+EQ_SYN_0115,Horizontal Autoclave,Autoclave,250,Relay_Logic,CUST_0035,Chemical,Export,UAE,True,True,WPOL_SYN_01,2024,2024-11-13,2024-11-18,2024-11-25,2024-11-18,2025-11-13,Active,APE
+EQ_SYN_0116,Vertical Autoclave,Autoclave,150,Unknown,CUST_0036,Pharma,West,Maharashtra,False,True,WPOL_SYN_02,2024,2024-11-19,2024-11-30,2024-12-07,2024-11-30,2025-11-25,Active,APE
+EQ_SYN_0117,Pure Steam Generator,PSG,500,Relay_Logic,CUST_0037,Biotech,West,Gujarat,False,True,WPOL_SYN_03,2024,2024-11-30,2024-12-20,2024-12-24,2024-12-20,2026-06-13,Active,APE
+EQ_SYN_0118,ETO Sterilizer,ETO_Sterilizer,1500,PLC_HMI,CUST_0038,Hospital,South,Karnataka,False,True,WPOL_SYN_04,2024,2024-12-12,2025-01-04,2025-01-06,2025-01-04,2025-12-30,Active,APE
+EQ_SYN_0119,Multi-Column Distillation,Distillation,2000,Microprocessor,CUST_0039,Research,South,Telangana,False,True,WPOL_SYN_05,2024,2024-12-20,2024-12-25,2024-12-27,2024-12-25,2026-12-15,Decommissioned,APE
+EQ_SYN_0120,Lab Autoclave Benchtop,Autoclave,50,Microprocessor,CUST_0040,Chemical,North,Himachal Pradesh,True,True,WPOL_SYN_06,2024,2024-12-30,,,2024-12-30,2025-12-25,Active,APE

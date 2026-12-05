@@ -1,0 +1,17 @@
+{
+  "batch_id": "BATCH_20261205_103",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM05",
+  "file_format": "CSV",
+  "file_relpath": "02_Valid_Datasets/PM05_BATCH_20261205_103_b3076523.csv",
+  "file_size_bytes": 6274,
+  "mc06_release_ref": "SYNTH-DRYRUN-MC06-000",
+  "notes": "64 valid AMC contracts incl. 2 active overlaps (VR-AMC-04)",
+  "original_filename": "PM05_BATCH_20261205_103_b3076523.csv",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_103/PM05_BATCH_20261205_103_b3076523.csv",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "b30765230556e709e5d69c363e21879f020d344b7ce06f8610c2a400e626875c",
+  "source_system_tag": "SYNTH_AMC_REG_SIM",
+  "target_entity_code": "APE",
+  "workstream_classification": "WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN"
+}

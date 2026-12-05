@@ -1,0 +1,17 @@
+{
+  "batch_id": "BATCH_20261205_101",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM01",
+  "file_format": "CSV",
+  "file_relpath": "02_Valid_Datasets/PM01_BATCH_20261205_101_14aa599c.csv",
+  "file_size_bytes": 22740,
+  "mc06_release_ref": "SYNTH-DRYRUN-MC06-000",
+  "notes": "120 valid synthetic equipment rows (20 NULL install_date, UTF-8 BOM)",
+  "original_filename": "PM01_BATCH_20261205_101_14aa599c.csv",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_101/PM01_BATCH_20261205_101_14aa599c.csv",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "14aa599cb2103dcaa20a447c651ac4e7233c5100d08e117eb1eaa39b8e69461f",
+  "source_system_tag": "SYNTH_ERP_EQUIP_SIM",
+  "target_entity_code": "APE",
+  "workstream_classification": "WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN"
+}

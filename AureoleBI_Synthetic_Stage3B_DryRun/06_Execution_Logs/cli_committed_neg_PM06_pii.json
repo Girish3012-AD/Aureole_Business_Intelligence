@@ -1,0 +1,87 @@
+{
+  "command": "gatekeep",
+  "gate_version": "slice3-1.1",
+  "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+  "outcome": "FAIL_PII_REJECTED",
+  "receipt": {
+    "accepted": true,
+    "actual_sha256": "d7217d9233b34fdeed0c55210e50408d53892e5360b0e1bc02f7cfb21d8ae2e0",
+    "batch_id": "BATCH_20261205_901",
+    "data_classification": "SYNTHETIC_FIXTURE",
+    "dataset_id": "PM06",
+    "errors": [],
+    "file_format": "CSV",
+    "file_size_bytes": 192,
+    "mc06_release_ref": "SYNTH-MC06-901",
+    "original_filename": "PM06_BATCH_20261205_901_d7217d92.csv",
+    "raw_storage_relpath": "data/raw/BATCH_20261205_901/PM06_BATCH_20261205_901_d7217d92.csv",
+    "received_date": "2026-12-05",
+    "resolved_path": "D:\\AureoleBI\\scripts\\ingestion\\fixtures\\negative\\PM06_BATCH_20261205_901_d7217d92.csv",
+    "scr_override_ref": null,
+    "source_system_tag": "SYNTH_TKT_CSV",
+    "status": "RECEIPT_VERIFIED"
+  },
+  "receipt_register_row": {
+    "Anonymisation Verified (CP-02)?": "NO",
+    "Authorised By (MC-06)": "SYNTH-MC06-901",
+    "Batch ID": "BATCH_20261205_901",
+    "Column Count": 5,
+    "Dataset ID (PMxx / DS-APE-xx)": "PM06 / DS-APE-02",
+    "Entity": "APE",
+    "Format": "CSV",
+    "Ingestion Status": "FAIL_PII_REJECTED",
+    "Notes": "Classification=SYNTHETIC_FIXTURE",
+    "Received Date": "2026-12-05",
+    "Received Filename": "PM06_BATCH_20261205_901_d7217d92.csv",
+    "Row Count": 1,
+    "SHA-256 Checksum": "d7217d9233b34fdeed0c55210e50408d53892e5360b0e1bc02f7cfb21d8ae2e0",
+    "Source System (MC-03)": "SYNTH_TKT_CSV",
+    "Storage Location (Restricted)": "data/raw/BATCH_20261205_901/PM06_BATCH_20261205_901_d7217d92.csv"
+  },
+  "scan": {
+    "column_count": 5,
+    "dataset_id": "PM06",
+    "file_format": "CSV",
+    "flagged_row_count": 1,
+    "row_count": 1,
+    "sql_quarantine_payload": {
+      "flagged_field_names": [
+        "engineer_id",
+        "resolution_summary"
+      ],
+      "flagged_row_count": 1,
+      "flagged_rule": "ANON-04",
+      "raw_sample_stored": false,
+      "redacted": true,
+      "schema_version": "1"
+    },
+    "status": "FAIL_PII_REJECTED",
+    "total_violation_hits": 3,
+    "violations": [
+      {
+        "field_name": "engineer_id",
+        "hit_count": 1,
+        "location_type": "cell",
+        "match_type": "INVALID_ENGINEER_SURROGATE",
+        "rule_id": "ANON-03",
+        "sample_redacted": "[REDACTED]"
+      },
+      {
+        "field_name": "resolution_summary",
+        "hit_count": 1,
+        "location_type": "cell",
+        "match_type": "EMBEDDED_EMAIL",
+        "rule_id": "ANON-04",
+        "sample_redacted": "[REDACTED]"
+      },
+      {
+        "field_name": "resolution_summary",
+        "hit_count": 1,
+        "location_type": "cell",
+        "match_type": "EMBEDDED_INDIAN_MOBILE",
+        "rule_id": "ANON-04",
+        "sample_redacted": "[REDACTED]"
+      }
+    ]
+  }
+}

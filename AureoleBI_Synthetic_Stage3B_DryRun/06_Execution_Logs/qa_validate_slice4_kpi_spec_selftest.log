@@ -1,0 +1,13 @@
+[SELF-TEST PASS] Probe1_Missing_KPI: rejected as expected (8 failures; first=[FAIL] Exactly 9 KPIs present in exact order REQ-KPI-01..REQ-KPI-09: actual=['REQ-KPI-01', 'REQ-KPI-02', 'REQ-KPI-03', 'REQ-KPI-04', 'REQ-KPI-05', 'REQ-KPI-06', 'REQ-KPI-07', 'REQ-KPI-08'])
+[SELF-TEST PASS] Probe2_Invented_Column: rejected as expected (2 failures; first=[FAIL] REQ-KPI-01 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=["unknown column 'ape_service.equipment_master.fake_invented_col'"])
+[SELF-TEST PASS] Probe3_MTBF_SQL_Injected: rejected as expected (2 failures; first=[FAIL] REQ-KPI-03 (MTBF) has zero SQL contracts and formula_coded_in_sql=False)
+[SELF-TEST PASS] Probe4_K09_Drop_Quantity_LineCost: rejected as expected (1 failures; first=[FAIL] REQ-KPI-09 explicitly retains quantity (FLD-124), unit_cost_inr (FLD-125), line_cost_inr (FLD-126), and child_parts_cost_inr per DEC-023)
+[SELF-TEST PASS] Probe5_K06_Cartesian_Child_Join: rejected as expected (2 failures; first=[FAIL] Q-KPI-06-A (REQ-KPI-06) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=['ape_service.service_assignments'])
+[SELF-TEST PASS] Probe6_Premature_Approval: rejected as expected (2 failures; first=[FAIL] Registry records management_approved_kpis == 0: actual=1)
+[SELF-TEST PASS] Probe7_BI_Reader_RBAC_Violation: rejected as expected (1 failures; first=[FAIL] Q-KPI-02-A (REQ-KPI-02) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=['ape_service.service_tickets'])
+[SELF-TEST PASS] Probe8_Retired_SMAP123: rejected as expected (2 failures; first=[FAIL] REQ-KPI-01 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=['SMAP-123'], bad_smap=['SMAP-123'], bad_src=[])
+[SELF-TEST PASS] Probe9_Mutating_SQL_DROP: rejected as expected (2 failures; first=[FAIL] SQL Contracts contain zero mutating DDL/DML/privilege statements: found=['DROP'])
+[SELF-TEST PASS] Probe10_SQL_Only_EXT07_Invented_Col: rejected as expected (1 failures; first=[FAIL] Q-KPI-04-A (REQ-KPI-04) SQL table/view/column checks pass cleanly: errors=["Invented/non-existent column 'sa.labour_cost_inr' -> resolved 'ape_service.service_assignments' has columns ['allowance_inr', 'assigned_at', 'assignment_id', 'created_at', 'engineer_id', 'site_arrival_at', 'site_departure_at', 'ticket_id', 'travel_cost_inr', 'travel_distance_km', 'visit_number', 'visit_outcome']"])
+[SELF-TEST PASS] Probe11_Track2_Positive_Leak: rejected as expected (1 failures; first=[FAIL] Track 2 token 'aureole_synth' cited strictly as excluded/prohibited: ctx='BI/scripts/qa/validate_slice4_kpi_spec.py).\n\n- KPI source pulled directly from `aureole_synth` table `v_equipment_coverage`.\n\n{"metadata": {"slice": "Batch 4 - Slice 4", "au')
+
+SELF-TEST SUMMARY: passed=11, failed=0

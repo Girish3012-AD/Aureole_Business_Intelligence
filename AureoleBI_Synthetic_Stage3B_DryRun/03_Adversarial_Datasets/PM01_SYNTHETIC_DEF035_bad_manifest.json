@@ -1,0 +1,15 @@
+{
+  "batch_id": "BATCH_20261205_999",
+  "dataset_id": "PM01",
+  "file_format": "CSV",
+  "original_filename": "PM01_SYNTHETIC_VALID.csv",
+  "file_relpath": "02_Valid_Datasets/PM01_SYNTHETIC_VALID.csv",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_999/PM01_SYNTHETIC_VALID.csv",
+  "sha256_checksum": "0000000000000000000000000000000000000000000000000000000000000000",
+  "file_size_bytes": 22740,
+  "target_entity_code": "APE",
+  "source_system_tag": "SYNTH_TEST",
+  "mc06_release_ref": "SYNTH-DRYRUN-MC06-000",
+  "received_date": "2026-12-05",
+  "data_classification": "SYNTHETIC_FIXTURE"
+}

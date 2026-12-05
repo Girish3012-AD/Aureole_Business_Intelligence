@@ -1,0 +1,150 @@
+[PASS] Slice 4 artifact exists: 03_Database_Architecture\Documentation\Batch4_Slice4_PreValidation_KPI_Specification.md
+[PASS] Slice 4 artifact exists: 03_Database_Architecture\Documentation\Batch4_Slice4_KPI_Spec_Registry.json
+[PASS] Slice 4 artifact exists: 03_Database_Architecture\SQL\03_PreValidation_KPI_Reconciliation_Contracts.sql
+[PASS] No prohibited 04_Batch_4/ directory exists
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\01_Company_Research_and_Evidence_Report.md: expected=b006f1595ac5147a..., actual=b006f1595ac5147a...
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\02_Simulated_Stakeholder_Personas.md: expected=1f14347ddb849d02..., actual=1f14347ddb849d02...
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\03_Simulated_Stakeholder_Consultation_Records.md: expected=09f55ee9752ed780..., actual=09f55ee9752ed780...
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\16_Executive_Requirements_Summary.md: expected=6612fef7976b46d0..., actual=6612fef7976b46d0...
+[PASS] Protected baseline untouched: 02_Business_Problems_and_Requirements\04_Business_Problem_and_Opportunity_Register.xlsx: expected=88ac864be1a21e4c..., actual=88ac864be1a21e4c...
+[PASS] Protected baseline untouched: 02_Business_Problems_and_Requirements\05_Comprehensive_Business_Requirements_Catalogue.xlsx: expected=da2bf298a7fa136a..., actual=da2bf298a7fa136a...
+[PASS] Protected baseline untouched: 03_Data_Requirements\06_Enterprise_Data_Source_Inventory.xlsx: expected=e2eb1bef76a45e14..., actual=e2eb1bef76a45e14...
+[PASS] Protected baseline untouched: 03_Data_Requirements\07_Field_Level_Data_Requirements.xlsx: expected=8f392ac577e91d39..., actual=8f392ac577e91d39...
+[PASS] Protected baseline untouched: 03_Database_Architecture\SQL\Database_Schema.sql: expected=75f157612e691ed7..., actual=75f157612e691ed7...
+[PASS] Protected baseline untouched: 03_Database_Architecture\Data_Dictionary\Data_Dictionary.xlsx: expected=c0f4f1350672560a..., actual=c0f4f1350672560a...
+[PASS] Slice 2 staging/RBAC SQL remains untouched: sha256=798fceccec5f785a...
+[PASS] Slice 3 gatekeeper maintains SCR_AUTHORIZATION_ENABLED = False
+[PASS] Parsed base schema (14 tables + 2 views [22/17 cols]) and Slice 2 staging (21/14 cols)
+[PASS] Registry records management_approved_kpis == 0: actual=0
+[PASS] Registry records total_kpis == 9: actual=9
+[PASS] Registry explicitly marks SMAP-123 and SMAP-125 retired/excluded
+[PASS] Exactly 9 KPIs present in exact order REQ-KPI-01..REQ-KPI-09: actual=['REQ-KPI-01', 'REQ-KPI-02', 'REQ-KPI-03', 'REQ-KPI-04', 'REQ-KPI-05', 'REQ-KPI-06', 'REQ-KPI-07', 'REQ-KPI-08', 'REQ-KPI-09']
+[PASS] REQ-KPI-01 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E4
+[PASS] REQ-KPI-01 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-01 section & epistemic status
+[PASS] REQ-KPI-01 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-01 FLD-* references valid (21 fields): invalid=[]
+[PASS] REQ-KPI-01 VR-* references valid (14 rules): invalid=[]
+[PASS] REQ-KPI-01 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-01 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-02 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E4
+[PASS] REQ-KPI-02 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-02 section & epistemic status
+[PASS] REQ-KPI-02 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-02 FLD-* references valid (12 fields): invalid=[]
+[PASS] REQ-KPI-02 VR-* references valid (5 rules): invalid=[]
+[PASS] REQ-KPI-02 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-02 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-03 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E3
+[PASS] REQ-KPI-03 preserves required epistemic status 'BLOCKED — PENDING DEFINITION': actual='BLOCKED — PENDING DEFINITION'
+[PASS] Markdown Spec documents REQ-KPI-03 section & epistemic status
+[PASS] REQ-KPI-03 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-03 FLD-* references valid (12 fields): invalid=[]
+[PASS] REQ-KPI-03 VR-* references valid (5 rules): invalid=[]
+[PASS] REQ-KPI-03 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-03 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-04 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E4
+[PASS] REQ-KPI-04 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-04 section & epistemic status
+[PASS] REQ-KPI-04 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-04 FLD-* references valid (12 fields): invalid=[]
+[PASS] REQ-KPI-04 VR-* references valid (7 rules): invalid=[]
+[PASS] REQ-KPI-04 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-04 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-05 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E4
+[PASS] REQ-KPI-05 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-05 section & epistemic status
+[PASS] REQ-KPI-05 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-05 FLD-* references valid (16 fields): invalid=[]
+[PASS] REQ-KPI-05 VR-* references valid (5 rules): invalid=[]
+[PASS] REQ-KPI-05 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-05 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-06 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E4
+[PASS] REQ-KPI-06 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-06 section & epistemic status
+[PASS] REQ-KPI-06 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-06 FLD-* references valid (51 fields): invalid=[]
+[PASS] REQ-KPI-06 VR-* references valid (10 rules): invalid=[]
+[PASS] REQ-KPI-06 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-06 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-07 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P1 - Must Have (Pilot Core), ev=E4
+[PASS] REQ-KPI-07 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-07 section & epistemic status
+[PASS] REQ-KPI-07 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-07 FLD-* references valid (22 fields): invalid=[]
+[PASS] REQ-KPI-07 VR-* references valid (10 rules): invalid=[]
+[PASS] REQ-KPI-07 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-07 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-08 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P2 - Should Have (Pilot Complete), ev=E3
+[PASS] REQ-KPI-08 preserves required epistemic status 'PROPOSED — TECHNICAL SPEC ONLY': actual='PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Markdown Spec documents REQ-KPI-08 section & epistemic status
+[PASS] REQ-KPI-08 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-08 FLD-* references valid (16 fields): invalid=[]
+[PASS] REQ-KPI-08 VR-* references valid (6 rules): invalid=[]
+[PASS] REQ-KPI-08 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-08 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-09 matches 05!KPI_Requirements priority, evidence class & 0 approval: prio=P3 - Could Have (Tier 2 / Enhancement), ev=E3
+[PASS] REQ-KPI-09 preserves required epistemic status 'CONDITIONAL TIER 2': actual='CONDITIONAL TIER 2'
+[PASS] Markdown Spec documents REQ-KPI-09 section & epistemic status
+[PASS] REQ-KPI-09 declared dependencies exist in DDL v2.0 / Slice 2 SQL: errors=[]
+[PASS] REQ-KPI-09 FLD-* references valid (22 fields): invalid=[]
+[PASS] REQ-KPI-09 VR-* references valid (9 rules): invalid=[]
+[PASS] REQ-KPI-09 REQ-* traceability valid: invalid=[]
+[PASS] REQ-KPI-09 SRC/SMAP traceability valid & SMAP-123/125 excluded: retired=[], bad_smap=[], bad_src=[]
+[PASS] REQ-KPI-03 (MTBF) has zero SQL contracts and formula_coded_in_sql=False
+[PASS] REQ-KPI-09 explicitly retains quantity (FLD-124), unit_cost_inr (FLD-125), line_cost_inr (FLD-126), and child_parts_cost_inr per DEC-023
+[PASS] Extension disposition covers exact EXT-01..EXT-10 from 07_Field_Level_Data_Requirements.xlsx
+[PASS] EXT-01..EXT-10 never promoted into base DDL v2.0: promoted=[]
+[PASS] Source-to-KPI Discrepancy Register covers D-01 through D-07: actual=['D-01', 'D-02', 'D-03', 'D-04', 'D-05', 'D-06', 'D-07']
+[PASS] SQL Contracts contain zero mutating DDL/DML/privilege statements: found=[]
+[PASS] Executable SQL contains zero unimplemented EXT-03..10 objects, Track 2 views, or MTBF expressions: forbidden_hits=[]
+[PASS] SQL Contract file defines all expected KPI query contracts and REQ-KPI-03 hold block: actual=['Q-KPI-01-A (REQ-KPI-01)', 'Q-KPI-01-B (REQ-KPI-01)', 'Q-KPI-02-A (REQ-KPI-02)', 'REQ-KPI-03 (MTBF) — HARD GOVERNANCE HOLD (EXT-09 / FLD-172 / VR-KPI-01)', 'Q-KPI-04-A (REQ-KPI-04)', 'Q-KPI-05-A (REQ-KPI-05)', 'Q-KPI-06-A (REQ-KPI-06)', 'Q-KPI-06-B (REQ-KPI-06)', 'Q-KPI-07-A (REQ-KPI-07)', 'Q-KPI-07-B (REQ-KPI-07)', 'Q-KPI-08-A (REQ-KPI-08)', 'Q-KPI-08-B (REQ-KPI-08)', 'Q-KPI-09-A (REQ-KPI-09)', 'Q-KPI-09-B (REQ-KPI-09)']
+[PASS] Q-KPI-01-A (REQ-KPI-01) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-01-A (REQ-KPI-01) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-01-A (REQ-KPI-01) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=[]
+[PASS] Q-KPI-01-B (REQ-KPI-01) has complete metadata headers & SELECT statement(s): missing=[], stmts=2
+[PASS] Q-KPI-01-B (REQ-KPI-01) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-01-B (REQ-KPI-01) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=[]
+[PASS] Q-KPI-02-A (REQ-KPI-02) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-02-A (REQ-KPI-02) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] REQ-KPI-03 SQL contract contains ZERO executable SQL statements: stmts=0
+[PASS] Q-KPI-04-A (REQ-KPI-04) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-04-A (REQ-KPI-04) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-05-A (REQ-KPI-05) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-05-A (REQ-KPI-05) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-06-A (REQ-KPI-06) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-06-A (REQ-KPI-06) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-06-A (REQ-KPI-06) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=[]
+[PASS] Q-KPI-06-B (REQ-KPI-06) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-06-B (REQ-KPI-06) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-06-B (REQ-KPI-06) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=[]
+[PASS] Q-KPI-07-A (REQ-KPI-07) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-07-A (REQ-KPI-07) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-07-A (REQ-KPI-07) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=[]
+[PASS] Q-KPI-07-B (REQ-KPI-07) has complete metadata headers & SELECT statement(s): missing=[], stmts=2
+[PASS] Q-KPI-07-B (REQ-KPI-07) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-08-A (REQ-KPI-08) has complete metadata headers & SELECT statement(s): missing=[], stmts=2
+[PASS] Q-KPI-08-A (REQ-KPI-08) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-08-B (REQ-KPI-08) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-08-B (REQ-KPI-08) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-08-B (REQ-KPI-08) EXECUTION_ROLE ape_bi_reader respects Slice 2 SELECT grants: ungranted=[]
+[PASS] Q-KPI-09-A (REQ-KPI-09) has complete metadata headers & SELECT statement(s): missing=[], stmts=1
+[PASS] Q-KPI-09-A (REQ-KPI-09) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-09-B (REQ-KPI-09) has complete metadata headers & SELECT statement(s): missing=[], stmts=2
+[PASS] Q-KPI-09-B (REQ-KPI-09) SQL table/view/column checks pass cleanly: errors=[]
+[PASS] Q-KPI-06-A (REQ-KPI-06) avoids Cartesian join against raw child tables by querying v_ticket_cost_summary
+[PASS] Q-KPI-06-B (REQ-KPI-06) avoids Cartesian join against raw child tables by querying v_ticket_cost_summary
+[PASS] REQ-KPI-09 SQL contracts retain quantity, unit_cost_inr, line_cost_inr, and child_parts_cost_inr
+[PASS] Track 2 token 'AureoleBI_Project_Handover' cited strictly as excluded/prohibited: ctx='ts/ingestion/contracts.py).\n> - **Dual-Track Isolation (`DEC-016`):** Track 2 (`AureoleBI_Project_Handover/` / `aureole_synth` `12` KPI queries and illustrative ROI) is strictly excluded'
+[PASS] Track 2 token 'AureoleBI_Project_Handover' cited strictly as excluded/prohibited: ctx='etired_smap_ids_excluded": ["SMAP-123", "SMAP-125"], "excluded_track2_paths": ["AureoleBI_Project_Handover/", "aureole_synth"], "epistemic_status_tiers": ["PROPOSED — TECHNICAL SPEC ONLY'
+[PASS] Track 2 token 'aureole_synth' cited strictly as excluded/prohibited: ctx='**Dual-Track Isolation (`DEC-016`):** Track 2 (`AureoleBI_Project_Handover/` / `aureole_synth` `12` KPI queries and illustrative ROI) is strictly excluded and never referenc'
+[PASS] Track 2 token 'aureole_synth' cited strictly as excluded/prohibited: ctx='AP-123", "SMAP-125"], "excluded_track2_paths": ["AureoleBI_Project_Handover/", "aureole_synth"], "epistemic_status_tiers": ["PROPOSED — TECHNICAL SPEC ONLY", "BLOCKED — PEND'
+[PASS] Retired mapping 'SMAP-123' cited strictly as retired/excluded: ctx=' referenced as APE metric proof.\n> - **Retired Mappings:** `SMAP-123` and `SMAP-125` remain permanently retired and excluded from all KPI traceabili'
+[PASS] Retired mapping 'SMAP-123' cited strictly as retired/excluded: ctx='-006, SMAP-008, SMAP-010, SMAP-099` (`SRC-01, 02, 03, 21`; `SMAP-123`/`125` excluded); Rules `VR-PK-01/02`, `VR-REF-01/02`, `VR-CUST-01..03`, `VR-EQ'
+[PASS] Retired mapping 'SMAP-123' cited strictly as retired/excluded: ctx='rce-field retention (`quantity`, `line_cost_inr`), retired `SMAP-123`/`125` exclusion, Track 2 isolation, `EXT-03`–`10` non-promotion, and `10/10` p'
+[PASS] Retired mapping 'SMAP-123' cited strictly as retired/excluded: ctx='d_kpis": 0, "total_kpis": 9, "retired_smap_ids_excluded": ["SMAP-123", "SMAP-125"], "excluded_track2_paths": ["AureoleBI_Project_Handover/", "aureol'
+[PASS] Retired mapping 'SMAP-125' cited strictly as retired/excluded: ctx='APE metric proof.\n> - **Retired Mappings:** `SMAP-123` and `SMAP-125` remain permanently retired and excluded from all KPI traceability.\n\n---\n\n## 1.'
+[PASS] Retired mapping 'SMAP-125' cited strictly as retired/excluded: ctx='"total_kpis": 9, "retired_smap_ids_excluded": ["SMAP-123", "SMAP-125"], "excluded_track2_paths": ["AureoleBI_Project_Handover/", "aureole_synth"], "'
+[PASS] Markdown internal file:// links resolve cleanly: total=19, broken=[]
+
+SUMMARY: passed=148, failed=0

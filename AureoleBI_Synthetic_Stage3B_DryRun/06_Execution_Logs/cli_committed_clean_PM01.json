@@ -1,0 +1,52 @@
+{
+  "command": "gatekeep",
+  "gate_version": "slice3-1.1",
+  "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+  "outcome": "PASS_ZERO_PII",
+  "receipt": {
+    "accepted": true,
+    "actual_sha256": "335548225ab9921f4a4f1f56dc401c626062073d0036d201ecab7b3d250c6a40",
+    "batch_id": "BATCH_20261205_001",
+    "data_classification": "SYNTHETIC_FIXTURE",
+    "dataset_id": "PM01",
+    "errors": [],
+    "file_format": "CSV",
+    "file_size_bytes": 590,
+    "mc06_release_ref": "SYNTH-MC06-001",
+    "original_filename": "PM01_BATCH_20261205_001_33554822.csv",
+    "raw_storage_relpath": "data/raw/BATCH_20261205_001/PM01_BATCH_20261205_001_33554822.csv",
+    "received_date": "2026-12-05",
+    "resolved_path": "D:\\AureoleBI\\scripts\\ingestion\\fixtures\\clean\\PM01_BATCH_20261205_001_33554822.csv",
+    "scr_override_ref": null,
+    "source_system_tag": "SYNTH_ERP_FIXTURE",
+    "status": "RECEIPT_VERIFIED"
+  },
+  "receipt_register_row": {
+    "Anonymisation Verified (CP-02)?": "YES",
+    "Authorised By (MC-06)": "SYNTH-MC06-001",
+    "Batch ID": "BATCH_20261205_001",
+    "Column Count": 17,
+    "Dataset ID (PMxx / DS-APE-xx)": "PM01 / DS-APE-01",
+    "Entity": "APE",
+    "Format": "CSV",
+    "Ingestion Status": "PASS_ZERO_PII",
+    "Notes": "Classification=SYNTHETIC_FIXTURE",
+    "Received Date": "2026-12-05",
+    "Received Filename": "PM01_BATCH_20261205_001_33554822.csv",
+    "Row Count": 2,
+    "SHA-256 Checksum": "335548225ab9921f4a4f1f56dc401c626062073d0036d201ecab7b3d250c6a40",
+    "Source System (MC-03)": "SYNTH_ERP_FIXTURE",
+    "Storage Location (Restricted)": "data/raw/BATCH_20261205_001/PM01_BATCH_20261205_001_33554822.csv"
+  },
+  "scan": {
+    "column_count": 17,
+    "dataset_id": "PM01",
+    "file_format": "CSV",
+    "flagged_row_count": 0,
+    "row_count": 2,
+    "sql_quarantine_payload": null,
+    "status": "PASS_ZERO_PII",
+    "total_violation_hits": 0,
+    "violations": []
+  }
+}

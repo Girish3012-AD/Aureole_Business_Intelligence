@@ -1,0 +1,180 @@
+[PASS] Management record exists: 00_Project_Management\Master_Roadmap.xlsx
+[PASS] Management record exists: 00_Project_Management\Project_Status.md
+[PASS] Management record exists: 00_Project_Management\Remaining_Work_Register.md
+[PASS] Management record exists: 00_Project_Management\Decision_Log.md
+[PASS] Master_Roadmap.xlsx sheet names & order: actual=['Master_Roadmap', 'Dual_Track_Boundary']
+[PASS] Master_Roadmap.xlsx all worksheets visible: hidden=[]
+[PASS] Master_Roadmap.xlsx exact 6 live formulas present: expected=6, actual=6
+[PASS] Master_Roadmap!B25:B30 formulas located strictly in expected cells without relocation or extras: expected=[('Master_Roadmap', 25, 2), ('Master_Roadmap', 26, 2), ('Master_Roadmap', 27, 2), ('Master_Roadmap', 28, 2), ('Master_Roadmap', 29, 2), ('Master_Roadmap', 30, 2)], actual=[('Master_Roadmap', 25, 2), ('Master_Roadmap', 26, 2), ('Master_Roadmap', 27, 2), ('Master_Roadmap', 28, 2), ('Master_Roadmap', 29, 2), ('Master_Roadmap', 30, 2)]
+[PASS] Master_Roadmap!B25 exact formula expression: expected='=COUNTA(A2:A11)', actual='=COUNTA(A2:A11)'
+[PASS] Master_Roadmap!B25 cached calculated result: expected=10, actual=10
+[PASS] Master_Roadmap!B26 exact formula expression: expected='=COUNTIF(D2:D11,"COMPLETE*")', actual='=COUNTIF(D2:D11,"COMPLETE*")'
+[PASS] Master_Roadmap!B26 cached calculated result: expected=3, actual=3
+[PASS] Master_Roadmap!B27 exact formula expression: expected='=COUNTIF(D2:D11,"BLOCKED")', actual='=COUNTIF(D2:D11,"BLOCKED")'
+[PASS] Master_Roadmap!B27 cached calculated result: expected=1, actual=1
+[PASS] Master_Roadmap!B28 exact formula expression: expected='=COUNTIF(D2:D11,"NOT STARTED")', actual='=COUNTIF(D2:D11,"NOT STARTED")'
+[PASS] Master_Roadmap!B28 cached calculated result: expected=6, actual=6
+[PASS] Master_Roadmap!B29 exact formula expression: expected='=COUNTIF(D15:D17,"COMPLETE*")', actual='=COUNTIF(D15:D17,"COMPLETE*")'
+[PASS] Master_Roadmap!B29 cached calculated result: expected=3, actual=3
+[PASS] Master_Roadmap!B30 exact formula expression: expected='=COUNTA(A18:A21)', actual='=COUNTA(A18:A21)'
+[PASS] Master_Roadmap!B30 cached calculated result: expected=4, actual=4
+[PASS] Master_Roadmap.xlsx cached formula values & zero errors: uncached=[], errs=[]
+[PASS] Master_Roadmap.xlsx clean OOXML widths: grp=[], miss=[], col13=[]
+[PASS] Master_Roadmap.xlsx visible wrapped unclipped rows: hid=[], unwrap=[], clips=[]
+[PASS] Master_Roadmap.xlsx read-only Excel COM recalculation: Excel COM v16.0: formulas=6, errors=[], b25_b30_mismatches=[]
+[PASS] Master_Roadmap!A2:A11 preserves Stage 1..Stage 9 hierarchy: actual=['Stage 1', 'Stage 2', 'Stage 3A', 'Stage 3B', 'Stage 4', 'Stage 5', 'Stage 6', 'Stage 7', 'Stage 8', 'Stage 9']
+[PASS] Master_Roadmap Stage 1 COMPLETE
+[PASS] Master_Roadmap Stage 2 COMPLETE
+[PASS] Master_Roadmap Stage 3A Technical PG 16.14 PASS
+[PASS] Master_Roadmap Stage 3B BLOCKED
+[PASS] Master_Roadmap Stage 4 NOT STARTED: actual=NOT STARTED
+[PASS] Master_Roadmap Stage 5 NOT STARTED: actual=NOT STARTED
+[PASS] Master_Roadmap Stage 6 NOT STARTED: actual=NOT STARTED
+[PASS] Master_Roadmap Stage 7 NOT STARTED: actual=NOT STARTED
+[PASS] Master_Roadmap Stage 8 NOT STARTED: actual=NOT STARTED
+[PASS] Master_Roadmap Stage 9 NOT STARTED: actual=NOT STARTED
+[PASS] Master_Roadmap Batch 4 Slices 1-4 in sequential order: slices={'Slice 1': (18, 'APPROVED SCOPE — FORMALLY ACCEPTED & CLOSED (139/139 QA PASS)'), 'Slice 2': (19, 'APPROVED SCOPE — ACCEPTED & CLOSED (DEC-022; 14/14 PG 16.14 PASS)'), 'Slice 3': (20, 'APPROVED SCOPE — ACCEPTED & CLOSED (DEC-023; 62/62 PYTEST, 17/17 CLI)'), 'Slice 4': (21, 'APPROVED SCOPE — ACCEPTED & CLOSED (DEC-024; 148/148 QA, 11/11 SELF-TEST)')}
+[PASS] Master_Roadmap Batch 4 Slice 1 remains ACCEPTED & CLOSED (139/139): actual=APPROVED SCOPE — FORMALLY ACCEPTED & CLOSED (139/139 QA PASS)
+[PASS] Master_Roadmap Batch 4 Slice 2 reflects ACCEPTED & CLOSED (DEC-022): actual=APPROVED SCOPE — ACCEPTED & CLOSED (DEC-022; 14/14 PG 16.14 PASS)
+[PASS] Master_Roadmap Batch 4 Slice 3 reflects ACCEPTED & CLOSED (DEC-023): actual=APPROVED SCOPE — ACCEPTED & CLOSED (DEC-023; 62/62 PYTEST, 17/17 CLI)
+[PASS] Master_Roadmap Batch 4 Slice 4 reflects ACCEPTED & CLOSED (DEC-024): actual=APPROVED SCOPE — ACCEPTED & CLOSED (DEC-024; 148/148 QA, 11/11 SELF-TEST)
+[PASS] Dual_Track_Boundary preserves Track 1 & Track 2 isolation
+[PASS] Upstream Data_Collection_Tracker confirms all 6 MCs remain PENDING: statuses={'MC-01': 'PENDING MANAGEMENT RESPONSE', 'MC-02': 'PENDING MANAGEMENT RESPONSE', 'MC-03': 'PENDING MANAGEMENT RESPONSE', 'MC-04': 'PENDING MANAGEMENT RESPONSE', 'MC-05': 'PENDING MANAGEMENT RESPONSE', 'MC-06': 'PENDING MANAGEMENT RESPONSE'}
+[PASS] Upstream Data_Collection_Tracker confirms 0 company files received: dates=['', '', '', '', '', '']
+[PASS] Master_Roadmap.xlsx covers MC-01..MC-06 pending gates
+[PASS] Master_Roadmap.xlsx does not misrepresent MC-01..06 as approved: hits=[]
+[PASS] Master_Roadmap.xlsx explicitly maintains Stage 3B BLOCKED status
+[PASS] Master_Roadmap.xlsx has zero false Stage 3B unblocked claims: hits=[]
+[PASS] Master_Roadmap.xlsx does not report company files received or ingestion complete: context=' + Pilot mandate + Authorised PM01/PM06/PM05 samples (0 received) + Documentary PM04 + Gov/Rol'
+[PASS] Master_Roadmap.xlsx maintains Track 1 vs Track 2 distinction
+[PASS] Master_Roadmap.xlsx mentions retired SMAP-123 strictly as retired/excluded: ctx='iation.py: 30 SRCs, 195 active SMAPs w/ SMAP-123/125 retired, 174 FLDs, 48 unmixed 9-cat rules, 91/91 QA PASS; commit '
+[PASS] Master_Roadmap.xlsx mentions retired SMAP-123 strictly as retired/excluded: ctx='company files received (PM01/06/05/04); SMAP-123 & SMAP-125 permanently retired\t03_Data_Requirements/ (06, 07, Reports'
+[PASS] Master_Roadmap.xlsx mentions retired SMAP-123 strictly as retired/excluded: ctx='re; strict CP-01..04 & MC-01..06 gates; SMAP-123 & SMAP-125 retired; zero prod deploy, ingestion, or Git push authoris'
+[PASS] Master_Roadmap.xlsx mentions retired SMAP-125 strictly as retired/excluded: ctx='es received (PM01/06/05/04); SMAP-123 & SMAP-125 permanently retired\t03_Data_Requirements/ (06, 07, Reports) + validat'
+[PASS] Master_Roadmap.xlsx mentions retired SMAP-125 strictly as retired/excluded: ctx='CP-01..04 & MC-01..06 gates; SMAP-123 & SMAP-125 retired; zero prod deploy, ingestion, or Git push authorised\nTrack 2 '
+[PASS] Master_Roadmap.xlsx explicitly preserves SMAP-123/SMAP-125 retirement rule
+[PASS] Master_Roadmap.xlsx lists Batch 4 Slices 1-4 sequentially: rows=['Batch 4 - Slice 1', 'Batch 4 - Slice 2', 'Batch 4 - Slice 3', 'Batch 4 - Slice 4']
+[PASS] Master_Roadmap.xlsx marks upstream errata deferred
+[PASS] Master_Roadmap.xlsx restricts PostgreSQL execution to isolated PG 16.14
+[PASS] Project_Status.md explicitly lists MC-01 through MC-06: missing=[]
+[PASS] Project_Status.md does not misrepresent MC-01..06 as approved: hits=[]
+[PASS] Project_Status.md explicitly maintains Stage 3B BLOCKED status
+[PASS] Project_Status.md has zero false Stage 3B unblocked claims: hits=[]
+[PASS] Project_Status.md does not report company files received or ingestion complete
+[PASS] Project_Status.md maintains Track 1 vs Track 2 distinction
+[PASS] Project_Status.md mentions retired SMAP-123 strictly as retired/excluded: ctx='195 active SMAP rows (SMAP-001–197 with SMAP-123 & SMAP-125 retired), 174 field requirements (FLD-001–174: 130 DDL + 1'
+[PASS] Project_Status.md mentions retired SMAP-125 strictly as retired/excluded: ctx='SMAP rows (SMAP-001–197 with SMAP-123 & SMAP-125 retired), 174 field requirements (FLD-001–174: 130 DDL + 15 view + 14'
+[PASS] Project_Status.md explicitly preserves SMAP-123/SMAP-125 retirement rule
+[PASS] Project_Status.md lists Batch 4 Slices 1-4 sequentially: found=['Slice 1', 'Slice 2', 'Slice 3', 'Slice 4']
+[PASS] Project_Status.md marks upstream errata deferred
+[PASS] Project_Status.md restricts PostgreSQL execution to isolated PG 16.14
+[PASS] Remaining_Work_Register.md explicitly lists MC-01 through MC-06: missing=[]
+[PASS] Remaining_Work_Register.md does not misrepresent MC-01..06 as approved: hits=[]
+[PASS] Remaining_Work_Register.md explicitly maintains Stage 3B BLOCKED status
+[PASS] Remaining_Work_Register.md has zero false Stage 3B unblocked claims: hits=[]
+[PASS] Remaining_Work_Register.md does not report company files received or ingestion complete
+[PASS] Remaining_Work_Register.md maintains Track 1 vs Track 2 distinction
+[PASS] Remaining_Work_Register.md mentions retired SMAP-123 strictly as retired/excluded: ctx='quirements approved, 0/9 KPIs approved, SMAP-123 & SMAP-125 permanently retired):\n\n| Item ID | Gate / Deliverable | Cu'
+[PASS] Remaining_Work_Register.md mentions retired SMAP-123 strictly as retired/excluded: ctx='ureole business estimates, and preserve SMAP-123 & SMAP-125 retired without reuse.\n'
+[PASS] Remaining_Work_Register.md mentions retired SMAP-125 strictly as retired/excluded: ctx='approved, 0/9 KPIs approved, SMAP-123 & SMAP-125 permanently retired):\n\n| Item ID | Gate / Deliverable | Current Statu'
+[PASS] Remaining_Work_Register.md mentions retired SMAP-125 strictly as retired/excluded: ctx='ness estimates, and preserve SMAP-123 & SMAP-125 retired without reuse.\n'
+[PASS] Remaining_Work_Register.md explicitly preserves SMAP-123/SMAP-125 retirement rule
+[PASS] Remaining_Work_Register.md lists Batch 4 Slices 1-4 sequentially: found=['Slice 1', 'Slice 2', 'Slice 3', 'Slice 4']
+[PASS] Remaining_Work_Register.md marks upstream errata deferred
+[PASS] Remaining_Work_Register.md restricts PostgreSQL execution to isolated PG 16.14
+[PASS] Decision_Log.md explicitly lists MC-01 through MC-06: missing=[]
+[PASS] Decision_Log.md does not misrepresent MC-01..06 as approved: hits=[]
+[PASS] Decision_Log.md explicitly maintains Stage 3B BLOCKED status
+[PASS] Decision_Log.md has zero false Stage 3B unblocked claims: hits=[]
+[PASS] Decision_Log.md does not report company files received or ingestion complete: context='& company data exports (PM01, PM06, PM05, documentary PM04) remain pending (0 received). |\n| DEC-021 | 2026-12-03 | '
+[PASS] Decision_Log.md maintains Track 1 vs Track 2 distinction
+[PASS] Decision_Log.md mentions retired SMAP-123 strictly as retired/excluded: ctx='s NOT unblock Stage 3B (BLOCKED), keeps SMAP-123 & SMAP-125 permanently retired, isolates Track 2 (AureoleBI_Project_H'
+[PASS] Decision_Log.md mentions retired SMAP-123 strictly as retired/excluded: ctx='tary PM04), 0/52 requirements approved, SMAP-123 & SMAP-125 retired, upstream errata deferred, Track 1/Track 2 segrega'
+[PASS] Decision_Log.md mentions retired SMAP-123 strictly as retired/excluded: ctx='s received, 0/52 requirements approved, SMAP-123 & SMAP-125 retired/excluded, upstream errata deferred, Track 1/Track '
+[PASS] Decision_Log.md mentions retired SMAP-123 strictly as retired/excluded: ctx='EXT-10 remain blocked/flagged PROPOSED, SMAP-123 & SMAP-125 retired/excluded, upstream errata deferred, Track 1/Track '
+[PASS] Decision_Log.md mentions retired SMAP-123 strictly as retired/excluded: ctx='EM-TECH-02) remain documented/deferred, SMAP-123 & SMAP-125 retired/excluded, Track 1/Track 2 segregated (AureoleBI_Pr'
+[PASS] Decision_Log.md mentions retired SMAP-125 strictly as retired/excluded: ctx='ck Stage 3B (BLOCKED), keeps SMAP-123 & SMAP-125 permanently retired, isolates Track 2 (AureoleBI_Project_Handover/), '
+[PASS] Decision_Log.md mentions retired SMAP-125 strictly as retired/excluded: ctx=' 0/52 requirements approved, SMAP-123 & SMAP-125 retired, upstream errata deferred, Track 1/Track 2 segregated, and Po'
+[PASS] Decision_Log.md mentions retired SMAP-125 strictly as retired/excluded: ctx=' 0/52 requirements approved, SMAP-123 & SMAP-125 retired/excluded, upstream errata deferred, Track 1/Track 2 segregate'
+[PASS] Decision_Log.md mentions retired SMAP-125 strictly as retired/excluded: ctx='in blocked/flagged PROPOSED, SMAP-123 & SMAP-125 retired/excluded, upstream errata deferred, Track 1/Track 2 segregate'
+[PASS] Decision_Log.md mentions retired SMAP-125 strictly as retired/excluded: ctx=' remain documented/deferred, SMAP-123 & SMAP-125 retired/excluded, Track 1/Track 2 segregated (AureoleBI_Project_Hando'
+[PASS] Decision_Log.md explicitly preserves SMAP-123/SMAP-125 retirement rule
+[PASS] Decision_Log.md lists Batch 4 Slices 1-4 sequentially: positions=[9596, 9627, 9676, 9726]
+[PASS] Decision_Log.md marks upstream errata deferred
+[PASS] Decision_Log.md restricts PostgreSQL execution to isolated PG 16.14
+[PASS] Decision_Log.md contains sequential DEC-001 through DEC-025: missing=[]
+[PASS] DEC-005 clarifies PG 16.14 validation & MC-03 pending
+[PASS] DEC-007 marked SUPERSEDED by DEC-018
+[PASS] DEC-013 status line marked superseded by DEC-018
+[PASS] DEC-014 OPEN status marked superseded by DEC-018
+[PASS] DEC-015 marked SUPERSEDED by DEC-018
+[PASS] DEC-017 OPEN clause marked superseded by DEC-018
+[PASS] DEC-020 records 4-slice scope approval
+[PASS] DEC-020 records existing-folder convention / no 04_Batch_4
+[PASS] DEC-020 records approved management registry updates
+[PASS] DEC-020 records upstream errata deferred
+[PASS] DEC-020 records isolated PostgreSQL 16.14 testing rule
+[PASS] DEC-020 enforces sequential execution & per-slice review
+[PASS] DEC-020 clarifies scope approval does not approve business requirements
+[PASS] DEC-020 clarifies Stage 3B remains blocked
+[PASS] DEC-020 prohibits prod deploy, real-data ingestion, and Git push
+[PASS] DEC-020 records verified execution date
+[PASS] DEC-021 preserves Slice 1 historical 124/124 & reconciled 139/139 acceptance
+[PASS] DEC-022 preserves Slice 2 ACCEPTED & CLOSED with commit b161c69...
+[PASS] DEC-022 preserves Track 1 onboarding package commit a8e39d2...
+[PASS] DEC-022 preserves historical Slice 3 APPROVED SCOPE — IN PROGRESS
+[PASS] DEC-022 restricts Slice 3 to PM01/PM04/PM05/PM06 & rejects PM11/PM12 absent SCR
+[PASS] DEC-022 preserves historical synthetic-only Slice 3 and Slice 4 NOT STARTED
+[PASS] DEC-023 preserves Slice 3 ACCEPTED & CLOSED with commits 61473e0... & 6709d34...
+[PASS] DEC-023 preserves historical Slice 4 AUTHORIZED TO START
+[PASS] DEC-023 preserves quantity & line_cost_inr source fields for REQ-KPI-09
+[PASS] DEC-023 keeps Slice 4 restricted to pre-validation KPI spec & prohibits dashboards
+[PASS] DEC-024 records Slice 4 ACCEPTED & CLOSED with commit 10d5d9c... & parent 42cf494...
+[PASS] DEC-024 records Slice 4 post-commit QA & baseline evidence
+[PASS] DEC-024 preserves proposed specs and MTBF zero-SQL hard hold
+[PASS] DEC-024 preserves REQ-KPI-09 CONDITIONAL TIER 2 disabled status and retained source fields
+[PASS] DEC-024 clarifies closure does not approve any KPI (0/9) or requirement (0/52)
+[PASS] DEC-024 preserves Stage 3B BLOCKED, Stage 5 NOT STARTED, and narrow next authorized scope
+[PASS] DEC-025 records approved documentation-only governance errata (G-02..G-06, S-01..S-03)
+[PASS] DEC-025 preserves unchanged MC/REQ/KPI/Stage/baseline statuses
+[PASS] DEC-025 documents external audit & scratch script provenance accurately
+[PASS] Project_Status.md internal file:// links valid: total=16, broken=[]
+[PASS] Remaining_Work_Register.md internal file:// links valid: total=13, broken=[]
+[PASS] Decision_Log.md internal file:// links valid: total=6, broken=[]
+[PASS] Schema 14 tables reflected
+[PASS] Schema 130 columns reflected
+[PASS] Schema 16 FKs reflected
+[PASS] Schema 15 reporting indexes reflected
+[PASS] Schema 2 views reflected
+[PASS] Schema 4 triggers reflected
+[PASS] PG 16.14 17/17 test groups reflected
+[PASS] Batch 2 52 requirements reflected
+[PASS] Batch 3 195 active SMAP rows reflected
+[PASS] Batch 3 174 field requirements reflected
+[PASS] Batch 3 91/91 QA history reflected
+[PASS] Project_Status.md synchronized with DEC-022..DEC-024, commit hashes, Slice 1-4 closures, KPI statuses, and 0/9 guard
+[PASS] Remaining_Work_Register.md synchronized with DEC-022..DEC-024, commit hashes, Slice 1-4 closures, KPI statuses, and 0/9 guard
+[PASS] Remaining_Work_Register.md documents unresolved Track 2 historical caveats
+[PASS] Remaining_Work_Register.md preserves REM-TECH-01
+[PASS] Remaining_Work_Register.md preserves REM-TECH-02
+[PASS] Remaining_Work_Register.md preserves REM-DOC-01
+[PASS] Remaining_Work_Register.md preserves REM-DOC-02
+[PASS] Project_Charter.md §5 Track 1 aligns 9 root directories & PG 16.14 PASS (DEC-025)
+[PASS] Immediate_Execution_Summary.md starts with 2026-12-02 snapshot notice (DEC-025): actual='> Snapshot as of 2026-12-02. Current state: see Project_Status.md.'
+[PASS] Workspace_Inspection_Report.md starts with 2026-12-02 snapshot notice (DEC-025): actual='> Snapshot as of 2026-12-02. Current state: see Project_Status.md.'
+[PASS] Management_Walkthrough_Guide.md starts with 2026-12-02 snapshot notice (DEC-025): actual='> Snapshot as of 2026-12-02. Current state: see Project_Status.md.'
+[PASS] Management_Meeting_Agenda.md starts with 2026-12-02 snapshot notice (DEC-025): actual='> Snapshot as of 2026-12-02. Current state: see Project_Status.md.'
+[PASS] Stakeholder_Responsibility_Matrix.md starts with 2026-12-02 snapshot notice (DEC-025): actual='> Snapshot as of 2026-12-02. Current state: see Project_Status.md.'
+[PASS] No prohibited 04_Batch_4 directory created
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\01_Company_Research_and_Evidence_Report.md: sha256=b006f1595ac5147a...
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\02_Simulated_Stakeholder_Personas.md: sha256=1f14347ddb849d02...
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\03_Simulated_Stakeholder_Consultation_Records.md: sha256=09f55ee9752ed780...
+[PASS] Protected baseline untouched: 01_Requirements_and_Stakeholders\16_Executive_Requirements_Summary.md: sha256=6612fef7976b46d0...
+[PASS] Protected baseline untouched: 02_Business_Problems_and_Requirements\04_Business_Problem_and_Opportunity_Register.xlsx: sha256=88ac864be1a21e4c...
+[PASS] Protected baseline untouched: 02_Business_Problems_and_Requirements\05_Comprehensive_Business_Requirements_Catalogue.xlsx: sha256=da2bf298a7fa136a...
+[PASS] Protected baseline untouched: 03_Data_Requirements\06_Enterprise_Data_Source_Inventory.xlsx: sha256=e2eb1bef76a45e14...
+[PASS] Protected baseline untouched: 03_Data_Requirements\07_Field_Level_Data_Requirements.xlsx: sha256=8f392ac577e91d39...
+[PASS] Protected baseline untouched: 03_Database_Architecture\SQL\Database_Schema.sql: sha256=75f157612e691ed7...
+[PASS] Protected baseline untouched: 03_Database_Architecture\Data_Dictionary\Data_Dictionary.xlsx: sha256=c0f4f1350672560a...
+
+SUMMARY: passed=178, failed=0

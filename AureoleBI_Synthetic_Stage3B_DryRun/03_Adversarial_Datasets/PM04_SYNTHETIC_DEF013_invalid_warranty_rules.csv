@@ -1,0 +1,3 @@
+warranty_policy_id,model_type,standard_warranty_months,parts_covered,labour_covered,travel_covered,consumables_excluded,exclusions_summary,effective_from,effective_to,active_flag
+WPOL_SYN_BAD1,Horizontal Autoclave,180,True,True,False,True,Over max 120m,2025-01-01,2026-01-01,True
+WPOL_SYN_BAD2,Vertical Autoclave,12,True,True,False,True,Inverted window,2026-06-01,2026-01-01,True

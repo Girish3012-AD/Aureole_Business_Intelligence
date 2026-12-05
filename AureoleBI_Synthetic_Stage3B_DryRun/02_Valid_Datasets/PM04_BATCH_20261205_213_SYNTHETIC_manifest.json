@@ -1,0 +1,17 @@
+{
+  "batch_id": "BATCH_20261205_213",
+  "data_classification": "SYNTHETIC_FIXTURE",
+  "dataset_id": "PM04",
+  "file_format": "PDF",
+  "file_relpath": "02_Valid_Datasets/PM04_BATCH_20261205_213_038d12e2.pdf",
+  "file_size_bytes": 825,
+  "mc06_release_ref": "SYNTH-DRYRUN-MC06-000",
+  "notes": "Mock PM04 documentary policy WPOL_SYN_13",
+  "original_filename": "PM04_BATCH_20261205_213_038d12e2.pdf",
+  "raw_storage_relpath": "data/raw/BATCH_20261205_213/PM04_BATCH_20261205_213_038d12e2.pdf",
+  "received_date": "2026-12-05",
+  "sha256_checksum": "038d12e25e903ea6bf2804679d0435f33ce31642d68e5e6bcc40ff98fece0202",
+  "source_system_tag": "SYNTH_POLICY_DOC_SIM",
+  "target_entity_code": "APE",
+  "workstream_classification": "WORKSTREAM A - SYNTHETIC STAGE 3B DRY RUN"
+}

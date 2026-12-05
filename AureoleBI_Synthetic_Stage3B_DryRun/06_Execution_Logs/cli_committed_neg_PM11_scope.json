@@ -1,0 +1,45 @@
+{
+  "command": "gatekeep",
+  "gate_version": "slice3-1.1",
+  "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+  "outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+  "receipt": {
+    "accepted": false,
+    "actual_sha256": null,
+    "batch_id": "BATCH_20261205_902",
+    "data_classification": "SYNTHETIC_FIXTURE",
+    "dataset_id": "PM11",
+    "errors": [
+      "UNAPPROVED_DATASET_NO_GOVERNED_SCR: 'PM11' is excluded under Track 1 Gate 3; no authoritative SCR approval source is active and arbitrary --approved-scr values are rejected",
+      "Extension '.csv' is not supported for declared dataset_id"
+    ],
+    "file_format": "CSV",
+    "file_size_bytes": null,
+    "mc06_release_ref": "SYNTH-MC06-902",
+    "original_filename": "PM11_BATCH_20261205_902_e32f70cb.csv",
+    "raw_storage_relpath": "data/raw/BATCH_20261205_902/PM11_BATCH_20261205_902_e32f70cb.csv",
+    "received_date": "2026-12-05",
+    "resolved_path": null,
+    "scr_override_ref": null,
+    "source_system_tag": "SYNTH_ENG_CSV",
+    "status": "REJECTED_CONTRACT_OR_RECEIPT"
+  },
+  "receipt_register_row": {
+    "Anonymisation Verified (CP-02)?": "NO",
+    "Authorised By (MC-06)": "SYNTH-MC06-902",
+    "Batch ID": "BATCH_20261205_902",
+    "Column Count": 0,
+    "Dataset ID (PMxx / DS-APE-xx)": "PM11 / DS-APE-11 (REJECTED)",
+    "Entity": "APE",
+    "Format": "CSV",
+    "Ingestion Status": "REJECTED_CONTRACT_OR_RECEIPT",
+    "Notes": "Classification=SYNTHETIC_FIXTURE",
+    "Received Date": "2026-12-05",
+    "Received Filename": "PM11_BATCH_20261205_902_e32f70cb.csv",
+    "Row Count": 0,
+    "SHA-256 Checksum": "",
+    "Source System (MC-03)": "SYNTH_ENG_CSV",
+    "Storage Location (Restricted)": "data/raw/BATCH_20261205_902/PM11_BATCH_20261205_902_e32f70cb.csv"
+  },
+  "scan": null
+}

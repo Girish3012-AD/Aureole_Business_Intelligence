@@ -1,0 +1,58 @@
+Source_ID,Source_Field,Map_ID,Target_Column,DDL_Type,Nullable,Role,Transformation_and_Validation,Spec_vs_DDL_Status
+PM01,unit_id,MAP-046,ape_service.equipment_master.unit_id,VARCHAR(30),NO,PK,TRIM(UPPER(unit_id)); VR-EQP-01 dup check; chk_equip_text_nonblank,Exact DDL/Spec match (case dup normalized in staging: CF-08)
+PM01,model_type,MAP-047,ape_service.equipment_master.model_type,VARCHAR(60),NO,ATTR,TRIM(model_type); chk_equip_text_nonblank,Aligned
+PM01,product_family,MAP-048,ape_service.equipment_master.product_family,VARCHAR(40),NO,ATTR,TRIM(product_family); chk_equip_text_nonblank,Aligned
+PM01,chamber_capacity_liters,MAP-049,ape_service.equipment_master.chamber_capacity_liters,INTEGER,YES,ATTR,Positive integer or NULL; chk_capacity_positive,Aligned
+PM01,control_type,MAP-050,ape_service.equipment_master.control_type,VARCHAR(30),NO,ATTR,Blank -> Unknown; chk_equip_text_nonblank,Aligned
+PM01,customer_id,MAP-026/051,ape_service.customer_reference.customer_id;equipment_master.customer_id,VARCHAR(20),NO,PK/FK,^CUST_[A-Za-z0-9_-]+$; ANON-01 mandatory,CF-01: Spec prose VARCHAR(30) overridden by DDL VARCHAR(20)
+PM01,client_segment,MAP-027,ape_service.customer_reference.client_segment,VARCHAR(40),NO,FK,ref_client_segments; unmapped -> UNCLASSIFIED + WARNING,Aligned
+PM01,region,MAP-028,ape_service.customer_reference.region,VARCHAR(50),NO,ATTR,Coarse geo only (no PIN/phone); blank -> Unknown,CF-02: Spec VARCHAR(40) vs DDL VARCHAR(50)
+PM01,state_or_country,MAP-029,ape_service.customer_reference.state_or_country,VARCHAR(60),NO,ATTR,Coarse geo only; ANON-02 PIN/phone scan,Aligned
+PM01,warranty_policy_id,MAP-052,ape_service.equipment_master.warranty_policy_id,VARCHAR(20),YES,FK,FK -> warranty_reference,CF-03: Spec VARCHAR(30) vs DDL VARCHAR(20)
+PM01,manufacturing_year,MAP-053,ape_service.equipment_master.manufacturing_year,SMALLINT,YES,ATTR,1995..2035; chk_mfg_year,Aligned
+PM01,dispatch_date,MAP-054,ape_service.equipment_master.dispatch_date,DATE,YES,ATTR,ISO YYYY-MM-DD,Aligned
+PM01,install_date,MAP-055,ape_service.equipment_master.install_date,DATE,YES,ATTR,Nullable (DEC-009); >= dispatch_date,Aligned (DEC-009)
+PM01,sat_date,MAP-056,ape_service.equipment_master.sat_date,DATE,YES,ATTR,>= install_date; chk_sat_after_install,Aligned
+PM01,warranty_start_date,MAP-057,ape_service.equipment_master.warranty_start_date,DATE,YES,ATTR,Paired with warranty_end_date,Aligned
+PM01,warranty_end_date,MAP-058,ape_service.equipment_master.warranty_end_date,DATE,YES,ATTR,>= warranty_start_date; chk_warranty_dates,Aligned
+PM01,lifecycle_status,MAP-059,ape_service.equipment_master.lifecycle_status,VARCHAR(30),NO,ATTR,Blank -> Unknown; chk_equip_text_nonblank,Aligned
+PM04,warranty_policy_id,MAP-034,ape_service.warranty_reference.warranty_policy_id,VARCHAR(20),NO,PK,Extracted from documentary policy,CF-03 / CF-06
+PM04,model_type,MAP-035,ape_service.warranty_reference.model_type,VARCHAR(60),NO,ATTR,chk_war_model_nonblank,CF-06 Documentary extraction
+PM04,standard_warranty_months,MAP-036,ape_service.warranty_reference.standard_warranty_months,SMALLINT,NO,ATTR,0..120; chk_warranty_months,Aligned
+PM04,parts_covered,MAP-037,ape_service.warranty_reference.parts_covered,BOOLEAN,NO,ATTR,Boolean default TRUE,Aligned
+PM04,labour_covered,MAP-038,ape_service.warranty_reference.labour_covered,BOOLEAN,NO,ATTR,Boolean default TRUE,Aligned
+PM04,travel_covered,MAP-039,ape_service.warranty_reference.travel_covered,BOOLEAN,NO,ATTR,Boolean default FALSE,Aligned
+PM04,consumables_excluded,MAP-040,ape_service.warranty_reference.consumables_excluded,BOOLEAN,NO,ATTR,Boolean default TRUE,Aligned
+PM04,exclusions_summary,MAP-041,ape_service.warranty_reference.exclusions_summary,TEXT,YES,ATTR,Zero-PII scanned PDF/TXT text,Aligned
+PM04,effective_from,MAP-042,ape_service.warranty_reference.effective_from,DATE,NO,ATTR,ISO YYYY-MM-DD,Aligned
+PM04,effective_to,MAP-043,ape_service.warranty_reference.effective_to,DATE,YES,ATTR,>= effective_from or NULL,Aligned
+PM04,active_flag,MAP-044,ape_service.warranty_reference.active_flag,BOOLEAN,NO,ATTR,Boolean default TRUE,Aligned
+PM05,amc_contract_id,MAP-062,ape_service.amc_contracts.amc_contract_id,VARCHAR(30),NO,PK,VR-AMC-05 uniq; chk_amc_text_nonblank,Aligned
+PM05,unit_id,MAP-063,ape_service.amc_contracts.unit_id,VARCHAR(30),NO,FK,TRIM(UPPER); FK -> equipment_master,Aligned
+PM05,customer_id,MAP-064,ape_service.amc_contracts.customer_id,VARCHAR(20),NO,FK,ANON-01; FK -> customer_reference,CF-01
+PM05,contract_type,MAP-065,ape_service.amc_contracts.contract_type,VARCHAR(40),NO,FK,ref_amc_contract_types fallback UNCLASSIFIED,Aligned
+PM05,start_date,MAP-066,ape_service.amc_contracts.start_date,DATE,NO,ATTR,NOT NULL ISO DATE,Aligned
+PM05,end_date,MAP-067,ape_service.amc_contracts.end_date,DATE,NO,ATTR,>= start_date; chk_amc_dates,Aligned
+PM05,annual_fee_inr,MAP-068,ape_service.amc_contracts.annual_fee_inr,"NUMERIC(12,2)",NO,ATTR,>= 0; chk_amc_fee_nonneg,Aligned
+PM05,entitled_pm_visits,MAP-069,ape_service.amc_contracts.entitled_pm_visits,SMALLINT,NO,ATTR,>= 0; chk_amc_pm_visits,Aligned
+PM05,renewal_status,MAP-070,ape_service.amc_contracts.renewal_status,VARCHAR(30),NO,ATTR,Blank -> Pending; chk_amc_text_nonblank,Aligned
+PM06,ticket_id,MAP-079,ape_service.service_tickets.ticket_id,VARCHAR(30),NO,PK,PK; chk_tkt_text_nonblank,Aligned
+PM06,unit_id,MAP-080,ape_service.service_tickets.unit_id,VARCHAR(30),NO,FK,TRIM(UPPER); VR-TKT-02 orphan quarantine,Aligned
+PM06,amc_contract_id,MAP-081,ape_service.service_tickets.amc_contract_id,VARCHAR(30),YES,FK,FK -> amc_contracts or NULL,Aligned
+PM06,parent_ticket_id,MAP-082,ape_service.service_tickets.parent_ticket_id,VARCHAR(30),YES,FK,Root before child; <> ticket_id,Aligned
+PM06,reported_at,MAP-083,ape_service.service_tickets.reported_at,TIMESTAMPTZ,NO,ATTR,ISO +05:30 TIMESTAMPTZ NOT NULL,Aligned
+PM06,first_response_at,MAP-084,ape_service.service_tickets.first_response_at,TIMESTAMPTZ,YES,ATTR,>= reported_at; chk_first_resp_dates,Aligned
+PM06,resolved_at,MAP-085,ape_service.service_tickets.resolved_at,TIMESTAMPTZ,YES,ATTR,>= reported_at; chk_ticket_dates,Aligned
+PM06,ticket_type,MAP-086,ape_service.service_tickets.ticket_type,VARCHAR(40),NO,FK,ref_ticket_types fallback UNCLASSIFIED,Aligned
+PM06,failure_mode,MAP-087,ape_service.service_tickets.failure_mode,VARCHAR(60),NO,FK,ref_failure_modes fallback UNCLASSIFIED,Aligned
+PM06,severity,MAP-088,ape_service.service_tickets.severity,VARCHAR(30),NO,ATTR,Blank -> Unclassified,CF-04: Spec VARCHAR(20) vs DDL VARCHAR(30)
+PM06,ticket_status,MAP-089,ape_service.service_tickets.ticket_status,VARCHAR(30),NO,ATTR,Blank -> Open,Aligned
+PM06,is_warranty_claim,MAP-090,ape_service.service_tickets.is_warranty_claim,BOOLEAN,NO,ATTR,Default FALSE,Aligned
+PM06,downtime_hours,MAP-091,ape_service.service_tickets.downtime_hours,"NUMERIC(8,2)",YES,ATTR,>= 0; warn if > 720,Aligned
+PM06,first_time_fix_flag,MAP-092,ape_service.service_tickets.first_time_fix_flag,BOOLEAN,YES,ATTR,Boolean or NULL,Aligned
+PM06,repeat_visit_flag,MAP-093,ape_service.service_tickets.repeat_visit_flag,BOOLEAN,NO,ATTR,Default FALSE,Aligned
+PM06,travel_cost_inr,MAP-094,ape_service.service_tickets.travel_cost_inr,"NUMERIC(12,2)",NO,ATTR,>= 0; default 0.00,Aligned
+PM06,labour_cost_inr,MAP-095,ape_service.service_tickets.labour_cost_inr,"NUMERIC(12,2)",NO,ATTR,>= 0; default 0.00,Aligned
+PM06,parts_cost_inr,MAP-096,ape_service.service_tickets.parts_cost_inr,"NUMERIC(12,2)",NO,ATTR,>= 0; default 0.00,Aligned
+PM06,resolution_summary,MAP-097,ape_service.service_tickets.resolution_summary,TEXT,YES,ATTR,ANON-04/02/05 scanned text,Aligned
+PM06,engineer_id,MAP-102(inline),DEFERRED (no DDL col in service_tickets; PM11 blocked),VARCHAR(20),YES,INLINE_REF,ANON-03 format ^ENG_... scanned; not loaded into service_tickets,CF-05 documented conflict

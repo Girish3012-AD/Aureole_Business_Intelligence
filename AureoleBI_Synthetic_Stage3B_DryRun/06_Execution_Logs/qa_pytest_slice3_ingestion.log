@@ -1,0 +1,20 @@
+..............................................................           [100%]
+============================== warnings summary ===============================
+scripts/ingestion/tests/test_gatekeeper_cli.py::test_new02_duplicate_xlsx_zip_entries_rejected_cli_and_api
+  C:\Program Files\Python313\Lib\zipfile\__init__.py:1642: UserWarning: Duplicate name: 'xl/worksheets/sheet1.xml'
+    return self._open_to_write(zinfo, force_zip64=force_zip64)
+
+scripts/ingestion/tests/test_gatekeeper_cli.py::test_new02_duplicate_xlsx_zip_entries_rejected_cli_and_api
+  C:\Program Files\Python313\Lib\zipfile\__init__.py:1642: UserWarning: Duplicate name: 'xl/workbook.xml'
+    return self._open_to_write(zinfo, force_zip64=force_zip64)
+
+scripts/ingestion/tests/test_gatekeeper_cli.py::test_new02_duplicate_xlsx_zip_entries_rejected_cli_and_api
+  C:\Program Files\Python313\Lib\zipfile\__init__.py:1642: UserWarning: Duplicate name: '[Content_Types].xml'
+    return self._open_to_write(zinfo, force_zip64=force_zip64)
+
+scripts/ingestion/tests/test_gatekeeper_cli.py::test_new02_duplicate_xlsx_zip_entries_rejected_cli_and_api
+  C:\Program Files\Python313\Lib\zipfile\__init__.py:1642: UserWarning: Duplicate name: 'docProps/core.xml'
+    return self._open_to_write(zinfo, force_zip64=force_zip64)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+62 passed, 4 warnings in 15.18s

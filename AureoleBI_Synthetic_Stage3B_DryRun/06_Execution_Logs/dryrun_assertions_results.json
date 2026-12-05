@@ -1,0 +1,107 @@
+{
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "checks": [
+    {
+      "test": "PM01_120_equipment_loaded",
+      "status": "PASS",
+      "detail": "got=120"
+    },
+    {
+      "test": "PM01_40_customers_loaded",
+      "status": "PASS",
+      "detail": "got=40"
+    },
+    {
+      "test": "DEC009_20_null_install_dates",
+      "status": "PASS",
+      "detail": "got=20"
+    },
+    {
+      "test": "PM04_18_warranty_policies_loaded",
+      "status": "PASS",
+      "detail": "got=18"
+    },
+    {
+      "test": "PM05_64_amc_contracts_loaded",
+      "status": "PASS",
+      "detail": "got=64"
+    },
+    {
+      "test": "VR_AMC04_2_overlap_units_detected",
+      "status": "PASS",
+      "detail": "got={'total_units': 120, 'overlapping_active_units': 2}"
+    },
+    {
+      "test": "PM06_180_service_tickets_loaded",
+      "status": "PASS",
+      "detail": "got=180"
+    },
+    {
+      "test": "PM06_10_child_tickets_loaded",
+      "status": "PASS",
+      "detail": "got=10"
+    },
+    {
+      "test": "PM06_v_ticket_cost_summary_zero_delta",
+      "status": "PASS",
+      "detail": "delta=0.00"
+    },
+    {
+      "test": "idempotent_reload_PM01_zero_inserts",
+      "status": "PASS",
+      "detail": "{'source': 120, 'inserted': 0, 'updated': 120, 'quarantined': 0, 'batch_id': 'BATCH_20261205_102'}"
+    },
+    {
+      "test": "idempotent_reload_PM05_zero_inserts",
+      "status": "PASS",
+      "detail": "{'source': 64, 'inserted': 0, 'updated': 64, 'quarantined': 0, 'batch_id': 'BATCH_20261205_104'}"
+    },
+    {
+      "test": "idempotent_reload_PM06_zero_inserts",
+      "status": "PASS",
+      "detail": "{'source': 180, 'inserted': 0, 'updated': 180, 'quarantined': 0, 'batch_id': 'BATCH_20261205_106'}"
+    },
+    {
+      "test": "trigger_updated_at_refreshed_on_pass2",
+      "status": "PASS",
+      "detail": "updated_rows=120"
+    },
+    {
+      "test": "rollback_dryrun_zero_residual",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "slice2_identical_rerun_verified",
+      "status": "PASS",
+      "detail": "WARNING:  there is already a transaction in progress NOTICE:  IDENTICAL_RERUN: All Slice 2 roles, objects, definitions, and exact ACLs verified; 0 mutations applied."
+    },
+    {
+      "test": "slice3_24_valid_bundles_pass_zero_pii",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "slice3_external_cli_containment_exit3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "slice3_committed_fixtures_4_of_4_pass",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "all_41_defect_scenarios_pass",
+      "status": "PASS",
+      "detail": "41/41"
+    },
+    {
+      "test": "step3_and_step14_honestly_blocked",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

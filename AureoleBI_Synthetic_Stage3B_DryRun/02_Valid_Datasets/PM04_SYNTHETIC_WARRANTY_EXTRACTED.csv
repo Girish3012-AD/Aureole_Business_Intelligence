@@ -1,0 +1,19 @@
+warranty_policy_id,model_type,standard_warranty_months,parts_covered,labour_covered,travel_covered,consumables_excluded,exclusions_summary,effective_from,effective_to,active_flag
+WPOL_SYN_01,Horizontal Autoclave,12,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_01: Silicone gaskets and heater cartridges excluded. Entity APE only.,2024-01-01,,True
+WPOL_SYN_02,Vertical Autoclave,12,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_02: Consumable seals and safety valves subject to normal wear. Entity APE only.,2025-02-01,,True
+WPOL_SYN_03,Pure Steam Generator,18,True,True,True,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_03: Feedwater scaling damage excluded when RO TDS out of spec. Entity APE only.,2023-03-01,,True
+WPOL_SYN_04,ETO Sterilizer,12,True,False,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_04: ETO cartridges and catalytic abator media excluded. Entity APE only.,2024-04-01,,True
+WPOL_SYN_05,Multi-Column Distillation,24,True,True,True,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_05: CIP chemical consumables and O-rings excluded. Entity APE only.,2025-05-01,,True
+WPOL_SYN_06,Lab Autoclave Benchtop,12,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_06: Door gasket and fuse consumables excluded. Entity APE only.,2023-06-01,,True
+WPOL_SYN_07,Horizontal Autoclave,12,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_07: Silicone gaskets and heater cartridges excluded. Entity APE only.,2024-01-01,,True
+WPOL_SYN_08,Vertical Autoclave,12,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_08: Consumable seals and safety valves subject to normal wear. Entity APE only.,2025-02-01,,True
+WPOL_SYN_09,Pure Steam Generator,18,True,True,True,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_09: Feedwater scaling damage excluded when RO TDS out of spec. Entity APE only.,2023-03-01,,True
+WPOL_SYN_10,ETO Sterilizer,12,True,False,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_10: ETO cartridges and catalytic abator media excluded. Entity APE only.,2024-04-01,,True
+WPOL_SYN_11,Multi-Column Distillation,24,True,True,True,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_11: CIP chemical consumables and O-rings excluded. Entity APE only.,2025-05-01,,True
+WPOL_SYN_12,Lab Autoclave Benchtop,12,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_12: Door gasket and fuse consumables excluded. Entity APE only.,2023-06-01,,True
+WPOL_SYN_13,Horizontal Autoclave,18,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_13: Silicone gaskets and heater cartridges excluded. Entity APE only.,2024-01-01,,True
+WPOL_SYN_14,Vertical Autoclave,18,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_14: Consumable seals and safety valves subject to normal wear. Entity APE only.,2025-02-01,,True
+WPOL_SYN_15,Pure Steam Generator,24,True,True,True,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_15: Feedwater scaling damage excluded when RO TDS out of spec. Entity APE only.,2023-03-01,2028-12-31,True
+WPOL_SYN_16,ETO Sterilizer,18,True,False,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_16: ETO cartridges and catalytic abator media excluded. Entity APE only.,2024-04-01,2028-12-31,True
+WPOL_SYN_17,Multi-Column Distillation,30,True,True,True,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_17: CIP chemical consumables and O-rings excluded. Entity APE only.,2025-05-01,2028-12-31,True
+WPOL_SYN_18,Lab Autoclave Benchtop,18,True,True,False,True,SYNTHETIC POLICY CLAUSE WPOL_SYN_18: Door gasket and fuse consumables excluded. Entity APE only.,2023-06-01,2028-12-31,True

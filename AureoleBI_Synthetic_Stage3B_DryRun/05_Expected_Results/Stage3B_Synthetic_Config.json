@@ -1,0 +1,41 @@
+{
+  "classification": "WORKSTREAM A — SYNTHETIC STAGE 3B DRY RUN",
+  "generated_date": "2026-12-05",
+  "random_seed": 20261205,
+  "batch_prefix": "BATCH_20261205",
+  "synthetic_auth_note": "NON-AUTHORITATIVE DRY-RUN TOKEN ONLY — MC-01..MC-06 REMAIN PENDING; STAGE 3B REMAINS BLOCKED",
+  "mc06_dryrun_ref": "SYNTH-DRYRUN-MC06-000",
+  "source_system_tags": {
+    "PM01": "SYNTH_ERP_EQUIP_SIM",
+    "PM04": "SYNTH_POLICY_DOC_SIM",
+    "PM05": "SYNTH_AMC_REG_SIM",
+    "PM06": "SYNTH_SVC_DESK_SIM"
+  },
+  "target_volumes": {
+    "PM01_equipment_rows": 120,
+    "PM01_customers_distinct": 40,
+    "PM06_service_ticket_rows": 180,
+    "PM05_amc_contract_rows": 64,
+    "PM04_policy_documents": 18
+  },
+  "valid_batches": {
+    "PM01_CSV": "BATCH_20261205_101",
+    "PM01_XLSX": "BATCH_20261205_102",
+    "PM05_CSV": "BATCH_20261205_103",
+    "PM05_XLSX": "BATCH_20261205_104",
+    "PM06_CSV": "BATCH_20261205_105",
+    "PM06_XLSX": "BATCH_20261205_106",
+    "PM04_TXT_FIRST": "BATCH_20261205_201",
+    "PM04_PDF_FIRST": "BATCH_20261205_211"
+  },
+  "isolated_pg_config": {
+    "container_name": "aureole_ape_pg16_dryrun",
+    "image": "postgres:16-alpine",
+    "host": "127.0.0.1",
+    "port": 55432,
+    "database": "aureole_ape_dev_dryrun",
+    "admin_user": "postgres",
+    "target_schema": "ape_service",
+    "staging_schema": "staging"
+  }
+}
