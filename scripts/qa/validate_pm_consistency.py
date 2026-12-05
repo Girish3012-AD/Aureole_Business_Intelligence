@@ -1,5 +1,5 @@
 """
-Read-Only Project Management & Governance Consistency Validator (Batch 4, Slices 1–4 / DEC-023).
+Read-Only Project Management & Governance Consistency Validator (Batch 4, Slices 1–4 / DEC-024).
 
 Inspects the four authorised management records under 00_Project_Management/ alongside
 upstream evidence without modifying any repository file. Exits non-zero (1) on any failure.
@@ -337,8 +337,8 @@ def validate_master_roadmap(runner: QARunner, run_com: bool) -> Dict[str, List[L
         f"actual={s3_st}",
     )
     runner.check(
-        "AUTHORIZED TO START" in s4_st and "DEC-023" in s4_st and "COMPLETE" not in s4_st,
-        "Master_Roadmap Batch 4 Slice 4 reflects AUTHORIZED TO START (DEC-023)",
+        "COMPLETE" not in s4_st and "ACCEPTED" in s4_st and "CLOSED" in s4_st and "DEC-024" in s4_st,
+        "Master_Roadmap Batch 4 Slice 4 reflects ACCEPTED & CLOSED (DEC-024)",
         f"actual={s4_st}",
     )
 
@@ -459,9 +459,9 @@ def semantic_governance_checks(
 
 
 def check_decision_log_dec020(runner: QARunner, dec_text: str) -> None:
-    """Verifies DEC-001..DEC-023 preservation, DEC-020 guards, DEC-021/DEC-022 history, and DEC-023 Slice 3 closure / Slice 4 auth."""
-    missing_decs = [f"DEC-{i:03d}" for i in range(1, 24) if f"DEC-{i:03d}" not in dec_text]
-    runner.check(not missing_decs, "Decision_Log.md contains sequential DEC-001 through DEC-023", f"missing={missing_decs}")
+    """Verifies DEC-001..DEC-024 preservation, DEC-020 guards, DEC-021..DEC-023 history, and DEC-024 Slice 4 closure."""
+    missing_decs = [f"DEC-{i:03d}" for i in range(1, 25) if f"DEC-{i:03d}" not in dec_text]
+    runner.check(not missing_decs, "Decision_Log.md contains sequential DEC-001 through DEC-024", f"missing={missing_decs}")
 
     dec20_match = re.search(r"DEC-020.*?(?=\n\| \*\*DEC-|\Z)", dec_text, re.DOTALL)
     dec20 = dec20_match.group(0) if dec20_match else ""
@@ -504,12 +504,26 @@ def check_decision_log_dec020(runner: QARunner, dec_text: str) -> None:
     dec23 = dec23_match.group(0) if dec23_match else ""
     dec23_clean = normalize_md(dec23)
     dec23_checks = [
-        ("6709d34858d861657f34b28e308bf9898e5af4fb" in dec23_clean and "61473e064caa525ba4104a6246913602302635fe" in dec23_clean and "ACCEPTED & CLOSED" in dec23_clean, "DEC-023 records Slice 3 ACCEPTED & CLOSED with commits 61473e0... & 6709d34..."),
-        ("AUTHORIZED TO START" in dec23_clean and "Slice 4" in dec23_clean, "DEC-023 authorises Slice 4 as AUTHORIZED TO START"),
-        ("REQ-KPI-09" in dec23_clean and "quantity" in dec23_clean and "line_cost_inr" in dec23_clean, "DEC-023 retains quantity & line_cost_inr source fields for REQ-KPI-09"),
+        ("6709d34858d861657f34b28e308bf9898e5af4fb" in dec23_clean and "61473e064caa525ba4104a6246913602302635fe" in dec23_clean and "ACCEPTED & CLOSED" in dec23_clean, "DEC-023 preserves Slice 3 ACCEPTED & CLOSED with commits 61473e0... & 6709d34..."),
+        ("AUTHORIZED TO START" in dec23_clean and "Slice 4" in dec23_clean, "DEC-023 preserves historical Slice 4 AUTHORIZED TO START"),
+        ("REQ-KPI-09" in dec23_clean and "quantity" in dec23_clean and "line_cost_inr" in dec23_clean, "DEC-023 preserves quantity & line_cost_inr source fields for REQ-KPI-09"),
         ("0/9" in dec23_clean and "pre-validation" in dec23_clean.lower() and "dashboard" in dec23_clean.lower(), "DEC-023 keeps Slice 4 restricted to pre-validation KPI spec & prohibits dashboards"),
     ]
     for cond, label in dec23_checks:
+        runner.check(cond, label)
+
+    dec24_match = re.search(r"DEC-024.*?(?=\n\| \*\*DEC-|\Z)", dec_text, re.DOTALL)
+    dec24 = dec24_match.group(0) if dec24_match else ""
+    dec24_clean = normalize_md(dec24)
+    dec24_checks = [
+        ("10d5d9c155a86996035458ea1429e4c46554454b" in dec24_clean and "42cf4942b908edb7f8244053cd0d057330ed8da0" in dec24_clean and "ACCEPTED & CLOSED" in dec24_clean, "DEC-024 records Slice 4 ACCEPTED & CLOSED with commit 10d5d9c... & parent 42cf494..."),
+        ("148/148" in dec24_clean and "11/11" in dec24_clean and "155/155" in dec24_clean and "91/91" in dec24_clean and "62/62" in dec24_clean and "10/10" in dec24_clean, "DEC-024 records Slice 4 post-commit QA & baseline evidence"),
+        ("PROPOSED — TECHNICAL SPEC ONLY" in dec24_clean and "BLOCKED — PENDING DEFINITION" in dec24_clean and "REQ-KPI-03" in dec24_clean and "zero executable SQL" in dec24_clean, "DEC-024 preserves proposed specs and MTBF zero-SQL hard hold"),
+        ("REQ-KPI-09" in dec24_clean and "CONDITIONAL TIER 2" in dec24_clean and "PM12" in dec24_clean and "SCR" in dec24_clean and "quantity" in dec24_clean and "line_cost_inr" in dec24_clean, "DEC-024 preserves REQ-KPI-09 CONDITIONAL TIER 2 disabled status and retained source fields"),
+        ("does NOT constitute management approval of any KPI" in dec24_clean and "0/9" in dec24_clean and "0/52" in dec24_clean, "DEC-024 clarifies closure does not approve any KPI (0/9) or requirement (0/52)"),
+        ("Stage 3B" in dec24_clean and "BLOCKED" in dec24_clean and "Stage 5" in dec24_clean and "NOT STARTED" in dec24_clean and "Next Authorized Scope" in dec24_clean and "KPI promotion" in dec24_clean and "dashboard development" in dec24_clean.lower(), "DEC-024 preserves Stage 3B BLOCKED, Stage 5 NOT STARTED, and narrow next authorized scope"),
+    ]
+    for cond, label in dec24_checks:
         runner.check(cond, label)
 
 
@@ -538,24 +552,37 @@ def check_links_and_cross_consistency(runner: QARunner, texts: Dict[str, str]) -
     ]:
         runner.check(bool(re.search(pattern, all_pm, re.I)), desc)
 
-    # Verify DEC-022 & DEC-023 synchronization across Project_Status.md and Remaining_Work_Register.md
+    # Verify DEC-022, DEC-023, & DEC-024 synchronization across Project_Status.md and Remaining_Work_Register.md
     for doc_fn in ("Project_Status.md", "Remaining_Work_Register.md"):
         doc_clean = normalize_md(texts[doc_fn])
         runner.check(
             "DEC-022" in doc_clean
             and "DEC-023" in doc_clean
+            and "DEC-024" in doc_clean
             and "b161c69092d2ee690fa6ad2414ea6407af5449bb" in doc_clean
             and "a8e39d2b92b265b7bde9b4d6719b4616656a8d25" in doc_clean
             and "61473e064caa525ba4104a6246913602302635fe" in doc_clean
             and "6709d34858d861657f34b28e308bf9898e5af4fb" in doc_clean
+            and "42cf4942b908edb7f8244053cd0d057330ed8da0" in doc_clean
+            and "10d5d9c155a86996035458ea1429e4c46554454b" in doc_clean
             and "ACCEPTED & CLOSED" in doc_clean
-            and "AUTHORIZED TO START" in doc_clean
+            and "0/9" in doc_clean
+            and "PROPOSED — TECHNICAL SPEC ONLY" in doc_clean
+            and "BLOCKED — PENDING DEFINITION" in doc_clean
+            and "CONDITIONAL TIER 2" in doc_clean
+            and "REQ-KPI-03" in doc_clean
             and "REQ-KPI-09" in doc_clean
             and "quantity" in doc_clean
             and "line_cost_inr" in doc_clean
+            and "PM12" in doc_clean
+            and "SCR" in doc_clean
+            and "Stage 5" in doc_clean
+            and "NOT STARTED" in doc_clean
             and "124/124" in doc_clean
-            and "139/139" in doc_clean,
-            f"{doc_fn} synchronized with DEC-022/DEC-023, commit hashes, Slice 1-4 statuses, and REQ-KPI-09 clarification",
+            and "139/139" in doc_clean
+            and "148/148" in doc_clean
+            and "11/11" in doc_clean,
+            f"{doc_fn} synchronized with DEC-022..DEC-024, commit hashes, Slice 1-4 closures, KPI statuses, and 0/9 guard",
         )
 
     # Verify Track 2 historical caveats remain marked unresolved in Remaining_Work_Register & Project_Status
