@@ -78,6 +78,27 @@ test('workbench Express endpoints serve repository artifacts and enforce guardra
 
     const legacy = await fetch(`${base}/sandbox/legacy-dashboard`);
     assert.equal(legacy.status, 200);
+
+    const readiness = await fetch(`${base}/api/production-readiness`);
+    assert.equal(readiness.status, 200);
+    const readinessJson = (await readiness.json()) as {
+      summary: {
+        totalTasks: number;
+        verifiedTasks: number;
+        blockedExternalTasks: number;
+        passedAutomatedChecks: number;
+      };
+      tasks: unknown[];
+      testSuites: unknown[];
+      deliverables: unknown[];
+    };
+    assert.equal(readinessJson.summary.totalTasks, 25);
+    assert.equal(readinessJson.summary.verifiedTasks, 24);
+    assert.equal(readinessJson.summary.blockedExternalTasks, 1);
+    assert.equal(readinessJson.summary.passedAutomatedChecks, 599);
+    assert.equal(readinessJson.tasks.length, 25);
+    assert.equal(readinessJson.testSuites.length, 9);
+    assert.equal(readinessJson.deliverables.length, 11);
   } finally {
     await new Promise<void>((resolve, reject) => server.close((err) => (err ? reject(err) : resolve())));
     if (prevEnv === undefined) {

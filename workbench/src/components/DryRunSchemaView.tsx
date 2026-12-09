@@ -233,7 +233,7 @@ export function DryRunSchemaView({ data }: DryRunSchemaViewProps) {
           <div className="px-5 py-4 border-b border-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-3">
             <div>
               <h2 className="text-base font-semibold text-slate-900">
-                Adversarial Defect Register (41 Scenarios: DEF-001–DEF-036)
+                Adversarial Defect Register (DEF-001–DEF-036)
               </h2>
               <p className="text-xs text-slate-500 mt-0.5">
                 Showing {filteredDefects.length} of {data.defects.length} test cases loaded from Defect_Register.csv

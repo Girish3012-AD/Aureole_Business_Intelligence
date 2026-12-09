@@ -23,7 +23,7 @@ from typing import Any, Dict, Iterable, List, Optional, Set, Tuple
 
 import openpyxl
 
-ROOT = Path(r"D:\AureoleBI")
+ROOT = Path(__file__).resolve().parents[2]
 SPEC_MD = ROOT / "03_Database_Architecture" / "Documentation" / "Batch4_Slice4_PreValidation_KPI_Specification.md"
 SPEC_JSON = ROOT / "03_Database_Architecture" / "Documentation" / "Batch4_Slice4_KPI_Spec_Registry.json"
 SQL_CONTRACTS = ROOT / "03_Database_Architecture" / "SQL" / "03_PreValidation_KPI_Reconciliation_Contracts.sql"

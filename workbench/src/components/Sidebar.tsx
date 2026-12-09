@@ -1,5 +1,6 @@
 import {
   BarChart3,
+  CheckCircle2,
   Database,
   FileCheck2,
   FlaskConical,
@@ -29,6 +30,12 @@ const TRACK1_ITEMS: NavItem[] = [
     label: 'Governance & Readiness',
     caption: 'Stages 1–9 · MC-01–06',
     icon: FileCheck2,
+  },
+  {
+    id: 'readiness',
+    label: '100% Completion & Ops',
+    caption: '25 Tasks · 9 Test Suites',
+    icon: CheckCircle2,
   },
   {
     id: 'kpis',

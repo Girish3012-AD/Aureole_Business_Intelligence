@@ -1,4 +1,4 @@
-import type { ErdColumn, ErdRelationship, ErdTable } from './types.ts';
+import type { ErdColumn, ErdRelationship, ErdTable, ProductionTaskItem } from './types.ts';
 
 /**
  * RFC-4180 compliant CSV parser handling quoted fields, escaped quotes, and embedded commas/newlines.
@@ -137,4 +137,48 @@ export function formatInrCompact(amount: number): string {
     return `INR ${(amount / 1_000).toFixed(1)}K`;
   }
   return `INR ${amount.toFixed(0)}`;
+}
+
+function stripMarkdownFormatting(cell: string): string {
+  return cell
+    .replace(/\*\*/g, '')
+    .replace(/`/g, '')
+    .trim();
+}
+
+/**
+ * Parses markdown tables in PRODUCTION_TASK_REGISTER.md into structured ProductionTaskItem rows.
+ */
+export function parseMarkdownTaskRegister(md: string): ProductionTaskItem[] {
+  const items: ProductionTaskItem[] = [];
+  const lines = md.split(/\r?\n/);
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed.startsWith('|') || !trimmed.endsWith('|')) continue;
+
+    const rawCells = trimmed
+      .slice(1, -1)
+      .split('|')
+      .map((c) => c.trim());
+
+    if (rawCells.length < 9) continue;
+
+    const taskId = stripMarkdownFormatting(rawCells[0]);
+    if (!/^(T1|T2|SH)-\d{3}$/.test(taskId)) continue;
+
+    items.push({
+      taskId,
+      track: stripMarkdownFormatting(rawCells[1]),
+      phase: stripMarkdownFormatting(rawCells[2]),
+      priority: stripMarkdownFormatting(rawCells[3]),
+      description: stripMarkdownFormatting(rawCells[4]),
+      filesAffected: stripMarkdownFormatting(rawCells[5]),
+      requiredTests: stripMarkdownFormatting(rawCells[6]),
+      status: stripMarkdownFormatting(rawCells[7]),
+      approvalRequirement: stripMarkdownFormatting(rawCells[8]),
+    });
+  }
+
+  return items;
 }

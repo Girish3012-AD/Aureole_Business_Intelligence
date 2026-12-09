@@ -35,7 +35,7 @@ from scripts.ingestion.contracts import (
 from scripts.ingestion.gatekeeper_cli import run_gatekeeper, run_scan_pii, run_verify_receipt
 from scripts.ingestion.receipt_verifier import verify_receipt_manifest
 
-REPO_ROOT = Path(r"D:\AureoleBI").resolve()
+REPO_ROOT = Path(__file__).resolve().parents[3]
 FIXTURES_DIR = REPO_ROOT / "scripts" / "ingestion" / "fixtures"
 CLEAN_FIXTURES_DIR = FIXTURES_DIR / "clean"
 NEG_FIXTURES_DIR = FIXTURES_DIR / "negative"
@@ -335,7 +335,7 @@ def test_aud02_xlsx_macros_comments_formulas_hyperlinks_names_metadata(
 
     surfaces = [
         ("sheet.xlsx", lambda w, s: setattr(s, "title", "APT_DATA")),
-        ("defname.xlsx", lambda w, s: w.defined_names.add(openpyxl.workbook.defined_name.DefinedName("DN1", attr_text='"d@synth.invalid"'))),
+        ("defname.xlsx", lambda w, s: (w.defined_names.add if hasattr(w.defined_names, "add") else w.defined_names.append)(openpyxl.workbook.defined_name.DefinedName("DN1", attr_text='"d@synth.invalid"'))),
         ("meta.xlsx", lambda w, s: setattr(w.properties, "creator", "creator.leak@synth.invalid")),
         ("comment.xlsx", lambda w, s: setattr(s["D2"], "comment", openpyxl.comments.Comment("PAN ABCDE1234F", "Author"))),
         ("link.xlsx", lambda w, s: setattr(s["D2"], "hyperlink", "mailto:href@synth.invalid")),
@@ -426,8 +426,11 @@ def test_aud04_windows_ntfs_junctions_rejected_at_base_ancestor_manifest_and_chi
     (ext_dir / fn).write_bytes(payload)
 
     def make_junction(link_path: Path, target: Path) -> None:
-        r = subprocess.run(["cmd", "/c", "mklink", "/J", str(link_path), str(target)], capture_output=True, text=True)
-        assert r.returncode == 0, f"Failed mklink /J: {r.stderr} {r.stdout}"
+        if os.name == "nt":
+            r = subprocess.run(["cmd", "/c", "mklink", "/J", str(link_path), str(target)], capture_output=True, text=True)
+            assert r.returncode == 0, f"Failed mklink /J: {r.stderr} {r.stdout}"
+        else:
+            link_path.symlink_to(target, target_is_directory=True)
 
     # 1. Junction AS base_dir itself
     junc_base = perm_root / "junc_base"
@@ -1382,3 +1385,97 @@ def test_audit_f3_untrusted_dataset_id_secret_never_leaks_across_cli_or_api(
     assert proc.stderr == ""
     assert secret_ds not in proc.stdout
     assert secret_ds not in proc.stderr
+
+
+def test_cf07_and_cf09_stage3b_authorized_mode_with_mc06_registry(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """CF-07 & CF-09: Dynamic REPO_ROOT resolution + STAGE3B_AUTHORIZED mode requires valid landing_root, data_classification='STAGE_3B_AUTHORIZED', and SIGNED MC-06 release registry entry."""
+    assert contracts.REPO_ROOT.is_dir()
+    assert (contracts.REPO_ROOT / "scripts" / "ingestion" / "contracts.py").is_file()
+
+    landing_root = tmp_path / "stage3b_landing"
+    batch_dir = landing_root / "batch_001"
+    batch_dir.mkdir(parents=True)
+
+    payload = b"unit_id,model_code,serial_number,customer_id,region,commissioned_date,warranty_status\nAPE-EQ-001,CHM-500,SN-2026-001,CUST_APE_001,WEST,2026-01-15,ACTIVE\n"
+    sha = hashlib.sha256(payload).hexdigest().lower()
+    fn = f"PM01_BATCH_20261207_001_{sha[:8]}.csv"
+    payload_file = batch_dir / fn
+    payload_file.write_bytes(payload)
+
+    manifest_file = batch_dir / "manifest.json"
+    manifest_data = {
+        "batch_id": "BATCH_20261207_001",
+        "dataset_id": "PM01",
+        "file_format": "CSV",
+        "original_filename": fn,
+        "file_relpath": f"batch_001/{fn}",
+        "raw_storage_relpath": f"data/raw/BATCH_20261207_001/{fn}",
+        "sha256_checksum": sha,
+        "file_size_bytes": len(payload),
+        "target_entity_code": "APE",
+        "source_system_tag": "APE_ERP_PROD",
+        "mc06_release_ref": "MC06-REL-20261207-001",
+        "received_date": "2026-12-07",
+        "data_classification": "STAGE_3B_AUTHORIZED",
+    }
+    manifest_file.write_text(json.dumps(manifest_data), encoding="utf-8")
+
+    # 1. Missing MC-06 registry in STAGE3B_AUTHORIZED mode -> rejected
+    rc_no_reg, res_no_reg = run_gatekeeper(
+        manifest_file,
+        landing_root,
+        mode="STAGE3B_AUTHORIZED",
+        landing_root=landing_root,
+        mc06_registry_path=None,
+    )
+    assert rc_no_reg == EXIT_RECEIPT_OR_SCOPE_REJECTED
+    assert any("MC06_AUTHORIZATION_REJECTED" in e for e in res_no_reg["receipt"]["errors"])
+
+    # 2. Registry exists but status is PENDING -> rejected
+    mc06_reg = tmp_path / "mc06_registry.json"
+    mc06_reg.write_text(json.dumps({
+        "releases": [
+            {
+                "mc06_release_ref": "MC06-REL-20261207-001",
+                "status": "PENDING",
+                "authorized_by": "Prashant",
+                "authorized_datasets": ["PM01"],
+                "authorized_batches": ["BATCH_20261207_001"],
+            }
+        ]
+    }), encoding="utf-8")
+    rc_pend, res_pend = run_gatekeeper(
+        manifest_file,
+        landing_root,
+        mode="STAGE3B_AUTHORIZED",
+        landing_root=landing_root,
+        mc06_registry_path=mc06_reg,
+    )
+    assert rc_pend == EXIT_RECEIPT_OR_SCOPE_REJECTED
+    assert any("not signed/approved" in e for e in res_pend["receipt"]["errors"])
+
+    # 3. Signed MC-06 registry matching dataset and batch -> ACCEPTED_STAGE_READY
+    mc06_reg.write_text(json.dumps({
+        "releases": [
+            {
+                "mc06_release_ref": "MC06-REL-20261207-001",
+                "status": "SIGNED",
+                "authorized_by": "Prashant (APE Operations Head)",
+                "authorized_datasets": ["PM01", "PM06"],
+                "authorized_batches": ["BATCH_20261207_001"],
+            }
+        ]
+    }), encoding="utf-8")
+    rc_ok, res_ok = run_gatekeeper(
+        manifest_file,
+        landing_root,
+        mode="STAGE3B_AUTHORIZED",
+        landing_root=landing_root,
+        mc06_registry_path=mc06_reg,
+    )
+    assert rc_ok == EXIT_PASS_ZERO_PII
+    assert res_ok["outcome"] == OUTCOME_PASS_ZERO_PII
+    assert res_ok["governance_mode"] == "STAGE3B_AUTHORIZED"
+

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { RefreshCw } from 'lucide-react';
 import { Sidebar, MobileMenuButton } from './components/Sidebar';
 import { GovernanceView } from './components/GovernanceView';
+import { ProductionReadinessView } from './components/ProductionReadinessView';
 import { KpiSpecsView } from './components/KpiSpecsView';
 import { GatekeeperView } from './components/GatekeeperView';
 import { DryRunSchemaView } from './components/DryRunSchemaView';
@@ -11,12 +12,14 @@ import type {
   GatekeeperFixture,
   KpiRegistryPayload,
   OverviewPayload,
+  ProductionReadinessPayload,
   SandboxPayload,
   TrackView,
 } from './lib/types';
 
 const VIEW_BREADCRUMBS: Record<TrackView, { track: string; title: string }> = {
   governance: { track: 'Track 1 · Authoritative APE', title: 'Governance & Readiness' },
+  readiness: { track: 'Track 1 · Authoritative APE', title: '100% Completion & Production Ops' },
   kpis: { track: 'Track 1 · Authoritative APE', title: 'Pre-Validation KPI Specs' },
   gatekeeper: { track: 'Track 1 · Authoritative APE', title: 'PII & Receipt Gatekeeper' },
   dryrun: { track: 'Track 1 · Authoritative APE', title: 'Stage 3B Dry Run & Schema' },
@@ -28,6 +31,7 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const [overview, setOverview] = useState<OverviewPayload | null>(null);
+  const [prodReadiness, setProdReadiness] = useState<ProductionReadinessPayload | null>(null);
   const [kpiRegistry, setKpiRegistry] = useState<KpiRegistryPayload | null>(null);
   const [dryRun, setDryRun] = useState<DryRunPayload | null>(null);
   const [fixtures, setFixtures] = useState<GatekeeperFixture[]>([]);
@@ -40,20 +44,22 @@ export default function App() {
     setLoading(true);
     setError(null);
     try {
-      const [ovRes, kpiRes, dryRes, fixRes, sbRes] = await Promise.all([
+      const [ovRes, prRes, kpiRes, dryRes, fixRes, sbRes] = await Promise.all([
         fetch('/api/overview'),
+        fetch('/api/production-readiness'),
         fetch('/api/track1/kpis'),
         fetch('/api/track1/dryrun'),
         fetch('/api/track1/gatekeeper/fixtures'),
         fetch('/api/track2/sandbox'),
       ]);
 
-      if (!ovRes.ok || !kpiRes.ok || !dryRes.ok || !fixRes.ok || !sbRes.ok) {
+      if (!ovRes.ok || !prRes.ok || !kpiRes.ok || !dryRes.ok || !fixRes.ok || !sbRes.ok) {
         throw new Error('One or more repository data endpoints failed to respond.');
       }
 
-      const [ovData, kpiData, dryData, fixData, sbData] = await Promise.all([
+      const [ovData, prData, kpiData, dryData, fixData, sbData] = await Promise.all([
         ovRes.json() as Promise<OverviewPayload>,
+        prRes.json() as Promise<ProductionReadinessPayload>,
         kpiRes.json() as Promise<KpiRegistryPayload>,
         dryRes.json() as Promise<DryRunPayload>,
         fixRes.json() as Promise<{ fixtures: GatekeeperFixture[] }>,
@@ -61,6 +67,7 @@ export default function App() {
       ]);
 
       setOverview(ovData);
+      setProdReadiness(prData);
       setKpiRegistry(kpiData);
       setDryRun(dryData);
       setFixtures(fixData.fixtures ?? []);
@@ -149,6 +156,9 @@ export default function App() {
               {activeView === 'governance' && overview && (
                 <GovernanceView data={overview} onNavigate={setActiveView} />
               )}
+              {activeView === 'readiness' && prodReadiness && (
+                <ProductionReadinessView data={prodReadiness} />
+              )}
               {activeView === 'kpis' && kpiRegistry && <KpiSpecsView data={kpiRegistry} />}
               {activeView === 'gatekeeper' && <GatekeeperView fixtures={fixtures} />}
               {activeView === 'dryrun' && dryRun && <DryRunSchemaView data={dryRun} />}
@@ -160,3 +170,4 @@ export default function App() {
     </div>
   );
 }
+

@@ -2,6 +2,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 export const ALLOWED_READ_PREFIXES = [
+  '00_Project_Management/Production_Readiness/',
+  '00_Project_Management/Business_Acceptance/',
   '03_Database_Architecture/',
   'AureoleBI_Synthetic_Stage3B_DryRun/',
   'scripts/ingestion/fixtures/',

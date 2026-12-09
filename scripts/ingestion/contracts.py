@@ -22,14 +22,19 @@ EXIT_PASS_ZERO_PII = 0
 EXIT_PII_REJECTED = 2
 EXIT_RECEIPT_OR_SCOPE_REJECTED = 3
 
-# Authoritative filesystem containment (AUD-04)
-REPO_ROOT: Path = Path(r"D:\AureoleBI")
+# Authoritative filesystem containment & dual-mode governance (AUD-04, CF-07, CF-09)
+REPO_ROOT: Path = Path(__file__).resolve().parents[2]
 PERMITTED_FIXTURES_DIR: Path = REPO_ROOT / "scripts" / "ingestion" / "fixtures"
 PROHIBITED_DATA_DIRS: Tuple[Path, ...] = (
     REPO_ROOT / "data" / "raw",
     REPO_ROOT / "data" / "staging",
     REPO_ROOT / "data" / "processed",
 )
+
+MODE_SYNTHETIC_FIXTURE = "SYNTHETIC_FIXTURE_ONLY"
+MODE_STAGE3B_AUTHORIZED = "STAGE3B_AUTHORIZED"
+DATA_CLASSIFICATION_SYNTHETIC = "SYNTHETIC_FIXTURE"
+DATA_CLASSIFICATION_STAGE3B = "ANONYMISED_STAGE3B_EXTRACT"
 
 # Resource limits to prevent memory exhaustion / zip bombs (AUD-06)
 MAX_MANIFEST_BYTES: int = 256 * 1024                # 256 KiB JSON manifest limit

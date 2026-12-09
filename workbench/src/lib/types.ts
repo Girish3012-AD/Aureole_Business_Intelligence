@@ -1,5 +1,6 @@
 export type TrackView =
   | 'governance'
+  | 'readiness'
   | 'kpis'
   | 'gatekeeper'
   | 'dryrun'
@@ -252,7 +253,14 @@ export interface SandboxPayload {
     split: string;
     baseline_global_mean: { MAE: number };
     baseline_priority_mean: { MAE: number; R2: number };
-    gradient_boosting: { MAE: number; R2: number };
+    gradient_boosting: { MAE: number; R2: number; config?: string };
+    gradient_boosting_unregularized_full_features?: { MAE: number; R2: number; config?: string };
+    cross_validation_5fold_timeseries?: {
+      priority_mean_cv_mae: number;
+      regularized_gb_cv_mae: number;
+      regularized_gb_cv_std: number;
+      regularized_gb_cv_95ci_halfwidth: number;
+    };
     decision: string;
     limitations: string[];
   };
@@ -268,4 +276,49 @@ export interface SandboxPayload {
       }
     >;
   };
+}
+
+export interface ProductionTaskItem {
+  taskId: string;
+  track: string;
+  phase: string;
+  priority: string;
+  description: string;
+  filesAffected: string;
+  requiredTests: string;
+  status: string;
+  approvalRequirement: string;
+}
+
+export interface ProductionDeliverableDoc {
+  id: string;
+  title: string;
+  filename: string;
+  content: string;
+}
+
+export interface ProductionTestSuiteSummary {
+  suiteId: string;
+  name: string;
+  track: string;
+  command: string;
+  passed: number;
+  failed: number;
+  status: 'PASS' | 'FAIL';
+  summary: string;
+}
+
+export interface ProductionReadinessPayload {
+  generatedAt: string;
+  summary: {
+    totalTasks: number;
+    verifiedTasks: number;
+    blockedExternalTasks: number;
+    totalAutomatedChecks: number;
+    passedAutomatedChecks: number;
+    baselineHashesVerified: string;
+  };
+  tasks: ProductionTaskItem[];
+  testSuites: ProductionTestSuiteSummary[];
+  deliverables: ProductionDeliverableDoc[];
 }

@@ -173,12 +173,19 @@ def validate_safe_relpath(
     base_dir: Union[Path, str],
     *,
     synthetic_only: bool = True,
+    landing_root: Optional[Union[Path, str]] = None,
 ) -> Path:
     """Validates POSIX relative paths inside permitted base_dir without resolving links first."""
-    if not synthetic_only:
-        raise ValueError("PATH_SECURITY_REJECTED: non-synthetic execution is blocked in Slice 3")
+    if synthetic_only:
+        resolved_base = validate_permitted_base_dir(base_dir)
+        permitted_root = _get_verified_permitted_root()
+    else:
+        permitted_root = validate_stage3b_landing_root(landing_root)
+        unresolved_b = _assert_no_links_in_chain(Path(str(base_dir)), "base_dir")
+        resolved_base = unresolved_b.resolve()
+        if not resolved_base.is_dir() or not resolved_base.is_relative_to(permitted_root):
+            raise ValueError("PATH_SECURITY_REJECTED: base_dir escapes authorized Stage 3B landing root")
 
-    resolved_base = validate_permitted_base_dir(base_dir)
     if not isinstance(raw_relpath, str) or not raw_relpath:
         raise ValueError("file_relpath must be a non-empty relative path string")
     if any(ch.isspace() or ord(ch) < 32 for ch in raw_relpath):
@@ -202,10 +209,10 @@ def validate_safe_relpath(
             raise ValueError(f"Symlink/junction path segment rejected: {part}")
 
     resolved_target = walk_path.resolve()
-    permitted_root = _get_verified_permitted_root()
     if not resolved_target.is_relative_to(resolved_base) or not resolved_target.is_relative_to(permitted_root):
         raise ValueError("Resolved target escapes allowed containment boundary")
-    _assert_not_in_prohibited_data_dirs(resolved_target, raw_hint=raw_relpath)
+    if synthetic_only:
+        _assert_not_in_prohibited_data_dirs(resolved_target, raw_hint=raw_relpath)
     return resolved_target
 
 
@@ -363,17 +370,120 @@ def _build_rejected_result(errors: List[str], meta: Dict[str, Any]) -> ReceiptVa
     )
 
 
+def validate_stage3b_landing_root(landing_root: Optional[Union[Path, str]]) -> Path:
+    """Validates an explicit Stage 3B landing root directory outside protected baselines and fixtures (CF-07)."""
+    if landing_root is None:
+        raise ValueError("PATH_SECURITY_REJECTED: explicit landing_root is required for STAGE3B_AUTHORIZED mode")
+    raw_str = str(landing_root)
+    if PERCENT_ENCODED_RE.search(raw_str):
+        raise ValueError("PATH_SECURITY_REJECTED: landing_root contains percent-encoded characters")
+    unresolved = _assert_no_links_in_chain(Path(raw_str), "landing_root")
+    resolved_landing = unresolved.resolve()
+    if not resolved_landing.is_dir():
+        raise ValueError("PATH_SECURITY_REJECTED: landing_root does not exist or is not a directory")
+    fixtures_root = _get_verified_permitted_root()
+    if resolved_landing == fixtures_root or resolved_landing.is_relative_to(fixtures_root):
+        raise ValueError("PATH_SECURITY_REJECTED: landing_root must not reside inside synthetic fixtures directory")
+    repo_root = contracts.REPO_ROOT.resolve()
+    protected_dirs = (
+        (repo_root / "00_Project_Management").resolve(),
+        (repo_root / "01_Requirements_and_Stakeholders").resolve(),
+        (repo_root / "02_Business_Problems_and_Requirements").resolve(),
+        (repo_root / "02_Data_Readiness").resolve(),
+        (repo_root / "03_Data_Requirements").resolve(),
+        (repo_root / "03_Database_Architecture").resolve(),
+        (repo_root / "AureoleBI_Project_Handover").resolve(),
+        (repo_root / "scripts").resolve(),
+    )
+    for pdir in protected_dirs:
+        if resolved_landing == pdir or resolved_landing.is_relative_to(pdir):
+            raise ValueError("PATH_SECURITY_REJECTED: landing_root overlaps protected repository directory")
+    return resolved_landing
+
+
+def verify_mc06_release_registry(
+    mc06_release_ref: str,
+    dataset_id: str,
+    batch_id: str,
+    registry_path: Optional[Union[Path, str]],
+) -> Optional[str]:
+    """Verifies mc06_release_ref against a signed MC-06 release registry in STAGE3B_AUTHORIZED mode (CF-09)."""
+    if registry_path is None:
+        return "MC06_REGISTRY_REQUIRED: explicit mc06_registry_path is required for STAGE3B_AUTHORIZED mode"
+    raw_str = str(registry_path)
+    if PERCENT_ENCODED_RE.search(raw_str):
+        return "MC06_REGISTRY_REJECTED: registry_path contains percent-encoded characters"
+    try:
+        unresolved = _assert_no_links_in_chain(Path(raw_str), "mc06_registry_path")
+        resolved_reg = unresolved.resolve()
+        if not resolved_reg.is_file():
+            return "MC06_REGISTRY_REJECTED: mc06_registry_path does not exist"
+        reg_bytes = read_bounded_bytes(resolved_reg, contracts.MAX_MANIFEST_BYTES, label="MC06_Registry")
+        reg_data = json.loads(reg_bytes.decode("utf-8"), object_pairs_hook=_reject_duplicate_json_keys)
+    except Exception as exc:
+        return f"MC06_REGISTRY_REJECTED: {exc if isinstance(exc, ValueError) else type(exc).__name__}"
+
+    rel_list = reg_data.get("authorized_releases") if isinstance(reg_data, dict) else None
+    if not isinstance(rel_list, list) and isinstance(reg_data, dict):
+        rel_list = reg_data.get("releases")
+    if not isinstance(rel_list, list):
+        return "MC06_REGISTRY_REJECTED: registry JSON must contain an 'authorized_releases' or 'releases' array"
+
+    for entry in rel_list:
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("mc06_release_ref") == mc06_release_ref:
+            status = str(entry.get("status", "")).upper()
+            if status not in ("CONFIRMED", "SIGNED", "APPROVED"):
+                return f"MC06_RELEASE_NOT_SIGNED: release '{mc06_release_ref}' is not signed/approved (status={status})"
+            target_ent = entry.get("target_entity_code", TARGET_ENTITY_CODE)
+            if target_ent != TARGET_ENTITY_CODE:
+                return f"MC06_RELEASE_ENTITY_MISMATCH: target_entity_code must be '{TARGET_ENTITY_CODE}'"
+            allowed_datasets = entry.get("allowed_datasets") or entry.get("authorized_datasets")
+            if isinstance(allowed_datasets, list) and dataset_id not in allowed_datasets:
+                return f"MC06_RELEASE_SCOPE_MISMATCH: release token is not authorized for dataset '{dataset_id}'"
+            allowed_batch = entry.get("batch_id")
+            if isinstance(allowed_batch, str) and allowed_batch and allowed_batch != batch_id:
+                return "MC06_RELEASE_BATCH_MISMATCH: release token is bound to a different batch_id"
+            allowed_batches = entry.get("authorized_batches")
+            if isinstance(allowed_batches, list) and batch_id not in allowed_batches:
+                return "MC06_RELEASE_BATCH_MISMATCH: release token is not authorized for batch_id"
+            return None
+
+    return "MC06_RELEASE_UNAUTHORIZED: mc06_release_ref was not found as CONFIRMED/SIGNED in the MC-06 authorization registry"
+
+
 def verify_receipt_manifest(
     manifest_path: Union[Path, str],
     base_dir: Union[Path, str],
     *,
     approved_scr: Optional[str] = None,
     synthetic_only: bool = True,
+    landing_root: Optional[Union[Path, str]] = None,
+    mc06_registry_path: Optional[Union[Path, str]] = None,
 ) -> ReceiptValidationResult:
     """Validates manifest containment, Track 1 scope, path safety, SHA-256, and returns bounded verified bytes."""
     try:
-        resolved_manifest = validate_permitted_manifest_path(manifest_path)
-        resolved_base = validate_permitted_base_dir(base_dir)
+        if synthetic_only:
+            resolved_manifest = validate_permitted_manifest_path(manifest_path)
+            resolved_base = validate_permitted_base_dir(base_dir)
+        else:
+            verified_landing = validate_stage3b_landing_root(landing_root)
+            if manifest_path is None or base_dir is None:
+                raise ValueError("PATH_SECURITY_REJECTED: manifest_path and base_dir are required")
+            for lbl, raw_p in (("manifest_path", str(manifest_path)), ("base_dir", str(base_dir))):
+                if PERCENT_ENCODED_RE.search(raw_p):
+                    raise ValueError(f"PATH_SECURITY_REJECTED: {lbl} contains percent-encoded characters")
+            unres_m = _assert_no_links_in_chain(Path(str(manifest_path)), "manifest_path")
+            unres_b = _assert_no_links_in_chain(Path(str(base_dir)), "base_dir")
+            resolved_manifest = unres_m.resolve()
+            resolved_base = unres_b.resolve()
+            if not resolved_manifest.is_relative_to(verified_landing):
+                raise ValueError("PATH_SECURITY_REJECTED: manifest_path escapes authorized Stage 3B landing root")
+            if not resolved_base.is_relative_to(verified_landing) or not resolved_base.is_dir():
+                raise ValueError("PATH_SECURITY_REJECTED: base_dir escapes authorized Stage 3B landing root")
+            if not resolved_manifest.is_file():
+                raise ValueError(f"Manifest file not found: {resolved_manifest.name}")
         manifest_bytes = read_bounded_bytes(resolved_manifest, contracts.MAX_MANIFEST_BYTES, label="Manifest")
         raw_data = json.loads(manifest_bytes.decode("utf-8"), object_pairs_hook=_reject_duplicate_json_keys)
     except ValueError as exc:
@@ -385,8 +495,6 @@ def verify_receipt_manifest(
         return _build_rejected_result(["Manifest JSON root must be an object"], {})
 
     errors: List[str] = []
-    if not synthetic_only:
-        errors.append("SYNTHETIC_ONLY_GUARD: non-synthetic execution is prohibited under Slice 3")
 
     required_keys = (
         "batch_id",
@@ -417,8 +525,14 @@ def verify_receipt_manifest(
         return _build_rejected_result(type_errors, raw_data)
 
     data_classification = raw_data["data_classification"]
-    if data_classification != "SYNTHETIC_FIXTURE":
-        errors.append("SYNTHETIC_ONLY_GUARD: manifest data_classification must equal 'SYNTHETIC_FIXTURE'")
+    if synthetic_only:
+        if data_classification != "SYNTHETIC_FIXTURE":
+            errors.append("SYNTHETIC_ONLY_GUARD: manifest data_classification must equal 'SYNTHETIC_FIXTURE'")
+    else:
+        if data_classification not in (contracts.DATA_CLASSIFICATION_STAGE3B, "STAGE_3B_AUTHORIZED"):
+            errors.append(
+                f"STAGE3B_CLASSIFICATION_GUARD: manifest data_classification must equal '{contracts.DATA_CLASSIFICATION_STAGE3B}' or 'STAGE_3B_AUTHORIZED' in STAGE3B_AUTHORIZED mode"
+            )
 
     dataset_id = raw_data["dataset_id"]
     scope_ok, scope_err = validate_dataset_scope(dataset_id, approved_scr)
@@ -464,6 +578,15 @@ def verify_receipt_manifest(
         errors.append("source_system_tag fails ^[A-Z0-9][A-Z0-9_]{2,59}$")
     if not MC06_REF_RE.match(raw_data["mc06_release_ref"]):
         errors.append("mc06_release_ref fails ^[A-Z0-9][A-Z0-9_-]{3,119}$")
+    elif not synthetic_only:
+        mc06_err = verify_mc06_release_registry(
+            raw_data["mc06_release_ref"],
+            dataset_id,
+            batch_id,
+            mc06_registry_path,
+        )
+        if mc06_err:
+            errors.append(f"MC06_AUTHORIZATION_REJECTED: {mc06_err}")
 
     received_date = raw_data["received_date"]
     if not ISO_DATE_RE.match(received_date):
@@ -490,7 +613,12 @@ def verify_receipt_manifest(
 
     resolved_file: Optional[Path] = None
     try:
-        resolved_file = validate_safe_relpath(raw_data["file_relpath"], resolved_base, synthetic_only=True)
+        resolved_file = validate_safe_relpath(
+            raw_data["file_relpath"],
+            resolved_base,
+            synthetic_only=synthetic_only,
+            landing_root=landing_root,
+        )
     except ValueError as exc:
         errors.append(f"PATH_SECURITY_REJECTED: {exc}")
 

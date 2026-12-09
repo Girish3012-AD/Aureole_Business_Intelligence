@@ -878,7 +878,12 @@ def _scan_xlsx_bytes(
                 check_pincode=True,
             )
 
-        for defn in wb_f.defined_names.values():
+        defined_names_iter = (
+            wb_f.defined_names.values()
+            if hasattr(wb_f.defined_names, "values")
+            else getattr(wb_f.defined_names, "definedName", ())
+        )
+        for defn in defined_names_iter:
             _scan_text_cell(str(defn.name or ""), "exclusions_summary", 1, buckets, flagged_rows, budget, location_type="xlsx_defined_name", check_pincode=True)
             _scan_text_cell(str(defn.attr_text or ""), "exclusions_summary", 1, buckets, flagged_rows, budget, location_type="xlsx_defined_name", check_pincode=True)
 

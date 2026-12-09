@@ -1,6 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { formatInrCompact, parseCsvObjects, parseMermaidErd } from './parsers';
+import {
+  formatInrCompact,
+  parseCsvObjects,
+  parseMarkdownTaskRegister,
+  parseMermaidErd,
+} from './parsers';
 
 test('parses CSV objects with quoted commas and escaped quotes', () => {
   const csv = [
@@ -39,4 +44,21 @@ test('formats INR figures compactly', () => {
   assert.equal(formatInrCompact(1929407500), 'INR 1.93B');
   assert.equal(formatInrCompact(43208390), 'INR 43.2M');
   assert.equal(formatInrCompact(5400), 'INR 5.4K');
+});
+
+test('parses markdown task register table rows cleanly', () => {
+  const md = [
+    '| Task ID | Track | Phase | Priority | Description & Audit Ref | Files Affected | Required Tests & Evidence | Status | Approval Requirement |',
+    '|---|---|---|---|---|---|---|---|---|',
+    '| **`T1-001`** | Track 1 | Phase 1 | **CRITICAL** | **`CF-07` Remediation** | `scripts/ingestion/contracts.py` | `pytest` (`PASS`) | **`VERIFIED`** | Engineering QA Sign-Off |',
+    '| **`T1-007`** | Track 1 | Phase 2 | **BLOCKER** | **MC-01..MC-06** | `02_Data_Readiness/Batch4_MC_Confirmation_Register.md` | External sign-off | **`BLOCKED`** | **APE Management** |',
+  ].join('\n');
+
+  const tasks = parseMarkdownTaskRegister(md);
+  assert.equal(tasks.length, 2);
+  assert.equal(tasks[0].taskId, 'T1-001');
+  assert.equal(tasks[0].priority, 'CRITICAL');
+  assert.equal(tasks[0].status, 'VERIFIED');
+  assert.equal(tasks[1].taskId, 'T1-007');
+  assert.equal(tasks[1].status, 'BLOCKED');
 });

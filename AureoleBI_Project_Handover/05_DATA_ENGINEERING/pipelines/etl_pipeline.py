@@ -157,8 +157,11 @@ def run(raw_dir=RAW):
         "recovered_coverage": int(m.sum()),
     }
 
+    stg_dir = ROOT / "03_SYNTHETIC_DATA/03_staging_cleaned"
+    stg_dir.mkdir(parents=True, exist_ok=True)
     for k in list(cur):
         cur[k]["_data_label"] = LABEL
+        cur[k].to_csv(stg_dir / f"{k}.csv", index=False)
     return cur, stats
 
 

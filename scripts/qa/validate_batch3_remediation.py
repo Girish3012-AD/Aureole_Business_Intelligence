@@ -21,7 +21,7 @@ from typing import Dict, List, Set, Tuple
 
 import openpyxl
 
-ROOT = Path(r"D:\AureoleBI")
+ROOT = Path(__file__).resolve().parents[2]
 WB06 = ROOT / "03_Data_Requirements" / "06_Enterprise_Data_Source_Inventory.xlsx"
 WB07 = ROOT / "03_Data_Requirements" / "07_Field_Level_Data_Requirements.xlsx"
 WB05 = ROOT / "02_Business_Problems_and_Requirements" / "05_Comprehensive_Business_Requirements_Catalogue.xlsx"

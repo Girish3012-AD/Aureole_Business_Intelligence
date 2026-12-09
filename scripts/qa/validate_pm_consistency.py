@@ -19,7 +19,7 @@ from typing import Dict, List, Optional, Tuple
 
 import openpyxl
 
-ROOT = Path(r"D:\AureoleBI")
+ROOT = Path(__file__).resolve().parents[2]
 PM_DIR = ROOT / "00_Project_Management"
 
 ROADMAP_XLSX = PM_DIR / "Master_Roadmap.xlsx"
@@ -555,7 +555,15 @@ def check_links_and_cross_consistency(runner: QARunner, texts: Dict[str, str]) -
     for fn, path in [("Project_Status.md", STATUS_MD), ("Remaining_Work_Register.md", REMAINING_MD), ("Decision_Log.md", DECISION_MD)]:
         txt = texts[fn]
         links = re.findall(r"file:///([^)#\s]+)", txt)
-        broken = [lk for lk in links if not Path(lk).exists()]
+        broken = []
+        for lk in links:
+            norm_lk = lk.replace("\\", "/")
+            if norm_lk.lower().startswith("d:/aureolebi/"):
+                cand = ROOT / norm_lk[len("d:/aureolebi/"):]
+            else:
+                cand = Path(lk)
+            if not cand.exists():
+                broken.append(lk)
         runner.check(not broken, f"{fn} internal file:// links valid", f"total={len(links)}, broken={broken}")
 
     # Cross-check exact numbers from Batch 2 & 3 evidence files (ignoring Markdown backticks)

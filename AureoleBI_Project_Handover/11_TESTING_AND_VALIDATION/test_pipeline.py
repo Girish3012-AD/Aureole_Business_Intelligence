@@ -242,6 +242,52 @@ class KPI(unittest.TestCase):
         for v in k.values():
             self.assertEqual(v["label"], LABEL)
 
+    def test_staging_cleaned_csv_persistence_req19(self):
+        stg_dir = ROOT / "03_SYNTHETIC_DATA/03_staging_cleaned"
+        self.assertTrue(stg_dir.is_dir(), "03_staging_cleaned directory must exist (REQ-19 / T2-CAV-02a)")
+        expected_files = [
+            "customers.csv",
+            "suppliers.csv",
+            "equipment_master.csv",
+            "warranty_terms.csv",
+            "amc_register.csv",
+            "service_tickets.csv",
+        ]
+        for fname in expected_files:
+            fpath = stg_dir / fname
+            self.assertTrue(fpath.is_file(), f"Missing cleaned staging CSV: {fname}")
+            df = pd.read_csv(fpath)
+            self.assertGreater(len(df), 0, fname)
+            self.assertTrue((df._data_label == LABEL).all(), fname)
+
+    def test_postgres_ddl_and_kpi_queries_portability(self):
+        pg_schema = (ROOT / "04_DATABASE/schema/01_schema_postgres.sql").read_text(encoding="utf-8")
+        pg_views = (ROOT / "04_DATABASE/schema/02_views_functions_triggers_postgres.sql").read_text(encoding="utf-8")
+        pg_kpis = (ROOT / "06_ANALYTICS/sql/kpi_queries_postgres.sql").read_text(encoding="utf-8")
+
+        self.assertEqual(pg_schema.count("CREATE TABLE"), 29)
+        self.assertIn("CREATE OR REPLACE VIEW v_equipment_coverage", pg_views)
+        self.assertIn("CREATE OR REPLACE VIEW v_ticket_enriched", pg_views)
+        self.assertNotIn("julianday", pg_kpis.lower())
+        for k_num in range(1, 13):
+            self.assertIn(f"K{k_num:02d}_", pg_kpis)
+
+    def test_ml_regularized_model_and_cv_confidence_intervals(self):
+        with open(ROOT / "08_MACHINE_LEARNING/ml_resolution_time_results.json", encoding="utf-8") as fh:
+            ml = json.load(fh)
+        self.assertEqual(ml["label"], LABEL)
+        self.assertLessEqual(
+            ml["gradient_boosting"]["MAE"],
+            ml["baseline_priority_mean"]["MAE"],
+            "Regularized GradientBoosting must not degrade priority-mean baseline MAE (T2-CAV-03)",
+        )
+        self.assertIn("cross_validation_5fold_timeseries", ml)
+        cv = ml["cross_validation_5fold_timeseries"]
+        self.assertEqual(len(cv["fold_MAEs"]), 5)
+        self.assertLessEqual(cv["ci95_low"], cv["mean_MAE"])
+        self.assertGreaterEqual(cv["ci95_high"], cv["mean_MAE"])
+
 
 if __name__ == "__main__":
     unittest.main()
+

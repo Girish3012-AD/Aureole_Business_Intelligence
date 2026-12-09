@@ -65,18 +65,25 @@ def run_verify_receipt(
     *,
     approved_scr: Optional[str] = None,
     receipt_register_out: Optional[Path] = None,
+    mode: str = contracts.MODE_SYNTHETIC_FIXTURE,
+    landing_root: Optional[Union[Path, str]] = None,
+    mc06_registry_path: Optional[Union[Path, str]] = None,
 ) -> Tuple[int, Dict[str, Any]]:
-    """Executes Step 2 manifest, fixture containment, Track 1 scope, and bounded SHA-256 verification."""
+    """Executes Step 2 manifest, fixture/landing containment, Track 1 scope, and bounded SHA-256 verification."""
+    synthetic_only = mode != contracts.MODE_STAGE3B_AUTHORIZED
+    gov_mode = contracts.MODE_SYNTHETIC_FIXTURE if synthetic_only else contracts.MODE_STAGE3B_AUTHORIZED
     receipt = verify_receipt_manifest(
         manifest_path,
         base_dir,
         approved_scr=approved_scr,
-        synthetic_only=True,
+        synthetic_only=synthetic_only,
+        landing_root=landing_root,
+        mc06_registry_path=mc06_registry_path,
     )
     payload: Dict[str, Any] = {
         "command": "verify-receipt",
         "gate_version": "slice3-1.1",
-        "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+        "governance_mode": gov_mode,
         "outcome": receipt.status,
         "receipt": receipt.to_dict(),
     }
@@ -171,13 +178,20 @@ def run_gatekeeper(
     approved_scr: Optional[str] = None,
     report_out: Optional[Path] = None,
     receipt_register_out: Optional[Path] = None,
+    mode: str = contracts.MODE_SYNTHETIC_FIXTURE,
+    landing_root: Optional[Union[Path, str]] = None,
+    mc06_registry_path: Optional[Union[Path, str]] = None,
 ) -> Tuple[int, Dict[str, Any]]:
     """Runs verify-receipt once into an immutable byte buffer and scans those identical verified bytes."""
+    synthetic_only = mode != contracts.MODE_STAGE3B_AUTHORIZED
+    gov_mode = contracts.MODE_SYNTHETIC_FIXTURE if synthetic_only else contracts.MODE_STAGE3B_AUTHORIZED
     receipt = verify_receipt_manifest(
         manifest_path,
         base_dir,
         approved_scr=approved_scr,
-        synthetic_only=True,
+        synthetic_only=synthetic_only,
+        landing_root=landing_root,
+        mc06_registry_path=mc06_registry_path,
     )
     if (
         not receipt.accepted
@@ -188,7 +202,7 @@ def run_gatekeeper(
         report = {
             "command": "gatekeep",
             "gate_version": "slice3-1.1",
-            "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+            "governance_mode": gov_mode,
             "outcome": OUTCOME_REJECTED_CONTRACT,
             "receipt": receipt.to_dict(),
             "scan": None,
@@ -216,7 +230,7 @@ def run_gatekeeper(
     report = {
         "command": "gatekeep",
         "gate_version": "slice3-1.1",
-        "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+        "governance_mode": gov_mode,
         "outcome": outcome,
         "receipt": receipt.to_dict(),
         "scan": scan_res.to_dict(),
@@ -242,22 +256,30 @@ def _write_optional_outputs(
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Builds CLI argument parser enforcing Track 1 boundaries and explicit fixture containment."""
+    """Builds CLI argument parser enforcing Track 1 boundaries and explicit fixture or Stage 3B containment."""
     scr_help = (
         "Disabled placeholder: arbitrary SCR strings never authorise PM11/PM12; "
         "any supplied value is rejected until a governed SCR source is implemented."
     )
     parser = argparse.ArgumentParser(
         prog="gatekeeper_cli",
-        description="AureoleBI Batch 4 Slice 3 Pre-Ingestion Export Receipt & PII Gatekeeper CLI (Synthetic Only).",
+        description="AureoleBI Pre-Ingestion Export Receipt & PII Gatekeeper CLI (Dual-Mode Governance).",
     )
     sub = parser.add_subparsers(dest="subcommand", required=True)
 
-    p_verify = sub.add_parser("verify-receipt", help="Verify manifest, scope, fixture containment, and SHA-256.")
-    p_verify.add_argument("--manifest", type=Path, required=True, help="Path to receipt manifest JSON inside fixtures root.")
-    p_verify.add_argument("--base-dir", type=Path, required=True, help="Directory inside D:\\AureoleBI\\scripts\\ingestion\\fixtures.")
+    p_verify = sub.add_parser("verify-receipt", help="Verify manifest, scope, containment, and SHA-256.")
+    p_verify.add_argument("--manifest", type=Path, required=True, help="Path to receipt manifest JSON.")
+    p_verify.add_argument("--base-dir", type=Path, required=True, help="Directory inside permitted containment root.")
     p_verify.add_argument("--approved-scr", type=str, default=None, help=scr_help)
     p_verify.add_argument("--receipt-register-out", type=Path, default=None, help="Optional XLSX output path.")
+    p_verify.add_argument(
+        "--mode",
+        choices=[contracts.MODE_SYNTHETIC_FIXTURE, contracts.MODE_STAGE3B_AUTHORIZED],
+        default=contracts.MODE_SYNTHETIC_FIXTURE,
+        help="Governance mode (defaults to SYNTHETIC_FIXTURE_ONLY).",
+    )
+    p_verify.add_argument("--landing-root", type=Path, default=None, help="Authorized landing root for STAGE3B_AUTHORIZED mode.")
+    p_verify.add_argument("--mc06-registry", type=Path, default=None, help="Signed MC-06 release registry JSON for STAGE3B_AUTHORIZED mode.")
 
     p_scan = sub.add_parser("scan-pii", help="Scan a fixture file directly for ANON-01..ANON-05 compliance.")
     p_scan.add_argument("--file", type=str, required=True, help="Relative POSIX path inside --base-dir.")
@@ -266,11 +288,19 @@ def build_parser() -> argparse.ArgumentParser:
     p_scan.add_argument("--approved-scr", type=str, default=None, help=scr_help)
 
     p_gate = sub.add_parser("gatekeep", help="Run full verify-receipt + immutable-buffer scan-pii workflow.")
-    p_gate.add_argument("--manifest", type=Path, required=True, help="Path to receipt manifest JSON inside fixtures root.")
-    p_gate.add_argument("--base-dir", type=Path, required=True, help="Directory inside D:\\AureoleBI\\scripts\\ingestion\\fixtures.")
+    p_gate.add_argument("--manifest", type=Path, required=True, help="Path to receipt manifest JSON.")
+    p_gate.add_argument("--base-dir", type=Path, required=True, help="Directory inside permitted containment root.")
     p_gate.add_argument("--approved-scr", type=str, default=None, help=scr_help)
     p_gate.add_argument("--report-out", type=Path, default=None, help="Optional deterministic JSON report path.")
     p_gate.add_argument("--receipt-register-out", type=Path, default=None, help="Optional XLSX output path.")
+    p_gate.add_argument(
+        "--mode",
+        choices=[contracts.MODE_SYNTHETIC_FIXTURE, contracts.MODE_STAGE3B_AUTHORIZED],
+        default=contracts.MODE_SYNTHETIC_FIXTURE,
+        help="Governance mode (defaults to SYNTHETIC_FIXTURE_ONLY).",
+    )
+    p_gate.add_argument("--landing-root", type=Path, default=None, help="Authorized landing root for STAGE3B_AUTHORIZED mode.")
+    p_gate.add_argument("--mc06-registry", type=Path, default=None, help="Signed MC-06 release registry JSON for STAGE3B_AUTHORIZED mode.")
     return parser
 
 
@@ -289,6 +319,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 args.base_dir,
                 approved_scr=args.approved_scr,
                 receipt_register_out=args.receipt_register_out,
+                mode=args.mode,
+                landing_root=args.landing_root,
+                mc06_registry_path=args.mc06_registry,
             )
         elif args.subcommand == "scan-pii":
             exit_code, result = run_scan_pii(
@@ -304,6 +337,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 approved_scr=args.approved_scr,
                 report_out=args.report_out,
                 receipt_register_out=args.receipt_register_out,
+                mode=args.mode,
+                landing_root=args.landing_root,
+                mc06_registry_path=args.mc06_registry,
             )
     except ValueError as exc:
         exit_code = EXIT_RECEIPT_OR_SCOPE_REJECTED
