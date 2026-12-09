@@ -3,11 +3,13 @@ import { RefreshCw } from 'lucide-react';
 import { Sidebar, MobileMenuButton } from './components/Sidebar';
 import { GovernanceView } from './components/GovernanceView';
 import { ProductionReadinessView } from './components/ProductionReadinessView';
+import { DemoCollectionView } from './components/DemoCollectionView';
 import { KpiSpecsView } from './components/KpiSpecsView';
 import { GatekeeperView } from './components/GatekeeperView';
 import { DryRunSchemaView } from './components/DryRunSchemaView';
 import { SandboxDashboardView } from './components/SandboxDashboardView';
 import type {
+  DemoCollectionPayload,
   DryRunPayload,
   GatekeeperFixture,
   KpiRegistryPayload,
@@ -20,6 +22,7 @@ import type {
 const VIEW_BREADCRUMBS: Record<TrackView, { track: string; title: string }> = {
   governance: { track: 'Track 1 · Authoritative APE', title: 'Governance & Readiness' },
   readiness: { track: 'Track 1 · Authoritative APE', title: '100% Completion & Production Ops' },
+  demo: { track: 'Independent Demo · SYNTHETIC', title: 'Synthetic Data Collection Status' },
   kpis: { track: 'Track 1 · Authoritative APE', title: 'Pre-Validation KPI Specs' },
   gatekeeper: { track: 'Track 1 · Authoritative APE', title: 'PII & Receipt Gatekeeper' },
   dryrun: { track: 'Track 1 · Authoritative APE', title: 'Stage 3B Dry Run & Schema' },
@@ -32,6 +35,7 @@ export default function App() {
 
   const [overview, setOverview] = useState<OverviewPayload | null>(null);
   const [prodReadiness, setProdReadiness] = useState<ProductionReadinessPayload | null>(null);
+  const [demoCollection, setDemoCollection] = useState<DemoCollectionPayload | null>(null);
   const [kpiRegistry, setKpiRegistry] = useState<KpiRegistryPayload | null>(null);
   const [dryRun, setDryRun] = useState<DryRunPayload | null>(null);
   const [fixtures, setFixtures] = useState<GatekeeperFixture[]>([]);
@@ -44,22 +48,24 @@ export default function App() {
     setLoading(true);
     setError(null);
     try {
-      const [ovRes, prRes, kpiRes, dryRes, fixRes, sbRes] = await Promise.all([
+      const [ovRes, prRes, demoRes, kpiRes, dryRes, fixRes, sbRes] = await Promise.all([
         fetch('/api/overview'),
         fetch('/api/production-readiness'),
+        fetch('/api/demo-collection'),
         fetch('/api/track1/kpis'),
         fetch('/api/track1/dryrun'),
         fetch('/api/track1/gatekeeper/fixtures'),
         fetch('/api/track2/sandbox'),
       ]);
 
-      if (!ovRes.ok || !prRes.ok || !kpiRes.ok || !dryRes.ok || !fixRes.ok || !sbRes.ok) {
+      if (!ovRes.ok || !prRes.ok || !demoRes.ok || !kpiRes.ok || !dryRes.ok || !fixRes.ok || !sbRes.ok) {
         throw new Error('One or more repository data endpoints failed to respond.');
       }
 
-      const [ovData, prData, kpiData, dryData, fixData, sbData] = await Promise.all([
+      const [ovData, prData, demoData, kpiData, dryData, fixData, sbData] = await Promise.all([
         ovRes.json() as Promise<OverviewPayload>,
         prRes.json() as Promise<ProductionReadinessPayload>,
+        demoRes.json() as Promise<DemoCollectionPayload>,
         kpiRes.json() as Promise<KpiRegistryPayload>,
         dryRes.json() as Promise<DryRunPayload>,
         fixRes.json() as Promise<{ fixtures: GatekeeperFixture[] }>,
@@ -68,6 +74,7 @@ export default function App() {
 
       setOverview(ovData);
       setProdReadiness(prData);
+      setDemoCollection(demoData);
       setKpiRegistry(kpiData);
       setDryRun(dryData);
       setFixtures(fixData.fixtures ?? []);
@@ -102,7 +109,11 @@ export default function App() {
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm min-w-0">
               <span
                 className={`hidden sm:inline whitespace-nowrap ${
-                  activeView === 'sandbox' ? 'text-red-700 font-medium' : 'text-slate-500'
+                  activeView === 'sandbox'
+                    ? 'text-red-700 font-medium'
+                    : activeView === 'demo'
+                      ? 'text-amber-700 font-medium'
+                      : 'text-slate-500'
                 }`}
               >
                 {crumb.track}
@@ -158,6 +169,9 @@ export default function App() {
               )}
               {activeView === 'readiness' && prodReadiness && (
                 <ProductionReadinessView data={prodReadiness} />
+              )}
+              {activeView === 'demo' && demoCollection && (
+                <DemoCollectionView data={demoCollection} />
               )}
               {activeView === 'kpis' && kpiRegistry && <KpiSpecsView data={kpiRegistry} />}
               {activeView === 'gatekeeper' && <GatekeeperView fixtures={fixtures} />}

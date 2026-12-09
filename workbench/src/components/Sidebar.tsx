@@ -4,6 +4,7 @@ import {
   Database,
   FileCheck2,
   FlaskConical,
+  Layers,
   Menu,
   ShieldCheck,
   X,
@@ -54,6 +55,15 @@ const TRACK1_ITEMS: NavItem[] = [
     label: 'Dry Run & Schema',
     caption: '41 Defects · 14 Tables',
     icon: Database,
+  },
+];
+
+const DEMO_ITEMS: NavItem[] = [
+  {
+    id: 'demo',
+    label: 'Demo Data Collection',
+    caption: '6 Datasets · SYNTHETIC',
+    icon: Layers,
   },
 ];
 
@@ -117,6 +127,46 @@ export function Sidebar({
                   <Icon
                     className={`w-4 h-4 mt-0.5 shrink-0 ${
                       isActive ? 'text-blue-700' : 'text-slate-400'
+                    }`}
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0">
+                    <span className="block text-sm font-medium leading-tight truncate">
+                      {item.label}
+                    </span>
+                    <span className="block text-xs text-slate-500 mt-0.5 truncate">
+                      {item.caption}
+                    </span>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <div className="pt-4 border-t border-slate-200">
+          <p className="px-3 mb-2 text-xs font-semibold text-amber-700">
+            Independent Demo · SYNTHETIC
+          </p>
+          <div className="space-y-1">
+            {DEMO_ITEMS.map((item) => {
+              const Icon = item.icon;
+              const isActive = activeView === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => handleSelect(item.id)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`w-full flex items-start gap-3 px-3 py-2.5 rounded-lg text-left transition-colors ${
+                    isActive
+                      ? 'bg-amber-50 text-amber-800'
+                      : 'text-slate-700 hover:bg-slate-100 hover:text-slate-900'
+                  }`}
+                >
+                  <Icon
+                    className={`w-4 h-4 mt-0.5 shrink-0 ${
+                      isActive ? 'text-amber-700' : 'text-slate-400'
                     }`}
                     aria-hidden="true"
                   />

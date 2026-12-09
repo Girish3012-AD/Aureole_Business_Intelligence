@@ -27,8 +27,12 @@ def run_scheduled_ingestion_cycle(
     mode: str = contracts.MODE_SYNTHETIC_FIXTURE,
     landing_root: Optional[Union[Path, str]] = None,
     mc06_registry_path: Optional[Union[Path, str]] = None,
+    demo_root: Optional[Union[Path, str]] = None,
+    demo_registry_path: Optional[Union[Path, str]] = None,
     archive_root: Optional[Union[Path, str]] = None,
     engineer_policy: str = ENGINEER_POLICY_OPT_C3_EXCLUDE,
+    pg_connection: Any = None,
+    pg_role: Optional[str] = "ape_etl_writer",
 ) -> Dict[str, Any]:
     """Executes an atomic scheduled ingestion cycle across a list of manifests."""
     lpath = Path(lockfile_path).resolve()
@@ -48,8 +52,12 @@ def run_scheduled_ingestion_cycle(
             mode=mode,
             landing_root=landing_root,
             mc06_registry_path=mc06_registry_path,
+            demo_root=demo_root,
+            demo_registry_path=demo_registry_path,
             archive_root=archive_root,
             engineer_policy=engineer_policy,
+            pg_connection=pg_connection,
+            pg_role=pg_role,
         )
         batch_outcomes: List[Dict[str, Any]] = []
         for mpath in manifests:

@@ -1,0 +1,3 @@
+assignment_id,ticket_id,engineer_id,visit_number,assigned_at,site_arrival_at,site_departure_at,visit_outcome,travel_distance_km,travel_cost_inr,allowance_inr,target_entity_code,data_classification,synthetic_label
+9001,TKT_DEMO_9999,ENG_0001,1,2026-01-01T10:45:00+05:30,2026-01-01T13:45:00+05:30,2026-01-01T15:45:00+05:30,Follow_Up_Required,228.36,2027.18,582.53,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+9002,TKT_DEMO_0001,ENG_9999,1,2026-01-01T10:45:00+05:30,2026-01-01T13:45:00+05:30,2026-01-01T15:45:00+05:30,Follow_Up_Required,228.36,2027.18,582.53,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC

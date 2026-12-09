@@ -37,6 +37,15 @@ test('allows paths strictly within permitted read-only subtrees', () => {
       '08_BA001_to_BA006_Management_Approval_Execution_Package.md',
     ),
   );
+
+  const demoSummaryPath = resolveSafeRepoPath(
+    FAKE_ROOT,
+    '04_Independent_Demo_Platform/03_Manifests/Collection_Summary.json',
+  );
+  assert.equal(
+    demoSummaryPath,
+    path.resolve(FAKE_ROOT, '04_Independent_Demo_Platform', '03_Manifests', 'Collection_Summary.json'),
+  );
 });
 
 test('blocks parent directory traversal and sibling prefix bypass attempts', () => {

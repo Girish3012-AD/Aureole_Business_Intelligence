@@ -15,7 +15,7 @@ import zipfile
 import zlib
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Set, Tuple, Union
+from typing import Any, Callable, Dict, FrozenSet, Iterable, List, Optional, Sequence, Set, Tuple, Union
 
 import openpyxl
 
@@ -289,6 +289,9 @@ def _scan_tabular_rows(
     if dataset_id in ("PM01", "PM05") and "customer_id" not in seen_headers:
         _record_violation(buckets, "ANON-01", "MISSING_REQUIRED_SURROGATE_COLUMN", "header", "customer_id")
         flagged_rows.add(1)
+    if dataset_id == "PM11" and "engineer_id" not in seen_headers:
+        _record_violation(buckets, "ANON-03", "MISSING_REQUIRED_SURROGATE_COLUMN", "header", "engineer_id")
+        flagged_rows.add(1)
 
     row_count = 0
     for row_idx, row_vals in enumerate(rows, start=2):
@@ -318,8 +321,12 @@ def _scan_tabular_rows(
                     _record_violation(buckets, "ANON-01", "INVALID_CUSTOMER_SURROGATE", "cell", "customer_id")
                     flagged_rows.add(row_idx)
 
-            if norm_col in ENGINEER_KEY_COLUMNS and val_str:
-                if not ENGINEER_SURROGATE_RE.match(val_str):
+            if norm_col in ENGINEER_KEY_COLUMNS:
+                if not val_str:
+                    if dataset_id == "PM11":
+                        _record_violation(buckets, "ANON-03", "BLANK_ENGINEER_SURROGATE", "cell", "engineer_id")
+                        flagged_rows.add(row_idx)
+                elif not ENGINEER_SURROGATE_RE.match(val_str):
                     _record_violation(buckets, "ANON-03", "INVALID_ENGINEER_SURROGATE", "cell", "engineer_id")
                     flagged_rows.add(row_idx)
 
@@ -1305,10 +1312,62 @@ def _build_sql_quarantine_payload(violations: Sequence[RedactedViolation], flagg
     }
 
 
-def _scan_verified_bytes(raw_bytes: bytes, dataset_id: str, file_ext: str) -> PiiScanResult:
+def payload_contains_synthetic_marker(raw_bytes: bytes, file_ext: str) -> bool:
+    """Checks fail-closed whether payload text contains an explicit uppercase 'SYNTHETIC' label."""
+    ext = file_ext.lstrip(".").lower()
+    if not raw_bytes or len(raw_bytes) > contracts.MAX_INPUT_FILE_BYTES:
+        return False
+
+    try:
+        if ext in ("csv", "txt"):
+            text = raw_bytes.decode("utf-8-sig", errors="strict")
+            return "SYNTHETIC" in text
+
+        if ext == "pdf":
+            budget = _TextBudget(contracts.MAX_EXTRACTED_TEXT_BYTES)
+            lines = _extract_pdf_text_lines(raw_bytes, budget)
+            return any("SYNTHETIC" in ln for ln in lines)
+
+        if ext == "xlsx":
+            total_xml_bytes = 0
+            with zipfile.ZipFile(io.BytesIO(raw_bytes), "r") as zf:
+                infos = zf.infolist()
+                if len(infos) > contracts.MAX_XLSX_ZIP_ENTRIES:
+                    return False
+                for info in infos:
+                    name_low = info.filename.lower()
+                    if not (
+                        name_low == "xl/sharedstrings.xml"
+                        or (name_low.startswith("xl/worksheets/") and name_low.endswith(".xml"))
+                    ):
+                        continue
+                    total_xml_bytes += info.file_size
+                    if total_xml_bytes > contracts.MAX_XLSX_TOTAL_DECOMPRESSED_BYTES:
+                        return False
+                    with zf.open(info, "r") as member:
+                        chunk = member.read(contracts.MAX_XLSX_TOTAL_DECOMPRESSED_BYTES + 1)
+                    if len(chunk) > contracts.MAX_XLSX_TOTAL_DECOMPRESSED_BYTES:
+                        return False
+                    if "SYNTHETIC" in chunk.decode("utf-8", errors="ignore"):
+                        return True
+            return False
+    except Exception:
+        return False
+
+    return False
+
+
+def _scan_verified_bytes(
+    raw_bytes: bytes,
+    dataset_id: str,
+    file_ext: str,
+    *,
+    allowed_formats: Optional[Dict[str, FrozenSet[str]]] = None,
+) -> PiiScanResult:
     """Internal byte-buffer scanner operating on pre-verified immutable bytes (AUD-05 TOCTOU-safe)."""
     ext = file_ext.lstrip(".").lower()
-    allowed_exts = SUPPORTED_DATASET_FORMATS.get(dataset_id, frozenset())
+    format_map = SUPPORTED_DATASET_FORMATS if allowed_formats is None else allowed_formats
+    allowed_exts = format_map.get(dataset_id, frozenset())
     scanner = _FORMAT_SCANNERS.get(ext) if ext in allowed_exts else None
     if scanner is None:
         violations = [RedactedViolation("CP-02", "UNSUPPORTED_FILE_FORMAT", "file", "resolution_summary", 1)]

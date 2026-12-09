@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_005",
+  "column_count": 23,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM06",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "CSV",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM06/PM06_BATCH_20261209_005_df24359c.csv",
+  "file_size_bytes": 61191,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "180 synthetic service tickets (Breakdown, Preventive_Maintenance, Warranty, Installation)",
+  "original_filename": "PM06_BATCH_20261209_005_df24359c.csv",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_005/PM06_BATCH_20261209_005_df24359c.csv",
+  "received_date": "2026-12-09",
+  "row_count": 180,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "df24359cb8472714a3adece07156241dddf7bd98992ffc70733c6398a833fd37",
+  "source_system_tag": "DEMO_SYNTH_SVC_DESK",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

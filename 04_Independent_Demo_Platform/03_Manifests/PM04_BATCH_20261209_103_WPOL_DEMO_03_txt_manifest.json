@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_103",
+  "column_count": 1,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM04",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "TXT",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM04/PM04_BATCH_20261209_103_5dfd08da.txt",
+  "file_size_bytes": 612,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "SYNTHETIC fictional PM04 warranty policy (18m) for Pure Steam Generator",
+  "original_filename": "PM04_BATCH_20261209_103_5dfd08da.txt",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_103/PM04_BATCH_20261209_103_5dfd08da.txt",
+  "received_date": "2026-12-09",
+  "row_count": 8,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "5dfd08dae21edf71c00e38d25ab8df46ba9d975e73375204697b30c9de45fa18",
+  "source_system_tag": "DEMO_SYNTH_POLICY_DOC",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

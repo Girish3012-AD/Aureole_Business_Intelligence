@@ -1,0 +1,17 @@
+{
+  "batch_id": "BATCH_20261209_913",
+  "data_classification": "STAGE_3B_AUTHORIZED",
+  "dataset_id": "PM01",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "CSV",
+  "file_relpath": "02_Adversarial_Datasets/PM01_BATCH_20261209_913_e88a761c.csv",
+  "file_size_bytes": 541,
+  "mc06_release_ref": "MC06-REL-FAKE-013",
+  "original_filename": "PM01_BATCH_20261209_913_e88a761c.csv",
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_913/PM01_BATCH_20261209_913_e88a761c.csv",
+  "received_date": "2026-12-09",
+  "sha256_checksum": "e88a761cb10f8f671c25cfa3867cd086f5544e0128ed2e5fde381a9d99baab34",
+  "source_system_tag": "APE_ERP_PROD",
+  "synthetic_label": "REAL",
+  "target_entity_code": "APE"
+}

@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_006",
+  "column_count": 23,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM06",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "XLSX",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM06/PM06_BATCH_20261209_006_33c4b05e.xlsx",
+  "file_size_bytes": 26822,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "180 synthetic service tickets XLSX",
+  "original_filename": "PM06_BATCH_20261209_006_33c4b05e.xlsx",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_006/PM06_BATCH_20261209_006_33c4b05e.xlsx",
+  "received_date": "2026-12-09",
+  "row_count": 180,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "33c4b05e43febaf42c8a293473637147d112f3c05cc33ad9d8448d9f99c2c140",
+  "source_system_tag": "DEMO_SYNTH_SVC_DESK",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

@@ -1,0 +1,8 @@
+SYNTHETIC WARRANTY POLICY DOCUMENT - INDEPENDENT DEMO ONLY
+Classification: SYNTHETIC_INDEPENDENT_DEMO | Policy ID: WPOL_DEMO_05 | Target Entity: APE
+Covered Model: Multi-Column Distillation
+Standard Warranty Duration: 24 months (install_date or dispatch_date + 18m demo rule)
+Coverage Matrix: parts_covered=True, labour_covered=True, travel_covered=True, consumables_excluded=True
+Effective Window: 2024-07-01 to 2028-12-31 | Active=True
+Exclusions Summary: CIP chemical reagents, gaskets, and mechanical seal faces excluded.
+Governance Notice: SYNTHETIC DEMO RECORD ONLY - ZERO REAL APE COMPANY SIGNATURE

@@ -1,0 +1,8 @@
+SYNTHETIC WARRANTY POLICY DOCUMENT - INDEPENDENT DEMO ONLY
+Classification: SYNTHETIC_INDEPENDENT_DEMO | Policy ID: WPOL_DEMO_03 | Target Entity: APE
+Covered Model: Pure Steam Generator
+Standard Warranty Duration: 18 months (install_date or dispatch_date + 18m demo rule)
+Coverage Matrix: parts_covered=True, labour_covered=True, travel_covered=True, consumables_excluded=True
+Effective Window: 2024-01-01 to OPEN_ENDED | Active=True
+Exclusions Summary: Feedwater scaling above RO conductivity limits and filter cartridges excluded.
+Governance Notice: SYNTHETIC DEMO RECORD ONLY - ZERO REAL APE COMPANY SIGNATURE

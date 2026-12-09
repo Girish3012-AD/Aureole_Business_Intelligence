@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_010",
+  "column_count": 12,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM12",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "XLSX",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM12/PM12_BATCH_20261209_010_d0f4ac07.xlsx",
+  "file_size_bytes": 11146,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "95 synthetic spare-parts consumption records XLSX",
+  "original_filename": "PM12_BATCH_20261209_010_d0f4ac07.xlsx",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_010/PM12_BATCH_20261209_010_d0f4ac07.xlsx",
+  "received_date": "2026-12-09",
+  "row_count": 95,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "d0f4ac07aed1e838f5a1c894c94649b1461e07e63a05c77904a8253f4b8269b8",
+  "source_system_tag": "DEMO_SYNTH_STORES",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

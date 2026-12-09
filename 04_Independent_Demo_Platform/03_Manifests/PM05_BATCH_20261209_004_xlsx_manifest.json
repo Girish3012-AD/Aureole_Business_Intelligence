@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_004",
+  "column_count": 12,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM05",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "XLSX",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM05/PM05_BATCH_20261209_004_cf2292fc.xlsx",
+  "file_size_bytes": 9282,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "64 synthetic AMC contracts XLSX",
+  "original_filename": "PM05_BATCH_20261209_004_cf2292fc.xlsx",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_004/PM05_BATCH_20261209_004_cf2292fc.xlsx",
+  "received_date": "2026-12-09",
+  "row_count": 64,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "cf2292fc57b6e5f9ad6a07a389a7d9e0c2629f2b03f623ca6e3c979dce6e42ed",
+  "source_system_tag": "DEMO_SYNTH_AMC_REG",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

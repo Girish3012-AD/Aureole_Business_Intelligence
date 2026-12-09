@@ -1479,3 +1479,123 @@ def test_cf07_and_cf09_stage3b_authorized_mode_with_mc06_registry(
     assert res_ok["outcome"] == OUTCOME_PASS_ZERO_PII
     assert res_ok["governance_mode"] == "STAGE3B_AUTHORIZED"
 
+
+def test_independent_demo_mode_isolation_and_synthetic_guards(tmp_path: Path) -> None:
+    """INDEPENDENT_DEMO accepts only SYNTHETIC files with a dedicated demo registry and isolates PM11/PM12 from real SCR."""
+    demo_root = tmp_path / "demo_platform"
+    batch_dir = demo_root / "batch_001"
+    batch_dir.mkdir(parents=True)
+
+    pm11_payload = (
+        b"assignment_id,ticket_id,engineer_id,visit_number,target_entity_code,synthetic_label\n"
+        b"1,TKT_DEMO_001,ENG_0001,1,APE,SYNTHETIC\n"
+    )
+    sha_pm11 = hashlib.sha256(pm11_payload).hexdigest().lower()
+    fn_pm11 = f"PM11_BATCH_20261209_001_{sha_pm11[:8]}.csv"
+    (batch_dir / fn_pm11).write_bytes(pm11_payload)
+
+    m_pm11 = batch_dir / "pm11_demo_manifest.json"
+    m_pm11.write_text(json.dumps({
+        "batch_id": "BATCH_20261209_001",
+        "dataset_id": "PM11",
+        "file_format": "CSV",
+        "original_filename": fn_pm11,
+        "file_relpath": f"batch_001/{fn_pm11}",
+        "raw_storage_relpath": f"demo/raw/BATCH_20261209_001/{fn_pm11}",
+        "sha256_checksum": sha_pm11,
+        "file_size_bytes": len(pm11_payload),
+        "target_entity_code": "APE",
+        "source_system_tag": "DEMO_SYNTH_FIELD_OPS",
+        "mc06_release_ref": "DEMO-NO-MC06",
+        "demo_auth_ref": "DEMO-AUTH-UNIT-001",
+        "received_date": "2026-12-09",
+        "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+        "synthetic_label": "SYNTHETIC",
+    }), encoding="utf-8")
+
+    demo_reg = tmp_path / "demo_registry.json"
+    demo_reg.write_text(json.dumps({
+        "registry_mode": "INDEPENDENT_DEMO",
+        "real_company_data_permitted": False,
+        "real_mc01_to_mc06_status": "PENDING",
+        "demo_authorizations": [{
+            "demo_auth_ref": "DEMO-AUTH-UNIT-001",
+            "status": "DEMO_APPROVED",
+            "synthetic_only": True,
+            "real_company_data_permitted": False,
+            "target_entity_code": "APE",
+            "allowed_datasets": ["PM01", "PM11"],
+            "demo_optional_datasets_enabled": True,
+            "isolated_from_real_scr": True,
+            "allowed_batches": ["BATCH_20261209_001"],
+        }],
+    }), encoding="utf-8")
+
+    # 1. INDEPENDENT_DEMO passes for demo-authorized PM11 while SCR stays False
+    rc_demo, res_demo = run_gatekeeper(
+        m_pm11,
+        demo_root,
+        mode=contracts.MODE_INDEPENDENT_DEMO,
+        demo_root=demo_root,
+        demo_registry_path=demo_reg,
+    )
+    assert rc_demo == EXIT_PASS_ZERO_PII
+    assert res_demo["outcome"] == OUTCOME_PASS_ZERO_PII
+    assert res_demo["governance_mode"] == "INDEPENDENT_DEMO"
+    assert contracts.SCR_AUTHORIZATION_ENABLED is False
+
+    # 2. STAGE3B_AUTHORIZED rejects demo PM11 even with a real-style MC06 registry
+    mc06_reg = tmp_path / "mc06_reg.json"
+    mc06_reg.write_text(json.dumps({
+        "releases": [{
+            "mc06_release_ref": "DEMO-NO-MC06",
+            "status": "CONFIRMED",
+            "authorized_datasets": ["PM11"],
+            "authorized_batches": ["BATCH_20261209_001"],
+        }]
+    }), encoding="utf-8")
+    rc_s3b, _ = run_gatekeeper(
+        m_pm11,
+        demo_root,
+        mode=contracts.MODE_STAGE3B_AUTHORIZED,
+        landing_root=demo_root,
+        mc06_registry_path=mc06_reg,
+    )
+    assert rc_s3b == EXIT_RECEIPT_OR_SCOPE_REJECTED
+
+    # 3. Real Stage 3B classification & MC06 token rejected in INDEPENDENT_DEMO
+    real_payload = b"unit_id,model_type,product_family,customer_id\nAPE-01,Autoclave,Autoclave,CUST_0001\n"
+    sha_real = hashlib.sha256(real_payload).hexdigest().lower()
+    fn_real = f"PM01_BATCH_20261209_001_{sha_real[:8]}.csv"
+    (batch_dir / fn_real).write_bytes(real_payload)
+    m_real = batch_dir / "pm01_real_manifest.json"
+    m_real.write_text(json.dumps({
+        "batch_id": "BATCH_20261209_001",
+        "dataset_id": "PM01",
+        "file_format": "CSV",
+        "original_filename": fn_real,
+        "file_relpath": f"batch_001/{fn_real}",
+        "raw_storage_relpath": f"demo/raw/BATCH_20261209_001/{fn_real}",
+        "sha256_checksum": sha_real,
+        "file_size_bytes": len(real_payload),
+        "target_entity_code": "APE",
+        "source_system_tag": "APE_ERP_PROD",
+        "mc06_release_ref": "MC06-REL-20261209-001",
+        "demo_auth_ref": "DEMO-AUTH-UNIT-001",
+        "received_date": "2026-12-09",
+        "data_classification": "STAGE_3B_AUTHORIZED",
+        "synthetic_label": "REAL",
+    }), encoding="utf-8")
+    rc_real, res_real = run_gatekeeper(
+        m_real,
+        demo_root,
+        mode=contracts.MODE_INDEPENDENT_DEMO,
+        demo_root=demo_root,
+        demo_registry_path=demo_reg,
+    )
+    assert rc_real == EXIT_RECEIPT_OR_SCOPE_REJECTED
+    assert any("DEMO_CLASSIFICATION_GUARD" in e for e in res_real["receipt"]["errors"])
+    assert any("DEMO_MC06_GUARD" in e for e in res_real["receipt"]["errors"])
+    assert any("DEMO_SOURCE_TAG_GUARD" in e for e in res_real["receipt"]["errors"])
+
+

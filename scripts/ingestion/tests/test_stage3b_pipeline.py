@@ -269,3 +269,119 @@ def test_profiler_and_end_to_end_stage3b_etl_loader_topological_and_archive(tmp_
     assert prof.fk_orphan_count == 1
     assert prof.accepted_row_count == 1
     assert prof.discovered_reference_values["ticket_type"] == ["Breakdown"]
+
+
+def test_immutable_archive_never_overwrites_detects_duplicate_and_tamper(tmp_path: Path) -> None:
+    """Raw archiver verifies SHA-256 post-write, preserves mode 0444, detects duplicates, and rejects tampering."""
+    import os
+
+    fixtures_dir = contracts.PERMITTED_FIXTURES_DIR
+    m_pm01 = fixtures_dir / "clean" / "PM01_manifest.json"
+    archive_root = tmp_path / "immutable_raw_archive"
+
+    # 1. First registration writes read-only archive and verifies digest
+    first = register_and_archive_batch(m_pm01, fixtures_dir, archive_root=archive_root)
+    assert first.accepted is True
+    assert first.archive_verified is True
+    assert first.duplicate_archive_detected is False
+    assert first.archived_sha256 == first.sha256_checksum
+    assert first.archived_raw_path is not None
+    arch_file = Path(first.archived_raw_path)
+    assert arch_file.is_file()
+    assert (arch_file.stat().st_mode & stat.S_IWUSR) == 0
+
+    # 2. Second registration detects identical duplicate without overwriting
+    second = register_and_archive_batch(m_pm01, fixtures_dir, archive_root=archive_root)
+    assert second.accepted is True
+    assert second.archive_verified is True
+    assert second.duplicate_archive_detected is True
+    assert second.archived_sha256 == first.sha256_checksum
+
+    # 3. Simulated tampering on archived file fails closed without silent overwrite
+    os.chmod(arch_file, stat.S_IRUSR | stat.S_IWUSR)
+    arch_file.write_bytes(b"corrupted,archive,bytes\n")
+    os.chmod(arch_file, stat.S_IRUSR | stat.S_IRGRP | stat.S_IROTH)
+
+    tampered = register_and_archive_batch(m_pm01, fixtures_dir, archive_root=archive_root)
+    assert tampered.accepted is False
+    assert tampered.gate_outcome == "ARCHIVE_TAMPER_DETECTED"
+    assert arch_file.read_bytes() == b"corrupted,archive,bytes\n"
+
+
+def test_strict_schema_validation_dates_fks_categories_and_amc_overlaps() -> None:
+    """strict_schema=True quarantines date/numeric/FK defects, maps unknown categories, and flags AMC overlaps."""
+    pm01_res = normalize_and_validate_rows(
+        "PM01",
+        [
+            {
+                "unit_id": "EQ_OK_01",
+                "model_type": "Horizontal Autoclave",
+                "product_family": "Autoclave",
+                "customer_id": "CUST_0001",
+                "client_segment": "Semiconductor_Unmapped",
+                "chamber_capacity_liters": "500",
+                "manufacturing_year": "2024",
+                "dispatch_date": "2024-02-01",
+                "install_date": "2024-02-10",
+            },
+            {
+                "unit_id": "EQ_BAD_DATE",
+                "model_type": "Horizontal Autoclave",
+                "product_family": "Autoclave",
+                "customer_id": "CUST_0001",
+                "dispatch_date": "2024-05-10",
+                "install_date": "2024-05-01",
+            },
+            {
+                "unit_id": "EQ_BAD_NUM",
+                "model_type": "Horizontal Autoclave",
+                "product_family": "Autoclave",
+                "customer_id": "CUST_0001",
+                "chamber_capacity_liters": "-50",
+            },
+        ],
+        known_customer_ids={"CUST_0001"},
+        strict_schema=True,
+    )
+    assert pm01_res.mass_balance_ok
+    assert len(pm01_res.accepted_rows) == 1
+    assert pm01_res.accepted_rows[0]["client_segment"] == "UNCLASSIFIED"
+    assert len(pm01_res.warnings) == 1 and pm01_res.warnings[0].warning_code == "UNMAPPED_CATEGORY"
+    assert [q.violation_code for q in pm01_res.quarantined_rows] == [
+        "DATE_CHRONOLOGY_ERROR",
+        "INVALID_NUMERIC_OR_CATEGORY",
+    ]
+
+    pm05_res = normalize_and_validate_rows(
+        "PM05",
+        [
+            {
+                "amc_contract_id": "AMC_01",
+                "unit_id": "EQ_OK_01",
+                "customer_id": "CUST_0001",
+                "contract_type": "Comprehensive",
+                "start_date": "2026-01-01",
+                "end_date": "2026-12-31",
+                "annual_fee_inr": "50000.00",
+                "entitled_pm_visits": "4",
+                "renewal_status": "Active",
+            },
+            {
+                "amc_contract_id": "AMC_02",
+                "unit_id": "EQ_OK_01",
+                "customer_id": "CUST_0001",
+                "contract_type": "Comprehensive",
+                "start_date": "2026-06-01",
+                "end_date": "2027-05-31",
+                "annual_fee_inr": "45000.00",
+                "entitled_pm_visits": "2",
+                "renewal_status": "Active",
+            },
+        ],
+        known_unit_ids={"EQ_OK_01"},
+        known_customer_ids={"CUST_0001"},
+        strict_schema=True,
+    )
+    assert pm05_res.mass_balance_ok
+    assert len(pm05_res.accepted_rows) == 2
+    assert pm05_res.amc_overlap_units == ["EQ_OK_01"]

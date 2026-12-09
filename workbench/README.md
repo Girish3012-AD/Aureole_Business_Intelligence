@@ -23,6 +23,6 @@ npm run dev      # Start local Express + Vite dev server on http://127.0.0.1:300
 
 ## Security & Architecture Notes
 
-- All repository artifact reads in `server.ts` resolve through `resolveSafeRepoPath` and `readRepoTextSafe` (`src/lib/repoPath.ts`), enforcing `path.relative` + `fs.realpath` containment strictly inside six read-only subtrees (`00_Project_Management/Production_Readiness/`, `00_Project_Management/Business_Acceptance/`, `03_Database_Architecture/`, `AureoleBI_Synthetic_Stage3B_DryRun/`, `scripts/ingestion/fixtures/`, `AureoleBI_Project_Handover/`).
+- All repository artifact reads in `server.ts` resolve through `resolveSafeRepoPath` and `readRepoTextSafe` (`src/lib/repoPath.ts`), enforcing `path.relative` + `fs.realpath` containment strictly inside seven read-only subtrees (`00_Project_Management/Production_Readiness/`, `00_Project_Management/Business_Acceptance/`, `03_Database_Architecture/`, `04_Independent_Demo_Platform/`, `AureoleBI_Synthetic_Stage3B_DryRun/`, `scripts/ingestion/fixtures/`, `AureoleBI_Project_Handover/`).
 - Server binds `127.0.0.1:3000` by default (`HOST` / `PORT` in `.env.example`).
 - Does not modify any Track 1 protected baseline, SQL DDL, or SHA-256 manifest.

@@ -33,8 +33,20 @@ PROHIBITED_DATA_DIRS: Tuple[Path, ...] = (
 
 MODE_SYNTHETIC_FIXTURE = "SYNTHETIC_FIXTURE_ONLY"
 MODE_STAGE3B_AUTHORIZED = "STAGE3B_AUTHORIZED"
+MODE_INDEPENDENT_DEMO = "INDEPENDENT_DEMO"
+ALL_GOVERNANCE_MODES: FrozenSet[str] = frozenset({
+    MODE_SYNTHETIC_FIXTURE,
+    MODE_STAGE3B_AUTHORIZED,
+    MODE_INDEPENDENT_DEMO,
+})
 DATA_CLASSIFICATION_SYNTHETIC = "SYNTHETIC_FIXTURE"
 DATA_CLASSIFICATION_STAGE3B = "ANONYMISED_STAGE3B_EXTRACT"
+DATA_CLASSIFICATION_INDEPENDENT_DEMO = "SYNTHETIC_INDEPENDENT_DEMO"
+DEMO_SYNTHETIC_CLASSIFICATIONS: FrozenSet[str] = frozenset({
+    "SYNTHETIC",
+    DATA_CLASSIFICATION_INDEPENDENT_DEMO,
+})
+DEMO_PLATFORM_DIR: Path = REPO_ROOT / "04_Independent_Demo_Platform"
 
 # Resource limits to prevent memory exhaustion / zip bombs (AUD-06)
 MAX_MANIFEST_BYTES: int = 256 * 1024                # 256 KiB JSON manifest limit
@@ -57,6 +69,22 @@ SUPPORTED_DATASET_FORMATS: Dict[str, FrozenSet[str]] = {
     "PM05": frozenset({"csv", "xlsx"}),
     "PM06": frozenset({"csv", "xlsx"}),
 }
+
+# Isolated INDEPENDENT_DEMO scope (never activates real Track 1 SCR_AUTHORIZATION_ENABLED)
+DEMO_ALL_DATASETS: FrozenSet[str] = APPROVED_TRACK1_DATASETS | OPTIONAL_SCR_DATASETS
+DEMO_DATASET_FORMATS: Dict[str, FrozenSet[str]] = {
+    **SUPPORTED_DATASET_FORMATS,
+    "PM11": frozenset({"csv", "xlsx"}),
+    "PM12": frozenset({"csv", "xlsx"}),
+}
+DEMO_AUTH_REF_RE: Pattern[str] = re.compile(r"^DEMO-[A-Z0-9_-]{4,115}$")
+DEMO_FORBIDDEN_PROD_SOURCE_TAGS: FrozenSet[str] = frozenset({
+    "APE_ERP_PROD",
+    "APE_STAGE3B",
+    "APE_ERP_STAGE3B",
+    "PROD_EXTRACT",
+    "REAL_APE_ERP",
+})
 
 DATASET_DISPLAY_IDS: Dict[str, str] = {
     "PM01": "PM01 / DS-APE-01",
@@ -207,7 +235,16 @@ ALLOWED_SQL_FIELD_IDS: FrozenSet[str] = frozenset({
 SAFE_HEADER_LABELS: FrozenSet[str] = (
     ALLOWED_SQL_FIELD_IDS
     | FORBIDDEN_HEADER_KEYS
-    | frozenset({"entity", "entity_code", "target_entity_code", "company_code", "assigned_engineer", "technician_id"})
+    | frozenset({
+        "entity",
+        "entity_code",
+        "target_entity_code",
+        "company_code",
+        "assigned_engineer",
+        "technician_id",
+        "synthetic_label",
+        "data_classification",
+    })
 )
 REDACTED_HEADER_PLACEHOLDER = "[REDACTED_COLUMN_HEADER]"
 

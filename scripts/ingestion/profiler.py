@@ -8,6 +8,7 @@ referential join coverage against PM01.unit_id, and candidate reference codes.
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import io
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -17,6 +18,7 @@ import openpyxl
 
 from scripts.ingestion.normalizer import (
     DATASET_PK_COLUMN,
+    DEMO_OPTIONAL_PK_COLUMN,
     ENGINEER_POLICY_OPT_C3_EXCLUDE,
     normalize_and_validate_rows,
 )
@@ -37,6 +39,11 @@ class DatasetProfileReport:
     accepted_row_count: int
     quarantined_row_count: int
     discovered_reference_values: Dict[str, List[str]] = field(default_factory=dict)
+    date_chronology_error_count: int = 0
+    numeric_or_category_error_count: int = 0
+    missing_mandatory_count: int = 0
+    warning_count: int = 0
+    amc_overlap_units: List[str] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -50,6 +57,11 @@ class DatasetProfileReport:
             "fk_orphan_count": self.fk_orphan_count,
             "accepted_row_count": self.accepted_row_count,
             "quarantined_row_count": self.quarantined_row_count,
+            "date_chronology_error_count": self.date_chronology_error_count,
+            "numeric_or_category_error_count": self.numeric_or_category_error_count,
+            "missing_mandatory_count": self.missing_mandatory_count,
+            "warning_count": self.warning_count,
+            "amc_overlap_units": self.amc_overlap_units,
             "discovered_reference_values": self.discovered_reference_values,
         }
 
@@ -92,10 +104,22 @@ def profile_dataset_rows(
     rows: Sequence[Dict[str, Any]],
     *,
     known_unit_ids: Optional[Set[str]] = None,
+    known_customer_ids: Optional[Set[str]] = None,
+    known_warranty_policy_ids: Optional[Set[str]] = None,
+    known_amc_contract_ids: Optional[Set[str]] = None,
+    known_ticket_ids: Optional[Set[str]] = None,
+    known_engineer_ids: Optional[Set[str]] = None,
+    known_part_skus: Optional[Set[str]] = None,
     engineer_policy: str = ENGINEER_POLICY_OPT_C3_EXCLUDE,
+    strict_schema: bool = False,
+    allow_optional_datasets: bool = False,
+    reference_date: Optional[dt.date] = None,
 ) -> DatasetProfileReport:
     """Profiles tabular rows using the canonical normalizer and extracts domain statistics."""
-    if dataset_id not in DATASET_PK_COLUMN:
+    valid_ds = set(DATASET_PK_COLUMN.keys())
+    if allow_optional_datasets:
+        valid_ds.update(DEMO_OPTIONAL_PK_COLUMN.keys())
+    if dataset_id not in valid_ds:
         raise ValueError(f"Unsupported dataset_id for tabular profiling: {dataset_id}")
 
     col_names: List[str] = list(rows[0].keys()) if rows else []
@@ -110,18 +134,32 @@ def profile_dataset_rows(
         dataset_id,
         rows,
         known_unit_ids=known_unit_ids,
+        known_customer_ids=known_customer_ids,
+        known_warranty_policy_ids=known_warranty_policy_ids,
+        known_amc_contract_ids=known_amc_contract_ids,
+        known_ticket_ids=known_ticket_ids,
+        known_engineer_ids=known_engineer_ids,
+        known_part_skus=known_part_skus,
         engineer_policy=engineer_policy,
+        strict_schema=strict_schema,
+        allow_optional_datasets=allow_optional_datasets,
+        **({"reference_date": reference_date} if reference_date is not None else {}),
     )
 
-    collisions = sum(1 for q in norm_res.quarantined_rows if q.violation_code == "CF08_CASE_FOLDED_PK_COLLISION")
+    collisions = sum(1 for q in norm_res.quarantined_rows if q.violation_code in ("CF08_CASE_FOLDED_PK_COLLISION", "DUPLICATE_VISIT_TRIPLE"))
     overflows = sum(1 for q in norm_res.quarantined_rows if q.violation_code == "CF01_CF03_VARCHAR_WIDTH_OVERFLOW")
-    orphans = sum(1 for q in norm_res.quarantined_rows if q.violation_code == "ORPHAN_UNIT_ID_FK")
+    orphans = sum(1 for q in norm_res.quarantined_rows if q.quarantine_reason == "FK_ORPHAN")
+    date_errs = sum(1 for q in norm_res.quarantined_rows if q.quarantine_reason == "DATE_CHRONOLOGY_ERROR")
+    num_errs = sum(1 for q in norm_res.quarantined_rows if q.quarantine_reason == "INVALID_NUMERIC_OR_CATEGORY")
+    miss_errs = sum(1 for q in norm_res.quarantined_rows if q.violation_code in ("MISSING_PRIMARY_KEY", "MISSING_MANDATORY_FIELD"))
 
     ref_cols_by_dataset: Dict[str, Sequence[str]] = {
         "PM01": ("client_segment", "product_family", "control_type", "lifecycle_status", "region"),
         "PM04": ("model_type",),
         "PM05": ("contract_type", "renewal_status"),
         "PM06": ("ticket_type", "failure_mode", "severity", "ticket_status"),
+        "PM11": ("visit_outcome",),
+        "PM12": ("is_warranty_covered",),
     }
     discovered: Dict[str, List[str]] = {}
     for ref_col in ref_cols_by_dataset.get(dataset_id, ()):
@@ -144,5 +182,10 @@ def profile_dataset_rows(
         fk_orphan_count=orphans,
         accepted_row_count=len(norm_res.accepted_rows),
         quarantined_row_count=len(norm_res.quarantined_rows),
+        date_chronology_error_count=date_errs,
+        numeric_or_category_error_count=num_errs,
+        missing_mandatory_count=miss_errs,
+        warning_count=len(norm_res.warnings),
+        amc_overlap_units=list(norm_res.amc_overlap_units),
         discovered_reference_values=discovered,
     )

@@ -1,0 +1,8 @@
+SYNTHETIC WARRANTY POLICY DOCUMENT - INDEPENDENT DEMO ONLY
+Classification: SYNTHETIC_INDEPENDENT_DEMO | Policy ID: WPOL_DEMO_01 | Target Entity: APE
+Covered Model: Horizontal Autoclave
+Standard Warranty Duration: 12 months (install_date or dispatch_date + 18m demo rule)
+Coverage Matrix: parts_covered=True, labour_covered=True, travel_covered=False, consumables_excluded=True
+Effective Window: 2023-01-01 to OPEN_ENDED | Active=True
+Exclusions Summary: Door silicone gaskets, safety valve springs, and fuses excluded from standard warranty.
+Governance Notice: SYNTHETIC DEMO RECORD ONLY - ZERO REAL APE COMPANY SIGNATURE

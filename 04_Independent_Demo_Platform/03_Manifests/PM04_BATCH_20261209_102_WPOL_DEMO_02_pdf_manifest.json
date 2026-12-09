@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_102",
+  "column_count": 1,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM04",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "PDF",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM04/PM04_BATCH_20261209_102_9ab494a4.pdf",
+  "file_size_bytes": 759,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "SYNTHETIC fictional PM04 warranty policy (12m) for Vertical Autoclave",
+  "original_filename": "PM04_BATCH_20261209_102_9ab494a4.pdf",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_102/PM04_BATCH_20261209_102_9ab494a4.pdf",
+  "received_date": "2026-12-09",
+  "row_count": 8,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "9ab494a4f1d44f309b66246e025f565ad62ce88f0404e921128b67233c64c3ea",
+  "source_system_tag": "DEMO_SYNTH_POLICY_DOC",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

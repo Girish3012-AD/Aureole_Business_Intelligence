@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_108",
+  "column_count": 14,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM04",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "XLSX",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM04/PM04_BATCH_20261209_108_884e1bdd.xlsx",
+  "file_size_bytes": 5859,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "6 structured synthetic PM04 warranty extraction records XLSX",
+  "original_filename": "PM04_BATCH_20261209_108_884e1bdd.xlsx",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_108/PM04_BATCH_20261209_108_884e1bdd.xlsx",
+  "received_date": "2026-12-09",
+  "row_count": 6,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "884e1bdd66ed47f6dd031762fbfecd440dd6c2e891882815e817c6d47be3e3ef",
+  "source_system_tag": "DEMO_SYNTH_POLICY_EXT",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

@@ -68,10 +68,12 @@ def run_verify_receipt(
     mode: str = contracts.MODE_SYNTHETIC_FIXTURE,
     landing_root: Optional[Union[Path, str]] = None,
     mc06_registry_path: Optional[Union[Path, str]] = None,
+    demo_root: Optional[Union[Path, str]] = None,
+    demo_registry_path: Optional[Union[Path, str]] = None,
 ) -> Tuple[int, Dict[str, Any]]:
-    """Executes Step 2 manifest, fixture/landing containment, Track 1 scope, and bounded SHA-256 verification."""
-    synthetic_only = mode != contracts.MODE_STAGE3B_AUTHORIZED
-    gov_mode = contracts.MODE_SYNTHETIC_FIXTURE if synthetic_only else contracts.MODE_STAGE3B_AUTHORIZED
+    """Executes Step 2 manifest, fixture/landing/demo containment, scope, and bounded SHA-256 verification."""
+    synthetic_only = mode == contracts.MODE_SYNTHETIC_FIXTURE
+    gov_mode = mode if mode in contracts.ALL_GOVERNANCE_MODES else str(mode)
     receipt = verify_receipt_manifest(
         manifest_path,
         base_dir,
@@ -79,6 +81,9 @@ def run_verify_receipt(
         synthetic_only=synthetic_only,
         landing_root=landing_root,
         mc06_registry_path=mc06_registry_path,
+        mode=mode,
+        demo_root=demo_root,
+        demo_registry_path=demo_registry_path,
     )
     payload: Dict[str, Any] = {
         "command": "verify-receipt",
@@ -181,10 +186,12 @@ def run_gatekeeper(
     mode: str = contracts.MODE_SYNTHETIC_FIXTURE,
     landing_root: Optional[Union[Path, str]] = None,
     mc06_registry_path: Optional[Union[Path, str]] = None,
+    demo_root: Optional[Union[Path, str]] = None,
+    demo_registry_path: Optional[Union[Path, str]] = None,
 ) -> Tuple[int, Dict[str, Any]]:
     """Runs verify-receipt once into an immutable byte buffer and scans those identical verified bytes."""
-    synthetic_only = mode != contracts.MODE_STAGE3B_AUTHORIZED
-    gov_mode = contracts.MODE_SYNTHETIC_FIXTURE if synthetic_only else contracts.MODE_STAGE3B_AUTHORIZED
+    synthetic_only = mode == contracts.MODE_SYNTHETIC_FIXTURE
+    gov_mode = mode if mode in contracts.ALL_GOVERNANCE_MODES else str(mode)
     receipt = verify_receipt_manifest(
         manifest_path,
         base_dir,
@@ -192,6 +199,9 @@ def run_gatekeeper(
         synthetic_only=synthetic_only,
         landing_root=landing_root,
         mc06_registry_path=mc06_registry_path,
+        mode=mode,
+        demo_root=demo_root,
+        demo_registry_path=demo_registry_path,
     )
     if (
         not receipt.accepted
@@ -217,7 +227,15 @@ def run_gatekeeper(
         return EXIT_RECEIPT_OR_SCOPE_REJECTED, report
 
     # AUD-05: scan the exact immutable bytes authenticated by SHA-256 without reopening the path
-    scan_res = _scan_verified_bytes(receipt.verified_bytes, receipt.dataset_id, receipt.file_format.lower())
+    if mode == contracts.MODE_INDEPENDENT_DEMO:
+        scan_res = _scan_verified_bytes(
+            receipt.verified_bytes,
+            receipt.dataset_id,
+            receipt.file_format.lower(),
+            allowed_formats=contracts.DEMO_DATASET_FORMATS,
+        )
+    else:
+        scan_res = _scan_verified_bytes(receipt.verified_bytes, receipt.dataset_id, receipt.file_format.lower())
     outcome = OUTCOME_PASS_ZERO_PII if scan_res.status == OUTCOME_PASS_ZERO_PII else OUTCOME_FAIL_PII_REJECTED
     exit_code = EXIT_PASS_ZERO_PII if outcome == OUTCOME_PASS_ZERO_PII else EXIT_PII_REJECTED
 
@@ -274,12 +292,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_verify.add_argument("--receipt-register-out", type=Path, default=None, help="Optional XLSX output path.")
     p_verify.add_argument(
         "--mode",
-        choices=[contracts.MODE_SYNTHETIC_FIXTURE, contracts.MODE_STAGE3B_AUTHORIZED],
+        choices=[contracts.MODE_SYNTHETIC_FIXTURE, contracts.MODE_STAGE3B_AUTHORIZED, contracts.MODE_INDEPENDENT_DEMO],
         default=contracts.MODE_SYNTHETIC_FIXTURE,
         help="Governance mode (defaults to SYNTHETIC_FIXTURE_ONLY).",
     )
     p_verify.add_argument("--landing-root", type=Path, default=None, help="Authorized landing root for STAGE3B_AUTHORIZED mode.")
     p_verify.add_argument("--mc06-registry", type=Path, default=None, help="Signed MC-06 release registry JSON for STAGE3B_AUTHORIZED mode.")
+    p_verify.add_argument("--demo-root", type=Path, default=None, help="Isolated demo platform root for INDEPENDENT_DEMO mode.")
+    p_verify.add_argument("--demo-registry", type=Path, default=None, help="Dedicated demo authorization registry JSON for INDEPENDENT_DEMO mode.")
 
     p_scan = sub.add_parser("scan-pii", help="Scan a fixture file directly for ANON-01..ANON-05 compliance.")
     p_scan.add_argument("--file", type=str, required=True, help="Relative POSIX path inside --base-dir.")
@@ -295,12 +315,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_gate.add_argument("--receipt-register-out", type=Path, default=None, help="Optional XLSX output path.")
     p_gate.add_argument(
         "--mode",
-        choices=[contracts.MODE_SYNTHETIC_FIXTURE, contracts.MODE_STAGE3B_AUTHORIZED],
+        choices=[contracts.MODE_SYNTHETIC_FIXTURE, contracts.MODE_STAGE3B_AUTHORIZED, contracts.MODE_INDEPENDENT_DEMO],
         default=contracts.MODE_SYNTHETIC_FIXTURE,
         help="Governance mode (defaults to SYNTHETIC_FIXTURE_ONLY).",
     )
     p_gate.add_argument("--landing-root", type=Path, default=None, help="Authorized landing root for STAGE3B_AUTHORIZED mode.")
     p_gate.add_argument("--mc06-registry", type=Path, default=None, help="Signed MC-06 release registry JSON for STAGE3B_AUTHORIZED mode.")
+    p_gate.add_argument("--demo-root", type=Path, default=None, help="Isolated demo platform root for INDEPENDENT_DEMO mode.")
+    p_gate.add_argument("--demo-registry", type=Path, default=None, help="Dedicated demo authorization registry JSON for INDEPENDENT_DEMO mode.")
     return parser
 
 
@@ -322,6 +344,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 mode=args.mode,
                 landing_root=args.landing_root,
                 mc06_registry_path=args.mc06_registry,
+                demo_root=args.demo_root,
+                demo_registry_path=args.demo_registry,
             )
         elif args.subcommand == "scan-pii":
             exit_code, result = run_scan_pii(
@@ -340,13 +364,15 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 mode=args.mode,
                 landing_root=args.landing_root,
                 mc06_registry_path=args.mc06_registry,
+                demo_root=args.demo_root,
+                demo_registry_path=args.demo_registry,
             )
     except ValueError as exc:
         exit_code = EXIT_RECEIPT_OR_SCOPE_REJECTED
         result = {
             "command": args.subcommand,
             "gate_version": "slice3-1.1",
-            "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+            "governance_mode": getattr(args, "mode", contracts.MODE_SYNTHETIC_FIXTURE),
             "outcome": OUTCOME_REJECTED_CONTRACT,
             "errors": [str(exc)],
         }
@@ -356,7 +382,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         result = {
             "command": args.subcommand,
             "gate_version": "slice3-1.1",
-            "governance_mode": "SYNTHETIC_FIXTURE_ONLY",
+            "governance_mode": getattr(args, "mode", contracts.MODE_SYNTHETIC_FIXTURE),
             "outcome": OUTCOME_REJECTED_CONTRACT,
             "errors": [f"INTERNAL_EXECUTION_ERROR: {type(exc).__name__}"],
         }

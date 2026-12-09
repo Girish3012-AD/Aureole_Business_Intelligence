@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_105",
+  "column_count": 1,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM04",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "TXT",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM04/PM04_BATCH_20261209_105_d9a4f65e.txt",
+  "file_size_bytes": 606,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "SYNTHETIC fictional PM04 warranty policy (24m) for Multi-Column Distillation",
+  "original_filename": "PM04_BATCH_20261209_105_d9a4f65e.txt",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_105/PM04_BATCH_20261209_105_d9a4f65e.txt",
+  "received_date": "2026-12-09",
+  "row_count": 8,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "d9a4f65e33505d032d59c764a4965c0248bc2eb4486d1cf25af497ae8a20f944",
+  "source_system_tag": "DEMO_SYNTH_POLICY_DOC",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

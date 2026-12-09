@@ -7,10 +7,13 @@ import { scanDatasetPayload } from './src/lib/gatekeeper.ts';
 import { readRepoTextSafe } from './src/lib/repoPath.ts';
 import type {
   DefectRecord,
+  DemoCollectionPayload,
+  DemoDefectCase,
   DryRunPayload,
   GatekeeperFixture,
   KpiRegistryPayload,
   OverviewPayload,
+  PhaseCEtlStatus,
   ProductionDeliverableDoc,
   ProductionReadinessPayload,
   ProductionTestSuiteSummary,
@@ -24,6 +27,14 @@ const REPO_ROOT = path.resolve(WORKBENCH_DIR, '..');
 
 async function readTextSafe(relPath: string): Promise<string> {
   return readRepoTextSafe(REPO_ROOT, relPath);
+}
+
+async function tryReadTextSafe(relPath: string): Promise<string | null> {
+  try {
+    return await readRepoTextSafe(REPO_ROOT, relPath);
+  } catch {
+    return null;
+  }
 }
 
 function buildOverviewData(): OverviewPayload {
@@ -631,6 +642,174 @@ export async function createApp() {
     } catch (err) {
       res.status(500).json({
         error: err instanceof Error ? err.message : 'Failed to load production readiness data',
+      });
+    }
+  });
+
+  app.get('/api/demo-collection', async (_req, res) => {
+    try {
+      const demoDocDefs: Array<{ id: string; title: string; filename: string; relPath: string }> = [
+        {
+          id: 'dataset_dictionary',
+          title: 'Synthetic Dataset Dictionary',
+          filename: '01_Synthetic_Dataset_Dictionary.md',
+          relPath: '04_Independent_Demo_Platform/05_Documentation_and_Reports/01_Synthetic_Dataset_Dictionary.md',
+        },
+        {
+          id: 'business_rules',
+          title: 'Demo Business Rules Register',
+          filename: '02_Independent_Demo_Business_Rules_Register.md',
+          relPath: '04_Independent_Demo_Platform/05_Documentation_and_Reports/02_Independent_Demo_Business_Rules_Register.md',
+        },
+        {
+          id: 'execution_report',
+          title: 'Data Collection Execution Report',
+          filename: '03_Data_Collection_Execution_Report.md',
+          relPath: '04_Independent_Demo_Platform/05_Documentation_and_Reports/03_Data_Collection_Execution_Report.md',
+        },
+        {
+          id: 'test_evidence',
+          title: 'Automated Test Evidence',
+          filename: '04_Automated_Test_Evidence.md',
+          relPath: '04_Independent_Demo_Platform/05_Documentation_and_Reports/04_Automated_Test_Evidence.md',
+        },
+        {
+          id: 'phase_c_mapping',
+          title: 'Phase C: Dataset-to-DB Mapping',
+          filename: '01_Dataset_to_Database_Mapping.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/01_Dataset_to_Database_Mapping.md',
+        },
+        {
+          id: 'phase_c_batches',
+          title: 'Phase C: Batch Execution Log',
+          filename: '02_Batch_Execution_and_Lifecycle_Log.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/02_Batch_Execution_and_Lifecycle_Log.md',
+        },
+        {
+          id: 'phase_c_quarantine',
+          title: 'Phase C: Quarantine & DQ Report',
+          filename: '03_Quarantine_and_Data_Quality_Report.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/03_Quarantine_and_Data_Quality_Report.md',
+        },
+        {
+          id: 'phase_c_mass_balance',
+          title: 'Phase C: Reconciliation & Idempotency',
+          filename: '04_Mass_Balance_and_Idempotency_Report.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/04_Mass_Balance_and_Idempotency_Report.md',
+        },
+        {
+          id: 'phase_c_kpis',
+          title: 'Phase C: KPI Reconciliation Report',
+          filename: '05_KPI_Execution_and_Reconciliation_Report.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/05_KPI_Execution_and_Reconciliation_Report.md',
+        },
+        {
+          id: 'phase_c_test_evidence',
+          title: 'Phase C: Automated Test Evidence',
+          filename: '06_Automated_Test_Evidence.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/06_Automated_Test_Evidence.md',
+        },
+        {
+          id: 'phase_c_completion',
+          title: 'Phase C: Completion Report',
+          filename: '07_Phase_C_Completion_Report.md',
+          relPath: '04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/07_Phase_C_Completion_Report.md',
+        },
+      ];
+
+      const [
+        summaryRaw,
+        registryRaw,
+        verifyRaw,
+        defectsCsv,
+        phaseCBatchRaw,
+        phaseCMbRaw,
+        phaseCKpiRaw,
+        ...docContents
+      ] = await Promise.all([
+        readTextSafe('04_Independent_Demo_Platform/03_Manifests/Collection_Summary.json'),
+        readTextSafe('04_Independent_Demo_Platform/04_Demo_Registry/independent_demo_registry.json'),
+        readTextSafe('04_Independent_Demo_Platform/03_Manifests/Verification_Results.json'),
+        readTextSafe('04_Independent_Demo_Platform/02_Adversarial_Datasets/Adversarial_Defect_Register.csv'),
+        tryReadTextSafe('04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/02_Batch_Execution_and_Lifecycle_Log.json'),
+        tryReadTextSafe('04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/04_Mass_Balance_and_Idempotency_Report.json'),
+        tryReadTextSafe('04_Independent_Demo_Platform/06_Phase_C_ETL_and_KPI/05_KPI_Execution_and_Reconciliation_Report.json'),
+        ...demoDocDefs.map((d) => tryReadTextSafe(d.relPath)),
+      ]);
+
+      const defects = parseCsvObjects(defectsCsv).map((r) => ({
+        defect_id: r.defect_id ?? '',
+        dataset_id: r.dataset_id ?? '',
+        record_key: r.record_key ?? '',
+        field: r.field ?? '',
+        defect_category: r.defect_category ?? '',
+        expected_layer: r.expected_layer ?? '',
+        expected_outcome: r.expected_outcome ?? '',
+        expected_rule_code: r.expected_rule_code ?? '',
+      })) as DemoDefectCase[];
+
+      const documents: ProductionDeliverableDoc[] = demoDocDefs.flatMap((d, idx) => {
+        const content = docContents[idx];
+        return content !== null
+          ? [{ id: d.id, title: d.title, filename: d.filename, content }]
+          : [];
+      });
+
+      let phaseCEtl: PhaseCEtlStatus | null = null;
+      if (phaseCBatchRaw && phaseCMbRaw && phaseCKpiRaw) {
+        const bJson = JSON.parse(phaseCBatchRaw) as {
+          database_environment?: { pg_version?: string; identical_rerun_verified?: boolean };
+          pg_table_counts?: Record<string, number>;
+          rbac_bi_reader_denials?: Record<string, boolean>;
+        };
+        const mbJson = JSON.parse(phaseCMbRaw) as {
+          mass_balance_summary?: PhaseCEtlStatus['mass_balance_summary'];
+          idempotency_checks?: {
+            exact_duplicate_rerun?: { batch_status?: string };
+            selective_delta_update?: { outcome?: { updated_count?: number } };
+            unchanged_reupsert?: { unchanged_idempotent_count?: number };
+            rollback_drill?: { pg_status?: string };
+          };
+        };
+        const kpiJson = JSON.parse(phaseCKpiRaw) as {
+          management_approved_kpis?: number;
+          scr_authorization_enabled?: boolean;
+          kpi_reconciliation?: { total_checks?: number; passed_checks?: number; failed_checks?: number };
+        };
+        phaseCEtl = {
+          pg_version: bJson.database_environment?.pg_version ?? 'PostgreSQL 16.14',
+          identical_rerun_verified: Boolean(bJson.database_environment?.identical_rerun_verified),
+          management_approved_kpis: Number(kpiJson.management_approved_kpis ?? 0),
+          scr_authorization_enabled: Boolean(kpiJson.scr_authorization_enabled),
+          pg_table_counts: bJson.pg_table_counts ?? {},
+          rbac_bi_reader_denials: bJson.rbac_bi_reader_denials ?? {},
+          mass_balance_summary: mbJson.mass_balance_summary ?? [],
+          idempotency_checks: {
+            exact_duplicate_status: mbJson.idempotency_checks?.exact_duplicate_rerun?.batch_status ?? 'UNKNOWN',
+            selective_delta_updated: Number(mbJson.idempotency_checks?.selective_delta_update?.outcome?.updated_count ?? 0),
+            unchanged_reupsert_count: Number(mbJson.idempotency_checks?.unchanged_reupsert?.unchanged_idempotent_count ?? 0),
+            rollback_drill_pg_status: mbJson.idempotency_checks?.rollback_drill?.pg_status ?? 'UNKNOWN',
+          },
+          kpi_reconciliation: {
+            total_checks: Number(kpiJson.kpi_reconciliation?.total_checks ?? 0),
+            passed_checks: Number(kpiJson.kpi_reconciliation?.passed_checks ?? 0),
+            failed_checks: Number(kpiJson.kpi_reconciliation?.failed_checks ?? 0),
+          },
+        };
+      }
+
+      const payload: DemoCollectionPayload = {
+        summary: JSON.parse(summaryRaw),
+        registry: JSON.parse(registryRaw),
+        verification: JSON.parse(verifyRaw),
+        defects,
+        documents,
+        phase_c_etl: phaseCEtl,
+      };
+      res.json(payload);
+    } catch (err) {
+      res.status(500).json({
+        error: err instanceof Error ? err.message : 'Failed to load independent demo collection data',
       });
     }
   });

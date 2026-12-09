@@ -1,0 +1,19 @@
+part_sku,part_name,part_category,uom,standard_unit_cost_inr,standard_lead_time_days,criticality_tier,active_flag,target_entity_code,data_classification,synthetic_label
+SKU_DEMO_001,Synthetic Silicone Door Gasket 500L,Gasket,Nos,1850.00,3,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_002,Synthetic Silicone Door Gasket 1000L,Gasket,Nos,2650.00,4,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_003,Synthetic Steam Solenoid Valve 25mm,Valve,Nos,4200.00,5,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_004,Synthetic Safety Relief Valve SS316,Valve,Nos,5400.00,7,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_005,Synthetic PT100 Chamber Temperature Probe,Sensor,Nos,2100.00,3,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_006,Synthetic Pressure Transmitter 0-4 Bar,Sensor,Nos,6800.00,6,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_007,Synthetic Water-Ring Vacuum Pump Seal Kit,Pump,Set,4950.00,7,High,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_008,Synthetic Vacuum Pump Impeller Assembly,Pump,Nos,9800.00,10,High,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_009,Synthetic Immersion Heating Element 9kW,Heater,Nos,3600.00,4,High,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_010,Synthetic Power Contactor 32A,Electronics,Nos,1450.00,2,Standard,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_011,Synthetic PLC Analog Input Module,Electronics,Nos,11200.00,12,Critical,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_012,Synthetic HMI Touch Overlay 7-Inch,Electronics,Nos,7400.00,9,High,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_013,Synthetic HEPA Vent Filter Cartridge,Consumable,Nos,1250.00,2,Standard,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_014,Synthetic RO Feed Cartridge 5-Micron,Consumable,Nos,650.00,2,Standard,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_015,Synthetic Door Hinge Bearing Bush,Other,Nos,950.00,5,Standard,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_016,Synthetic ETO Abator Media Pack,Consumable,Kg,3100.00,7,High,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_017,Synthetic Sanitary Tri-Clamp EPDM Seal,Gasket,Nos,320.00,2,Standard,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC
+SKU_DEMO_018,Synthetic Level Switch Float Sensor,Sensor,Nos,2750.00,4,High,True,APE,SYNTHETIC_INDEPENDENT_DEMO,SYNTHETIC

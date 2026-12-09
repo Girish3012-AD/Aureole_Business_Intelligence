@@ -1,6 +1,7 @@
 export type TrackView =
   | 'governance'
   | 'readiness'
+  | 'demo'
   | 'kpis'
   | 'gatekeeper'
   | 'dryrun'
@@ -321,4 +322,156 @@ export interface ProductionReadinessPayload {
   tasks: ProductionTaskItem[];
   testSuites: ProductionTestSuiteSummary[];
   deliverables: ProductionDeliverableDoc[];
+}
+
+export interface DemoDatasetSummary {
+  dataset_id: string;
+  name: string;
+  tier: string;
+  status: string;
+  synthetic_label: string;
+  record_counts: Record<string, number | number[]>;
+  formats: string[];
+  schema_version: string;
+  generated_at_utc: string;
+}
+
+export interface DemoBundleEntry {
+  dataset_id: string;
+  batch_id: string;
+  file_format: string;
+  row_count: number;
+  column_count: number;
+  schema_version: string;
+  generated_at_utc: string;
+  synthetic_label: string;
+  friendly_relpath: string;
+  canonical_relpath: string;
+  manifest_relpath: string;
+  sha256_checksum: string;
+  file_size_bytes: number;
+  notes: string;
+}
+
+export interface DemoDefectCase {
+  defect_id: string;
+  dataset_id: string;
+  record_key: string;
+  field: string;
+  defect_category: string;
+  expected_layer: string;
+  expected_outcome: string;
+  expected_rule_code: string;
+  actual_outcome?: string;
+  passed?: boolean;
+}
+
+export interface DemoCollectionPayload {
+  summary: {
+    classification: string;
+    synthetic_label: string;
+    governance_mode: string;
+    real_company_data_used: boolean;
+    real_mc01_to_mc06_status: string;
+    real_scr_status: string;
+    schema_version: string;
+    random_seed: number;
+    generated_at_utc: string;
+    demo_auth_ref: string;
+    datasets: DemoDatasetSummary[];
+    dataset_bundles: DemoBundleEntry[];
+    adversarial_defect_count: number;
+    manifest_file_count: number;
+  };
+  registry: {
+    registry_mode: string;
+    registry_version: string;
+    real_company_data_permitted: boolean;
+    real_mc01_to_mc06_status: string;
+    real_scr_authorization_enabled: boolean;
+    governance_note: string;
+    demo_authorizations: Array<{
+      demo_auth_ref: string;
+      status: string;
+      synthetic_only: boolean;
+      real_company_data_permitted: boolean;
+      target_entity_code: string;
+      allowed_datasets: string[];
+      demo_optional_datasets_enabled: boolean;
+      isolated_from_real_scr: boolean;
+      allowed_batches: string[];
+      issued_at_utc: string;
+    }>;
+  };
+  verification: {
+    verified_at_utc: string;
+    checksum_total: number;
+    checksum_failures: string[];
+    clean_bundles_total: number;
+    clean_bundles_passed: number;
+    isolation_checks_total: number;
+    isolation_checks_passed: number;
+    integrity_checks_total: number;
+    integrity_checks_passed: number;
+    adversarial_total: number;
+    adversarial_passed: number;
+    clean_gate_results: Array<{
+      dataset_id: string;
+      batch_id: string;
+      file_format: string;
+      exit_code: number;
+      outcome: string;
+      governance_mode: string;
+      passed: boolean;
+    }>;
+    isolation_checks: Array<{ check: string; passed: boolean }>;
+    integrity_checks: Array<{ check: string; passed: boolean }>;
+    adversarial_results: Array<{
+      defect_id: string;
+      dataset_id: string;
+      expected_layer: string;
+      expected_outcome: string;
+      actual_outcome: string;
+      passed: boolean;
+    }>;
+    all_passed: boolean;
+  };
+  defects: DemoDefectCase[];
+  documents: ProductionDeliverableDoc[];
+  phase_c_etl?: PhaseCEtlStatus | null;
+}
+
+export interface PhaseCMassBalanceEntry {
+  batch_id: string;
+  dataset_id: string;
+  batch_status: string;
+  staging_batch_status: string;
+  source_rows: number;
+  loaded_inserted: number;
+  loaded_updated: number;
+  unchanged_idempotent: number;
+  quarantined_rows: number;
+  mass_balance_delta: number;
+  skipped_idempotent: boolean;
+}
+
+export interface PhaseCEtlStatus {
+  pg_version: string;
+  identical_rerun_verified: boolean;
+  management_approved_kpis: number;
+  scr_authorization_enabled: boolean;
+  pg_table_counts: Record<string, number>;
+  rbac_bi_reader_denials: Record<string, boolean>;
+  mass_balance_summary: PhaseCMassBalanceEntry[];
+  idempotency_checks: {
+    exact_duplicate_status: string;
+    selective_delta_updated: number;
+    unchanged_reupsert_count: number;
+    rollback_drill_pg_status: string;
+  };
+  kpi_reconciliation: {
+    total_checks: number;
+    passed_checks: number;
+    failed_checks: number;
+  };
 }

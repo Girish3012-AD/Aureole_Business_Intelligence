@@ -1,0 +1,1392 @@
+{
+  "profiles": {
+    "PM04": {
+      "dataset_id": "PM04",
+      "row_count": 6,
+      "column_names": [
+        "warranty_policy_id",
+        "model_type",
+        "standard_warranty_months",
+        "parts_covered",
+        "labour_covered",
+        "travel_covered",
+        "consumables_excluded",
+        "exclusions_summary",
+        "effective_from",
+        "effective_to",
+        "active_flag",
+        "target_entity_code",
+        "data_classification",
+        "synthetic_label"
+      ],
+      "null_counts_by_column": {
+        "warranty_policy_id": 0,
+        "model_type": 0,
+        "standard_warranty_months": 0,
+        "parts_covered": 0,
+        "labour_covered": 0,
+        "travel_covered": 0,
+        "consumables_excluded": 0,
+        "exclusions_summary": 0,
+        "effective_from": 0,
+        "effective_to": 4,
+        "active_flag": 0,
+        "target_entity_code": 0,
+        "data_classification": 0,
+        "synthetic_label": 0
+      },
+      "distinct_canonical_pks": 6,
+      "case_folded_collision_count": 0,
+      "varchar_overflow_count": 0,
+      "fk_orphan_count": 0,
+      "accepted_row_count": 6,
+      "quarantined_row_count": 0,
+      "date_chronology_error_count": 0,
+      "numeric_or_category_error_count": 0,
+      "missing_mandatory_count": 0,
+      "warning_count": 0,
+      "amc_overlap_units": [],
+      "discovered_reference_values": {
+        "model_type": [
+          "ETO Sterilizer",
+          "Horizontal Autoclave",
+          "Lab Autoclave Benchtop",
+          "Multi-Column Distillation",
+          "Pure Steam Generator",
+          "Vertical Autoclave"
+        ]
+      }
+    },
+    "PM01": {
+      "dataset_id": "PM01",
+      "row_count": 120,
+      "column_names": [
+        "unit_id",
+        "model_type",
+        "product_family",
+        "chamber_capacity_liters",
+        "control_type",
+        "customer_id",
+        "client_segment",
+        "region",
+        "state_or_country",
+        "is_key_account",
+        "active_flag",
+        "warranty_policy_id",
+        "manufacturing_year",
+        "dispatch_date",
+        "install_date",
+        "sat_date",
+        "warranty_start_date",
+        "warranty_end_date",
+        "lifecycle_status",
+        "target_entity_code",
+        "data_classification",
+        "synthetic_label"
+      ],
+      "null_counts_by_column": {
+        "unit_id": 0,
+        "model_type": 0,
+        "product_family": 0,
+        "chamber_capacity_liters": 0,
+        "control_type": 0,
+        "customer_id": 0,
+        "client_segment": 0,
+        "region": 0,
+        "state_or_country": 0,
+        "is_key_account": 0,
+        "active_flag": 0,
+        "warranty_policy_id": 0,
+        "manufacturing_year": 0,
+        "dispatch_date": 0,
+        "install_date": 17,
+        "sat_date": 17,
+        "warranty_start_date": 0,
+        "warranty_end_date": 0,
+        "lifecycle_status": 0,
+        "target_entity_code": 0,
+        "data_classification": 0,
+        "synthetic_label": 0
+      },
+      "distinct_canonical_pks": 120,
+      "case_folded_collision_count": 0,
+      "varchar_overflow_count": 0,
+      "fk_orphan_count": 0,
+      "accepted_row_count": 120,
+      "quarantined_row_count": 0,
+      "date_chronology_error_count": 0,
+      "numeric_or_category_error_count": 0,
+      "missing_mandatory_count": 0,
+      "warning_count": 0,
+      "amc_overlap_units": [],
+      "discovered_reference_values": {
+        "client_segment": [
+          "Biotech",
+          "Chemical",
+          "Hospital",
+          "Pharma",
+          "Research"
+        ],
+        "product_family": [
+          "Autoclave",
+          "Distillation",
+          "ETO_Sterilizer",
+          "PSG"
+        ],
+        "control_type": [
+          "Microprocessor",
+          "PLC_HMI",
+          "Relay_Logic"
+        ],
+        "lifecycle_status": [
+          "Active",
+          "Decommissioned",
+          "Under_Warranty"
+        ],
+        "region": [
+          "Central",
+          "East",
+          "Export",
+          "North",
+          "South",
+          "West"
+        ]
+      }
+    },
+    "PM05": {
+      "dataset_id": "PM05",
+      "row_count": 64,
+      "column_names": [
+        "amc_contract_id",
+        "unit_id",
+        "customer_id",
+        "contract_type",
+        "start_date",
+        "end_date",
+        "annual_fee_inr",
+        "entitled_pm_visits",
+        "renewal_status",
+        "target_entity_code",
+        "data_classification",
+        "synthetic_label"
+      ],
+      "null_counts_by_column": {
+        "amc_contract_id": 0,
+        "unit_id": 0,
+        "customer_id": 0,
+        "contract_type": 0,
+        "start_date": 0,
+        "end_date": 0,
+        "annual_fee_inr": 0,
+        "entitled_pm_visits": 0,
+        "renewal_status": 0,
+        "target_entity_code": 0,
+        "data_classification": 0,
+        "synthetic_label": 0
+      },
+      "distinct_canonical_pks": 64,
+      "case_folded_collision_count": 0,
+      "varchar_overflow_count": 0,
+      "fk_orphan_count": 0,
+      "accepted_row_count": 64,
+      "quarantined_row_count": 0,
+      "date_chronology_error_count": 0,
+      "numeric_or_category_error_count": 0,
+      "missing_mandatory_count": 0,
+      "warning_count": 2,
+      "amc_overlap_units": [
+        "EQ_DEMO_0001",
+        "EQ_DEMO_0002"
+      ],
+      "discovered_reference_values": {
+        "contract_type": [
+          "Calibration_Only",
+          "Comprehensive",
+          "Non-Comprehensive"
+        ],
+        "renewal_status": [
+          "Active",
+          "Cancelled",
+          "Expired",
+          "Pending",
+          "Renewed"
+        ]
+      }
+    },
+    "PM06": {
+      "dataset_id": "PM06",
+      "row_count": 180,
+      "column_names": [
+        "ticket_id",
+        "unit_id",
+        "amc_contract_id",
+        "parent_ticket_id",
+        "reported_at",
+        "first_response_at",
+        "resolved_at",
+        "ticket_type",
+        "failure_mode",
+        "severity",
+        "ticket_status",
+        "is_warranty_claim",
+        "downtime_hours",
+        "first_time_fix_flag",
+        "repeat_visit_flag",
+        "travel_cost_inr",
+        "labour_cost_inr",
+        "parts_cost_inr",
+        "engineer_id",
+        "resolution_summary",
+        "target_entity_code",
+        "data_classification",
+        "synthetic_label"
+      ],
+      "null_counts_by_column": {
+        "ticket_id": 0,
+        "unit_id": 0,
+        "amc_contract_id": 104,
+        "parent_ticket_id": 168,
+        "reported_at": 0,
+        "first_response_at": 0,
+        "resolved_at": 12,
+        "ticket_type": 0,
+        "failure_mode": 0,
+        "severity": 0,
+        "ticket_status": 0,
+        "is_warranty_claim": 0,
+        "downtime_hours": 12,
+        "first_time_fix_flag": 0,
+        "repeat_visit_flag": 0,
+        "travel_cost_inr": 0,
+        "labour_cost_inr": 0,
+        "parts_cost_inr": 0,
+        "engineer_id": 0,
+        "resolution_summary": 0,
+        "target_entity_code": 0,
+        "data_classification": 0,
+        "synthetic_label": 0
+      },
+      "distinct_canonical_pks": 180,
+      "case_folded_collision_count": 0,
+      "varchar_overflow_count": 0,
+      "fk_orphan_count": 0,
+      "accepted_row_count": 180,
+      "quarantined_row_count": 0,
+      "date_chronology_error_count": 0,
+      "numeric_or_category_error_count": 0,
+      "missing_mandatory_count": 0,
+      "warning_count": 0,
+      "amc_overlap_units": [],
+      "discovered_reference_values": {
+        "ticket_type": [
+          "Breakdown",
+          "Installation",
+          "Preventive_Maintenance",
+          "Warranty"
+        ],
+        "failure_mode": [
+          "Gasket",
+          "Heater",
+          "Mechanical",
+          "PLC",
+          "Sensor",
+          "UNCLASSIFIED",
+          "Vacuum_Pump",
+          "Valve"
+        ],
+        "severity": [
+          "Critical",
+          "High",
+          "Low",
+          "Medium"
+        ],
+        "ticket_status": [
+          "Closed",
+          "Open"
+        ]
+      }
+    }
+  },
+  "adversarial_and_quarantine": {
+    "batches": [
+      {
+        "batch_id": "BATCH_20261209_911",
+        "dataset_id": "PM06",
+        "gate_outcome": "FAIL_PII_REJECTED",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": null,
+        "archived_sha256": null,
+        "archive_verified": false,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 1,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 1,
+        "mass_balance_delta": 0,
+        "batch_status": "REJECTED_GATEKEEPER",
+        "staging_batch_status": "ABORTED",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 1,
+            "record_key": null,
+            "quarantine_reason": "PII_BLOCK",
+            "violation_code": "ANON-04",
+            "violation_details": "File rejected at Gatekeeper pre-landing PII scan",
+            "severity": "PII_BLOCK",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "schema_version": "1",
+              "redacted": true,
+              "raw_sample_stored": false,
+              "flagged_rule": "ANON-04",
+              "flagged_field_names": [
+                "resolution_summary"
+              ],
+              "flagged_row_count": 1
+            }
+          }
+        ]
+      },
+      {
+        "batch_id": "BATCH_20261209_912",
+        "dataset_id": "PM01",
+        "gate_outcome": "FAIL_PII_REJECTED",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": null,
+        "archived_sha256": null,
+        "archive_verified": false,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 1,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 1,
+        "mass_balance_delta": 0,
+        "batch_status": "REJECTED_GATEKEEPER",
+        "staging_batch_status": "ABORTED",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 1,
+            "record_key": null,
+            "quarantine_reason": "PII_BLOCK",
+            "violation_code": "ANON-05",
+            "violation_details": "File rejected at Gatekeeper pre-landing PII scan",
+            "severity": "PII_BLOCK",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "schema_version": "1",
+              "redacted": true,
+              "raw_sample_stored": false,
+              "flagged_rule": "ANON-05",
+              "flagged_field_names": [
+                "region",
+                "resolution_summary"
+              ],
+              "flagged_row_count": 1
+            }
+          }
+        ]
+      },
+      {
+        "batch_id": "BATCH_20261209_913",
+        "dataset_id": "PM01",
+        "gate_outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": null,
+        "archived_sha256": null,
+        "archive_verified": false,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 0,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 0,
+        "mass_balance_delta": 0,
+        "batch_status": "REJECTED_GATEKEEPER",
+        "staging_batch_status": null,
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": []
+      },
+      {
+        "batch_id": "BATCH_20261209_914",
+        "dataset_id": "PM01",
+        "gate_outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": null,
+        "archived_sha256": null,
+        "archive_verified": false,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 0,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 0,
+        "mass_balance_delta": 0,
+        "batch_status": "REJECTED_GATEKEEPER",
+        "staging_batch_status": null,
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": []
+      },
+      {
+        "batch_id": "BATCH_20261209_921",
+        "dataset_id": "PM01",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_921\\PM01_BATCH_20261209_921_fb2358ba.csv",
+        "archived_sha256": "fb2358bab4c07e2c591bc31ec5418d358222cd40b5fa299a0828e6f83812cb10",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 2,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 1,
+            "record_key": "EQ_DEMO_0001",
+            "quarantine_reason": "DUPLICATE_KEY",
+            "violation_code": "CF08_CASE_FOLDED_PK_COLLISION",
+            "violation_details": "Case-folded primary key 'EQ_DEMO_0001' (raw='EQ_DEMO_0001') collides with an existing or earlier batch record",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "pk_column": "unit_id",
+              "canonical_key": "EQ_DEMO_0001",
+              "case_folded": false
+            }
+          },
+          {
+            "dataset_id": "PM01",
+            "row_number": 2,
+            "record_key": "EQ_DEMO_0002",
+            "quarantine_reason": "DUPLICATE_KEY",
+            "violation_code": "CF08_CASE_FOLDED_PK_COLLISION",
+            "violation_details": "Case-folded primary key 'EQ_DEMO_0002' (raw='eq_demo_0002') collides with an existing or earlier batch record",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "pk_column": "unit_id",
+              "canonical_key": "EQ_DEMO_0002",
+              "case_folded": true
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-001"
+      },
+      {
+        "batch_id": "BATCH_20261209_922",
+        "dataset_id": "PM06",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_922\\PM06_BATCH_20261209_922_816764f9.csv",
+        "archived_sha256": "816764f920552c38fca9952ce474b562364f213551866804dd80a259066d3a70",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 3,
+        "rows_accepted_to_core": 1,
+        "inserted_count": 1,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 2,
+            "record_key": "TKT_DEMO_0999",
+            "quarantine_reason": "DUPLICATE_KEY",
+            "violation_code": "CF08_CASE_FOLDED_PK_COLLISION",
+            "violation_details": "Case-folded primary key 'TKT_DEMO_0999' (raw='TKT_DEMO_0999') collides with an existing or earlier batch record",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "pk_column": "ticket_id",
+              "canonical_key": "TKT_DEMO_0999",
+              "case_folded": false
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 3,
+            "record_key": "TKT_DEMO_0001",
+            "quarantine_reason": "DUPLICATE_KEY",
+            "violation_code": "CF08_CASE_FOLDED_PK_COLLISION",
+            "violation_details": "Case-folded primary key 'TKT_DEMO_0001' (raw='tkt_demo_0001') collides with an existing or earlier batch record",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "pk_column": "ticket_id",
+              "canonical_key": "TKT_DEMO_0001",
+              "case_folded": true
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-002"
+      },
+      {
+        "batch_id": "BATCH_20261209_923",
+        "dataset_id": "PM01",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_923\\PM01_BATCH_20261209_923_7261602a.csv",
+        "archived_sha256": "7261602aa1e30a4aafb0bd65ca81a4affefdcf8e0758a9d448a6840f9651b3fe",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 2,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 1,
+            "record_key": "EQ_DEMO_BAD_003A",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "FK_ORPHAN",
+            "violation_details": "Referenced customer_id 'CUST_9999' does not exist in ape_service.customer_reference",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_003A",
+              "customer_id": "CUST_9999"
+            }
+          },
+          {
+            "dataset_id": "PM01",
+            "row_number": 2,
+            "record_key": "EQ_DEMO_BAD_003B",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "FK_ORPHAN",
+            "violation_details": "Referenced warranty_policy_id 'WPOL_DEMO_99' does not exist in ape_service.warranty_reference",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_003B",
+              "warranty_policy_id": "WPOL_DEMO_99"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-003"
+      },
+      {
+        "batch_id": "BATCH_20261209_924",
+        "dataset_id": "PM05",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_924\\PM05_BATCH_20261209_924_858d29ce.csv",
+        "archived_sha256": "858d29ce3180f88b6438dd3b3b7214d2a08aca353507cc5bd2b34f3ae5d32bfe",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 2,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM05",
+            "row_number": 1,
+            "record_key": "AMC_DEMO_BAD_004A",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "ORPHAN_UNIT_ID_FK",
+            "violation_details": "Referenced unit_id 'EQ_DEMO_9999' does not exist in ape_service.equipment_master",
+            "severity": "ERROR",
+            "target_table": "ape_service.amc_contracts",
+            "diagnostic_payload": {
+              "fk_column": "unit_id",
+              "referenced_unit_id": "EQ_DEMO_9999"
+            }
+          },
+          {
+            "dataset_id": "PM05",
+            "row_number": 2,
+            "record_key": "AMC_DEMO_BAD_004B",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "FK_ORPHAN",
+            "violation_details": "Referenced customer_id 'CUST_9999' missing",
+            "severity": "ERROR",
+            "target_table": "ape_service.amc_contracts",
+            "diagnostic_payload": {
+              "amc_contract_id": "AMC_DEMO_BAD_004B",
+              "customer_id": "CUST_9999"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-004"
+      },
+      {
+        "batch_id": "BATCH_20261209_925",
+        "dataset_id": "PM06",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_925\\PM06_BATCH_20261209_925_0b1cba1d.csv",
+        "archived_sha256": "0b1cba1d3c3817a3c04448390793926d8aa6a3b9c7730e5e940caf8ea2df2049",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 4,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 4,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 1,
+            "record_key": "TKT_DEMO_BAD_005A",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "ORPHAN_UNIT_ID_FK",
+            "violation_details": "Referenced unit_id 'EQ_DEMO_9999' does not exist in ape_service.equipment_master",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "fk_column": "unit_id",
+              "referenced_unit_id": "EQ_DEMO_9999"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 2,
+            "record_key": "TKT_DEMO_BAD_005B",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "FK_ORPHAN",
+            "violation_details": "Referenced amc_contract_id 'AMC_DEMO_9999' missing",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_005B",
+              "amc_contract_id": "AMC_DEMO_9999"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 3,
+            "record_key": "TKT_DEMO_BAD_005C",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "FK_ORPHAN",
+            "violation_details": "Referenced parent_ticket_id 'TKT_DEMO_9999' missing",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_005C",
+              "parent_ticket_id": "TKT_DEMO_9999"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 4,
+            "record_key": "TKT_DEMO_BAD_005D",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "SELF_PARENT_TICKET",
+            "violation_details": "parent_ticket_id cannot equal ticket_id",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_005D",
+              "parent_ticket_id": "TKT_DEMO_BAD_005D"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-005"
+      },
+      {
+        "batch_id": "BATCH_20261209_926",
+        "dataset_id": "PM01",
+        "gate_outcome": "FAIL_PII_REJECTED",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": null,
+        "archived_sha256": null,
+        "archive_verified": false,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 1,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 1,
+        "mass_balance_delta": 0,
+        "batch_status": "REJECTED_GATEKEEPER",
+        "staging_batch_status": "ABORTED",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 1,
+            "record_key": null,
+            "quarantine_reason": "PII_BLOCK",
+            "violation_code": "ANON-01",
+            "violation_details": "File rejected at Gatekeeper pre-landing PII scan",
+            "severity": "PII_BLOCK",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "schema_version": "1",
+              "redacted": true,
+              "raw_sample_stored": false,
+              "flagged_rule": "ANON-01",
+              "flagged_field_names": [
+                "customer_id"
+              ],
+              "flagged_row_count": 1
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-007A"
+      },
+      {
+        "batch_id": "BATCH_20261209_927",
+        "dataset_id": "PM06",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_927\\PM06_BATCH_20261209_927_603c6c5f.csv",
+        "archived_sha256": "603c6c5f6d4be3d91817bf48ed4856874e53b11f98ea9bbd5f966e92c77c7cd0",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 3,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 3,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 1,
+            "record_key": null,
+            "quarantine_reason": "SCHEMA_VIOLATION",
+            "violation_code": "MISSING_PRIMARY_KEY",
+            "violation_details": "Primary key 'ticket_id' is null or empty after trimming",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "field": "ticket_id",
+              "row_number": 1
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 2,
+            "record_key": "TKT_DEMO_BAD_007B",
+            "quarantine_reason": "FK_ORPHAN",
+            "violation_code": "ORPHAN_UNIT_ID_FK",
+            "violation_details": "Referenced unit_id '' does not exist in ape_service.equipment_master",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "fk_column": "unit_id"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 3,
+            "record_key": "TKT_DEMO_BAD_007C",
+            "quarantine_reason": "SCHEMA_VIOLATION",
+            "violation_code": "MISSING_MANDATORY_FIELD",
+            "violation_details": "PM06 requires ticket_id, unit_id, reported_at",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_007C"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-007B"
+      },
+      {
+        "batch_id": "BATCH_20261209_928",
+        "dataset_id": "PM01",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_928\\PM01_BATCH_20261209_928_5fa8fef7.csv",
+        "archived_sha256": "5fa8fef7a9b6ba39e31a31be6b1ede94427c867c21d8e5cd2ed951e69785eade",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 4,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 4,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 1,
+            "record_key": "EQ_DEMO_BAD_008A",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "Invalid ISO date in PM01: Invalid isoformat string: '32/13/2026'",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_008A"
+            }
+          },
+          {
+            "dataset_id": "PM01",
+            "row_number": 2,
+            "record_key": "EQ_DEMO_BAD_008B",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "install_date < dispatch_date",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_008B"
+            }
+          },
+          {
+            "dataset_id": "PM01",
+            "row_number": 3,
+            "record_key": "EQ_DEMO_BAD_008C",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "sat_date < install_date",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_008C"
+            }
+          },
+          {
+            "dataset_id": "PM01",
+            "row_number": 4,
+            "record_key": "EQ_DEMO_BAD_008D",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "warranty_end_date < warranty_start_date",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_008D"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-008A"
+      },
+      {
+        "batch_id": "BATCH_20261209_929",
+        "dataset_id": "PM05",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_929\\PM05_BATCH_20261209_929_64cc583a.csv",
+        "archived_sha256": "64cc583aa968daf688f8343085f57f97fb77367283f09b748c630af3c7651311",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 1,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 1,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM05",
+            "row_number": 1,
+            "record_key": "AMC_DEMO_BAD_008E",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "end_date < start_date",
+            "severity": "ERROR",
+            "target_table": "ape_service.amc_contracts",
+            "diagnostic_payload": {
+              "amc_contract_id": "AMC_DEMO_BAD_008E"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-008B"
+      },
+      {
+        "batch_id": "BATCH_20261209_930",
+        "dataset_id": "PM06",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_930\\PM06_BATCH_20261209_930_10d4401f.csv",
+        "archived_sha256": "10d4401fb3d5fef07fcec98e8aaeaec1bdc208d368808808ab3a68fbf303868f",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 2,
+        "rows_accepted_to_core": 0,
+        "inserted_count": 0,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 1,
+            "record_key": "TKT_DEMO_BAD_008F",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "first_response_at < reported_at",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_008F"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 2,
+            "record_key": "TKT_DEMO_BAD_008G",
+            "quarantine_reason": "DATE_CHRONOLOGY_ERROR",
+            "violation_code": "DATE_CHRONOLOGY_ERROR",
+            "violation_details": "resolved_at < reported_at",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_008G"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-008C"
+      },
+      {
+        "batch_id": "BATCH_20261209_931",
+        "dataset_id": "PM01",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_931\\PM01_BATCH_20261209_931_192f1b19.csv",
+        "archived_sha256": "192f1b194d7250f469a225595838b55c00440d221dd4ce71b5204c5bf64c0b4b",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 3,
+        "rows_accepted_to_core": 1,
+        "inserted_count": 1,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 3,
+            "record_key": "EQ_DEMO_BAD_009C",
+            "warning_code": "UNMAPPED_CATEGORY",
+            "details": "client_segment 'Semiconductor_Unmapped' mapped to UNCLASSIFIED"
+          }
+        ],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM01",
+            "row_number": 1,
+            "record_key": "EQ_DEMO_BAD_009A",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "chamber_capacity_liters must be > 0",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_009A",
+              "chamber_capacity_liters": -500
+            }
+          },
+          {
+            "dataset_id": "PM01",
+            "row_number": 2,
+            "record_key": "EQ_DEMO_BAD_009B",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "manufacturing_year must be in 1995..2035",
+            "severity": "ERROR",
+            "target_table": "ape_service.equipment_master",
+            "diagnostic_payload": {
+              "unit_id": "EQ_DEMO_BAD_009B",
+              "manufacturing_year": 1980
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-009A"
+      },
+      {
+        "batch_id": "BATCH_20261209_932",
+        "dataset_id": "PM05",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_932\\PM05_BATCH_20261209_932_7128cec3.csv",
+        "archived_sha256": "7128cec3c2b1732b50a1d2f8725670f79960478650fcb5a2dd1db086929417db",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 3,
+        "rows_accepted_to_core": 1,
+        "inserted_count": 1,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 2,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [
+          {
+            "dataset_id": "PM05",
+            "row_number": 3,
+            "record_key": "AMC_DEMO_BAD_009F",
+            "warning_code": "UNMAPPED_CATEGORY",
+            "details": "contract_type 'Gold_Tier_Unmapped' mapped to UNCLASSIFIED"
+          }
+        ],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM05",
+            "row_number": 1,
+            "record_key": "AMC_DEMO_BAD_009D",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "Negative annual_fee_inr or entitled_pm_visits",
+            "severity": "ERROR",
+            "target_table": "ape_service.amc_contracts",
+            "diagnostic_payload": {
+              "amc_contract_id": "AMC_DEMO_BAD_009D"
+            }
+          },
+          {
+            "dataset_id": "PM05",
+            "row_number": 2,
+            "record_key": "AMC_DEMO_BAD_009E",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "Negative annual_fee_inr or entitled_pm_visits",
+            "severity": "ERROR",
+            "target_table": "ape_service.amc_contracts",
+            "diagnostic_payload": {
+              "amc_contract_id": "AMC_DEMO_BAD_009E"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-009B"
+      },
+      {
+        "batch_id": "BATCH_20261209_933",
+        "dataset_id": "PM06",
+        "gate_outcome": "PASS_ZERO_PII",
+        "governance_mode": "INDEPENDENT_DEMO",
+        "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_933\\PM06_BATCH_20261209_933_ebcaeba4.csv",
+        "archived_sha256": "ebcaeba459ead93143d7a96c63c91b880037372d1dcc9362081a47a4b6dfae56",
+        "archive_verified": true,
+        "duplicate_archive_detected": false,
+        "total_rows_read": 4,
+        "rows_accepted_to_core": 1,
+        "inserted_count": 1,
+        "updated_count": 0,
+        "unchanged_idempotent_count": 0,
+        "rows_quarantined": 3,
+        "mass_balance_delta": 0,
+        "batch_status": "DRY_RUN_PASS",
+        "staging_batch_status": "DRY_RUN_PASS",
+        "skipped_idempotent": false,
+        "core_tables_populated": {},
+        "warnings": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 4,
+            "record_key": "TKT_DEMO_BAD_009J",
+            "warning_code": "UNMAPPED_CATEGORY",
+            "details": "ticket_type 'Audit_Call_Unmapped' mapped to UNCLASSIFIED"
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 4,
+            "record_key": "TKT_DEMO_BAD_009J",
+            "warning_code": "UNMAPPED_CATEGORY",
+            "details": "failure_mode 'Chiller_Unmapped' mapped to UNCLASSIFIED"
+          }
+        ],
+        "amc_overlap_units": [],
+        "quarantine_records": [
+          {
+            "dataset_id": "PM06",
+            "row_number": 1,
+            "record_key": "TKT_DEMO_BAD_009G",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "Negative downtime_hours or ticket cost",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_009G"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 2,
+            "record_key": "TKT_DEMO_BAD_009H",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "Non-numeric downtime_hours or ticket cost",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_009H"
+            }
+          },
+          {
+            "dataset_id": "PM06",
+            "row_number": 3,
+            "record_key": "TKT_DEMO_BAD_009I",
+            "quarantine_reason": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_code": "INVALID_NUMERIC_OR_CATEGORY",
+            "violation_details": "Negative downtime_hours or ticket cost",
+            "severity": "ERROR",
+            "target_table": "ape_service.service_tickets",
+            "diagnostic_payload": {
+              "ticket_id": "TKT_DEMO_BAD_009I"
+            }
+          }
+        ],
+        "defect_id": "DEMO-DEF-009C"
+      }
+    ],
+    "staging_quarantine_summary": [
+      {
+        "source_dataset_id": "PM01",
+        "target_table": "ape_service.equipment_master",
+        "rule_id": "DATE_CHRONOLOGY_ERROR",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 4
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "INVALID_NUMERIC_OR_CATEGORY",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 3
+      },
+      {
+        "source_dataset_id": "PM01",
+        "target_table": "ape_service.equipment_master",
+        "rule_id": "CF08_CASE_FOLDED_PK_COLLISION",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM01",
+        "target_table": "ape_service.equipment_master",
+        "rule_id": "FK_ORPHAN",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM01",
+        "target_table": "ape_service.equipment_master",
+        "rule_id": "INVALID_NUMERIC_OR_CATEGORY",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM05",
+        "target_table": "ape_service.amc_contracts",
+        "rule_id": "INVALID_NUMERIC_OR_CATEGORY",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "CF08_CASE_FOLDED_PK_COLLISION",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "DATE_CHRONOLOGY_ERROR",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "FK_ORPHAN",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "ORPHAN_UNIT_ID_FK",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 2
+      },
+      {
+        "source_dataset_id": "PM01",
+        "target_table": "ape_service.equipment_master",
+        "rule_id": "ANON-01",
+        "severity": "PII_BLOCK",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM01",
+        "target_table": "ape_service.equipment_master",
+        "rule_id": "ANON-05",
+        "severity": "PII_BLOCK",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM05",
+        "target_table": "ape_service.amc_contracts",
+        "rule_id": "DATE_CHRONOLOGY_ERROR",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM05",
+        "target_table": "ape_service.amc_contracts",
+        "rule_id": "FK_ORPHAN",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM05",
+        "target_table": "ape_service.amc_contracts",
+        "rule_id": "ORPHAN_UNIT_ID_FK",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "ANON-04",
+        "severity": "PII_BLOCK",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "MISSING_MANDATORY_FIELD",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "MISSING_PRIMARY_KEY",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      },
+      {
+        "source_dataset_id": "PM06",
+        "target_table": "ape_service.service_tickets",
+        "rule_id": "SELF_PARENT_TICKET",
+        "severity": "ERROR",
+        "resolution_status": "OPEN",
+        "quarantine_row_count": 1
+      }
+    ]
+  }
+}

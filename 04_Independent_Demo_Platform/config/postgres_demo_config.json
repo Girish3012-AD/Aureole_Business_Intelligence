@@ -1,0 +1,38 @@
+{
+  "environment_name": "AureoleBI_Track1_Independent_Demo_PG16",
+  "governance_mode": "INDEPENDENT_DEMO",
+  "real_company_data_permitted": false,
+  "real_mc01_to_mc06_status": "PENDING",
+  "real_scr_authorization_enabled": false,
+  "postgres_target": {
+    "container_name": "aureole_ape_demo_pg16",
+    "image": "postgres:16-alpine",
+    "expected_major_version": 16,
+    "host": "127.0.0.1",
+    "port": 55433,
+    "database": "aureole_ape_dev",
+    "admin_user": "aureole_ape_admin",
+    "password_env_var": "APE_PG_DEMO_PW",
+    "roles": {
+      "ddl_owner": "ape_ddl_owner",
+      "etl_writer": "ape_etl_writer",
+      "bi_reader": "ape_bi_reader"
+    }
+  },
+  "baseline_ddl_sequence": [
+    "03_Database_Architecture/SQL/Database_Schema.sql",
+    "03_Database_Architecture/SQL/02_Staging_and_RBAC_Extensions.sql"
+  ],
+  "core_load_order": [
+    "PM04",
+    "PM01",
+    "PM05",
+    "PM06"
+  ],
+  "optional_demo_extension_order": [
+    "PM11",
+    "PM12"
+  ],
+  "kpi_contracts_source": "03_Database_Architecture/SQL/03_PreValidation_KPI_Reconciliation_Contracts.sql",
+  "kpi_registry_source": "03_Database_Architecture/Documentation/Batch4_Slice4_KPI_Spec_Registry.json"
+}

@@ -1,0 +1,17 @@
+{
+  "batch_id": "BATCH_20261209_912",
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM01",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "CSV",
+  "file_relpath": "02_Adversarial_Datasets/PM01_BATCH_20261209_912_5696feed.csv",
+  "file_size_bytes": 576,
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "original_filename": "PM01_BATCH_20261209_912_5696feed.csv",
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_912/PM01_BATCH_20261209_912_5696feed.csv",
+  "received_date": "2026-12-09",
+  "sha256_checksum": "5696feed024bf235b4f7e0440f1e9e254941500b077302c7e18249d00afed1a5",
+  "source_system_tag": "DEMO_SYNTH_ADV_TEST",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

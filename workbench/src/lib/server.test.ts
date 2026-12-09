@@ -99,6 +99,45 @@ test('workbench Express endpoints serve repository artifacts and enforce guardra
     assert.equal(readinessJson.tasks.length, 25);
     assert.equal(readinessJson.testSuites.length, 9);
     assert.equal(readinessJson.deliverables.length, 11);
+
+    const demoRes = await fetch(`${base}/api/demo-collection`);
+    assert.equal(demoRes.status, 200);
+    const demoJson = (await demoRes.json()) as {
+      summary: {
+        classification: string;
+        real_company_data_used: boolean;
+        datasets: unknown[];
+      };
+      verification: {
+        all_passed: boolean;
+        checksum_total: number;
+        adversarial_passed: number;
+      };
+      defects: unknown[];
+      documents: unknown[];
+      phase_c_etl?: {
+        identical_rerun_verified: boolean;
+        management_approved_kpis: number;
+        scr_authorization_enabled: boolean;
+        pg_table_counts: Record<string, number>;
+        kpi_reconciliation: { total_checks: number; passed_checks: number; failed_checks: number };
+      } | null;
+    };
+    assert.equal(demoJson.summary.classification, 'SYNTHETIC_INDEPENDENT_DEMO');
+    assert.equal(demoJson.summary.real_company_data_used, false);
+    assert.equal(demoJson.summary.datasets.length, 6);
+    assert.equal(demoJson.verification.all_passed, true);
+    assert.equal(demoJson.verification.checksum_total, 70);
+    assert.equal(demoJson.verification.adversarial_passed, 22);
+    assert.equal(demoJson.defects.length, 22);
+    assert.equal(demoJson.documents.length, 11);
+    assert.ok(demoJson.phase_c_etl);
+    assert.equal(demoJson.phase_c_etl.identical_rerun_verified, true);
+    assert.equal(demoJson.phase_c_etl.management_approved_kpis, 0);
+    assert.equal(demoJson.phase_c_etl.scr_authorization_enabled, false);
+    assert.equal(demoJson.phase_c_etl.pg_table_counts['ape_service.equipment_master'], 120);
+    assert.equal(demoJson.phase_c_etl.kpi_reconciliation.passed_checks, 50);
+    assert.equal(demoJson.phase_c_etl.kpi_reconciliation.failed_checks, 0);
   } finally {
     await new Promise<void>((resolve, reject) => server.close((err) => (err ? reject(err) : resolve())));
     if (prevEnv === undefined) {

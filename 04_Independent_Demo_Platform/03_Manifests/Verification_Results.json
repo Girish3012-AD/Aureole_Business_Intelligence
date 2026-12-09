@@ -1,0 +1,425 @@
+{
+  "verified_at_utc": "2026-12-09T00:00:00Z",
+  "checksum_total": 70,
+  "checksum_failures": [],
+  "clean_bundles_total": 18,
+  "clean_bundles_passed": 18,
+  "isolation_checks_total": 5,
+  "isolation_checks_passed": 5,
+  "integrity_checks_total": 10,
+  "integrity_checks_passed": 10,
+  "adversarial_total": 22,
+  "adversarial_passed": 22,
+  "clean_gate_results": [
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_101",
+      "file_format": "TXT",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_102",
+      "file_format": "PDF",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_103",
+      "file_format": "TXT",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_104",
+      "file_format": "PDF",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_105",
+      "file_format": "TXT",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_106",
+      "file_format": "PDF",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_107",
+      "file_format": "CSV",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM04",
+      "batch_id": "BATCH_20261209_108",
+      "file_format": "XLSX",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM01",
+      "batch_id": "BATCH_20261209_001",
+      "file_format": "CSV",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM01",
+      "batch_id": "BATCH_20261209_002",
+      "file_format": "XLSX",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM05",
+      "batch_id": "BATCH_20261209_003",
+      "file_format": "CSV",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM05",
+      "batch_id": "BATCH_20261209_004",
+      "file_format": "XLSX",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM06",
+      "batch_id": "BATCH_20261209_005",
+      "file_format": "CSV",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM06",
+      "batch_id": "BATCH_20261209_006",
+      "file_format": "XLSX",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM11",
+      "batch_id": "BATCH_20261209_007",
+      "file_format": "CSV",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM11",
+      "batch_id": "BATCH_20261209_008",
+      "file_format": "XLSX",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM12",
+      "batch_id": "BATCH_20261209_009",
+      "file_format": "CSV",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    },
+    {
+      "dataset_id": "PM12",
+      "batch_id": "BATCH_20261209_010",
+      "file_format": "XLSX",
+      "exit_code": 0,
+      "outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "passed": true
+    }
+  ],
+  "isolation_checks": [
+    {
+      "check": "STAGE3B_AUTHORIZED_rejects_demo_root_and_demo_PM01",
+      "exit_code": 3,
+      "passed": true
+    },
+    {
+      "check": "SYNTHETIC_FIXTURE_ONLY_rejects_demo_PM01",
+      "exit_code": 3,
+      "passed": true
+    },
+    {
+      "check": "STAGE3B_AUTHORIZED_rejects_demo_PM11",
+      "exit_code": 3,
+      "passed": true
+    },
+    {
+      "check": "STAGE3B_AUTHORIZED_rejects_demo_PM12",
+      "exit_code": 3,
+      "passed": true
+    },
+    {
+      "check": "SCR_AUTHORIZATION_ENABLED_remains_False",
+      "value": false,
+      "passed": true
+    }
+  ],
+  "integrity_checks": [
+    {
+      "check": "PM01_40_customers",
+      "passed": true
+    },
+    {
+      "check": "PM01_120_equipment_accepted_0_quarantined",
+      "passed": true
+    },
+    {
+      "check": "PM01_4_equipment_families",
+      "passed": true
+    },
+    {
+      "check": "PM04_6_policies_12_18_24m",
+      "passed": true
+    },
+    {
+      "check": "PM05_64_amc_accepted_0_quarantined",
+      "passed": true
+    },
+    {
+      "check": "PM05_all_4_statuses_and_2_overlaps",
+      "passed": true
+    },
+    {
+      "check": "PM06_180_tickets_accepted_0_quarantined",
+      "passed": true
+    },
+    {
+      "check": "PM06_all_4_ticket_types",
+      "passed": true
+    },
+    {
+      "check": "PM11_210_assignments_15_engineers",
+      "passed": true
+    },
+    {
+      "check": "PM12_95_usage_18_skus",
+      "passed": true
+    }
+  ],
+  "adversarial_results": [
+    {
+      "defect_id": "DEMO-DEF-001",
+      "dataset_id": "PM01",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_DUPLICATE_KEY (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['CF08_CASE_FOLDED_PK_COLLISION']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-002",
+      "dataset_id": "PM06",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_DUPLICATE_KEY (2 duplicate rows, 1 accepted)",
+      "actual_outcome": "quarantined=2, codes=['CF08_CASE_FOLDED_PK_COLLISION']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-003",
+      "dataset_id": "PM01",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_FK_ORPHAN (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['FK_ORPHAN']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-004",
+      "dataset_id": "PM05",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_FK_ORPHAN (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['FK_ORPHAN']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-005",
+      "dataset_id": "PM06",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_FK_ORPHAN (4 rows)",
+      "actual_outcome": "quarantined=4, codes=['FK_ORPHAN']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-006A",
+      "dataset_id": "PM11",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_FK_ORPHAN (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['FK_ORPHAN']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-006B",
+      "dataset_id": "PM12",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_FK_ORPHAN (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['FK_ORPHAN']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-007A",
+      "dataset_id": "PM01",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_MISSING_MANDATORY (4 rows)",
+      "actual_outcome": "quarantined=4, codes=['MISSING_MANDATORY_FIELD']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-007B",
+      "dataset_id": "PM06",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_MISSING_MANDATORY (3 rows)",
+      "actual_outcome": "quarantined=3, codes=['FK_ORPHAN', 'MISSING_MANDATORY_FIELD']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-008A",
+      "dataset_id": "PM01",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_DATE_CHECK (4 rows)",
+      "actual_outcome": "quarantined=4, codes=['DATE_CHRONOLOGY_ERROR']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-008B",
+      "dataset_id": "PM05",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_DATE_CHECK (1 row)",
+      "actual_outcome": "quarantined=1, codes=['DATE_CHRONOLOGY_ERROR']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-008C",
+      "dataset_id": "PM06",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_DATE_CHECK (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['DATE_CHRONOLOGY_ERROR']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-008D",
+      "dataset_id": "PM11",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_DATE_CHECK (2 rows)",
+      "actual_outcome": "quarantined=2, codes=['DATE_CHRONOLOGY_ERROR']",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-009A",
+      "dataset_id": "PM01",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_NUMERIC_AND_CATEGORY (2 quarantined, 1 unmapped category)",
+      "actual_outcome": "quarantined=2, warnings=1",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-009B",
+      "dataset_id": "PM05",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_NUMERIC_AND_CATEGORY (2 quarantined, 1 unmapped category)",
+      "actual_outcome": "quarantined=2, warnings=1",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-009C",
+      "dataset_id": "PM06",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_NUMERIC_AND_CATEGORY (3 quarantined, 1 unmapped category)",
+      "actual_outcome": "quarantined=3, warnings=2",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-009D",
+      "dataset_id": "PM12",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "QUARANTINED_NUMERIC_AND_CATEGORY (2 rows)",
+      "actual_outcome": "quarantined=2, warnings=0",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-010",
+      "dataset_id": "PM05",
+      "expected_layer": "COLLECTION_SCHEMA_VALIDATOR",
+      "expected_outcome": "WARNING_AMC_OVERLAP_DETECTED (1 unit overlap)",
+      "actual_outcome": "OVERLAP_UNITS=1",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-011",
+      "dataset_id": "PM06",
+      "expected_layer": "GATEKEEPER_PII",
+      "expected_outcome": "FAIL_PII_REJECTED",
+      "actual_outcome": "FAIL_PII_REJECTED",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-012",
+      "dataset_id": "PM01",
+      "expected_layer": "GATEKEEPER_PII",
+      "expected_outcome": "FAIL_PII_REJECTED",
+      "actual_outcome": "FAIL_PII_REJECTED",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-013",
+      "dataset_id": "PM01",
+      "expected_layer": "GATEKEEPER_RECEIPT",
+      "expected_outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+      "actual_outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+      "passed": true
+    },
+    {
+      "defect_id": "DEMO-DEF-014",
+      "dataset_id": "PM01",
+      "expected_layer": "GATEKEEPER_RECEIPT",
+      "expected_outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+      "actual_outcome": "REJECTED_CONTRACT_OR_RECEIPT",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

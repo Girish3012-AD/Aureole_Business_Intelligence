@@ -1,0 +1,218 @@
+{
+  "database_environment": {
+    "pg_version": "PostgreSQL 16.14 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+    "server_version_num": 160014,
+    "pg_current_date": "2026-12-09",
+    "baseline_hashes_verified": [
+      "03_Database_Architecture/SQL/02_Staging_and_RBAC_Extensions.sql",
+      "03_Database_Architecture/SQL/Database_Schema.sql"
+    ],
+    "identical_rerun_verified": true
+  },
+  "core_batches": [
+    {
+      "batch_id": "BATCH_20261209_107",
+      "dataset_id": "PM04",
+      "gate_outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_107\\PM04_BATCH_20261209_107_563ece19.csv",
+      "archived_sha256": "563ece19244fd2e22664bfef4630d98a442ad2e82a8abde3a7d061bf83219321",
+      "archive_verified": true,
+      "duplicate_archive_detected": false,
+      "total_rows_read": 6,
+      "rows_accepted_to_core": 6,
+      "inserted_count": 6,
+      "updated_count": 0,
+      "unchanged_idempotent_count": 0,
+      "rows_quarantined": 0,
+      "mass_balance_delta": 0,
+      "batch_status": "COMPLETED",
+      "staging_batch_status": "COMMITTED",
+      "skipped_idempotent": false,
+      "core_tables_populated": {
+        "warranty_reference": 6
+      },
+      "warnings": [],
+      "amc_overlap_units": [],
+      "quarantine_records": []
+    },
+    {
+      "batch_id": "BATCH_20261209_001",
+      "dataset_id": "PM01",
+      "gate_outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_001\\PM01_BATCH_20261209_001_ce751fc5.csv",
+      "archived_sha256": "ce751fc5f3b41bbcce84e6a08941ec49e4d7ba3b9395b8e4b6bffd7a6ac05473",
+      "archive_verified": true,
+      "duplicate_archive_detected": false,
+      "total_rows_read": 120,
+      "rows_accepted_to_core": 120,
+      "inserted_count": 120,
+      "updated_count": 0,
+      "unchanged_idempotent_count": 0,
+      "rows_quarantined": 0,
+      "mass_balance_delta": 0,
+      "batch_status": "COMPLETED",
+      "staging_batch_status": "COMMITTED",
+      "skipped_idempotent": false,
+      "core_tables_populated": {
+        "customer_reference": 0,
+        "equipment_master": 120
+      },
+      "warnings": [],
+      "amc_overlap_units": [],
+      "quarantine_records": []
+    },
+    {
+      "batch_id": "BATCH_20261209_003",
+      "dataset_id": "PM05",
+      "gate_outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_003\\PM05_BATCH_20261209_003_0c274c4f.csv",
+      "archived_sha256": "0c274c4f539394c5b5422fc169a3e8771780b32e744efdb4516e98b0950b28b5",
+      "archive_verified": true,
+      "duplicate_archive_detected": false,
+      "total_rows_read": 64,
+      "rows_accepted_to_core": 64,
+      "inserted_count": 64,
+      "updated_count": 0,
+      "unchanged_idempotent_count": 0,
+      "rows_quarantined": 0,
+      "mass_balance_delta": 0,
+      "batch_status": "COMPLETED",
+      "staging_batch_status": "COMMITTED",
+      "skipped_idempotent": false,
+      "core_tables_populated": {
+        "amc_contracts": 64
+      },
+      "warnings": [
+        {
+          "dataset_id": "PM05",
+          "row_number": 0,
+          "record_key": "EQ_DEMO_0001",
+          "warning_code": "VR-AMC-04",
+          "details": "Concurrent active AMC contracts detected on unit 'EQ_DEMO_0001': ['AMC_DEMO_0001', 'AMC_DEMO_0061']"
+        },
+        {
+          "dataset_id": "PM05",
+          "row_number": 0,
+          "record_key": "EQ_DEMO_0002",
+          "warning_code": "VR-AMC-04",
+          "details": "Concurrent active AMC contracts detected on unit 'EQ_DEMO_0002': ['AMC_DEMO_0002', 'AMC_DEMO_0062']"
+        }
+      ],
+      "amc_overlap_units": [
+        "EQ_DEMO_0001",
+        "EQ_DEMO_0002"
+      ],
+      "quarantine_records": []
+    },
+    {
+      "batch_id": "BATCH_20261209_005",
+      "dataset_id": "PM06",
+      "gate_outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_005\\PM06_BATCH_20261209_005_df24359c.csv",
+      "archived_sha256": "df24359cb8472714a3adece07156241dddf7bd98992ffc70733c6398a833fd37",
+      "archive_verified": true,
+      "duplicate_archive_detected": false,
+      "total_rows_read": 180,
+      "rows_accepted_to_core": 180,
+      "inserted_count": 180,
+      "updated_count": 0,
+      "unchanged_idempotent_count": 0,
+      "rows_quarantined": 0,
+      "mass_balance_delta": 0,
+      "batch_status": "COMPLETED",
+      "staging_batch_status": "COMMITTED",
+      "skipped_idempotent": false,
+      "core_tables_populated": {
+        "service_tickets": 180
+      },
+      "warnings": [],
+      "amc_overlap_units": [],
+      "quarantine_records": []
+    }
+  ],
+  "optional_demo_batches": [
+    {
+      "batch_id": "BATCH_20261209_007",
+      "dataset_id": "PM11",
+      "gate_outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_007\\PM11_BATCH_20261209_007_9379d282.csv",
+      "archived_sha256": "9379d282f92511c0e17956fe53c464b94287a8435abf4011a8336b2a250c1764",
+      "archive_verified": true,
+      "duplicate_archive_detected": false,
+      "total_rows_read": 210,
+      "rows_accepted_to_core": 210,
+      "inserted_count": 210,
+      "updated_count": 0,
+      "unchanged_idempotent_count": 0,
+      "rows_quarantined": 0,
+      "mass_balance_delta": 0,
+      "batch_status": "COMPLETED",
+      "staging_batch_status": "COMMITTED",
+      "skipped_idempotent": false,
+      "core_tables_populated": {
+        "service_assignments": 210
+      },
+      "warnings": [],
+      "amc_overlap_units": [],
+      "quarantine_records": []
+    },
+    {
+      "batch_id": "BATCH_20261209_009",
+      "dataset_id": "PM12",
+      "gate_outcome": "PASS_ZERO_PII",
+      "governance_mode": "INDEPENDENT_DEMO",
+      "archived_raw_path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\ape_phase_c_96bxocan\\immutable_archive\\demo\\raw\\BATCH_20261209_009\\PM12_BATCH_20261209_009_85ce51a8.csv",
+      "archived_sha256": "85ce51a81917a8a761644e02a8e4e3b935cb665a60abae1a806b57be2abcab42",
+      "archive_verified": true,
+      "duplicate_archive_detected": false,
+      "total_rows_read": 95,
+      "rows_accepted_to_core": 95,
+      "inserted_count": 95,
+      "updated_count": 0,
+      "unchanged_idempotent_count": 0,
+      "rows_quarantined": 0,
+      "mass_balance_delta": 0,
+      "batch_status": "COMPLETED",
+      "staging_batch_status": "COMMITTED",
+      "skipped_idempotent": false,
+      "core_tables_populated": {
+        "spare_parts_usage": 95
+      },
+      "warnings": [],
+      "amc_overlap_units": [],
+      "quarantine_records": []
+    }
+  ],
+  "rollback_drill": {
+    "status": "ROLLBACK_COMPLETED",
+    "batch_id": "BATCH_20261209_201",
+    "rolled_back_batches": 1,
+    "affected_core_rows": 1,
+    "pg_status": "ROLLED_BACK",
+    "reason": "Phase C incident rollback drill after reverting EQ_DEMO_0003",
+    "rolled_back_at_utc": "2026-12-09T07:58:08Z"
+  },
+  "pg_table_counts": {
+    "ape_service.warranty_reference": 6,
+    "ape_service.customer_reference": 40,
+    "ape_service.equipment_master": 120,
+    "ape_service.amc_contracts": 64,
+    "ape_service.service_tickets": 180,
+    "ape_service.engineer_reference": 15,
+    "ape_service.service_assignments": 210,
+    "ape_service.spare_parts_master": 18,
+    "ape_service.spare_parts_usage": 95,
+    "staging.ingestion_batch_log": 24,
+    "staging.dq_quarantine": 32
+  },
+  "rbac_bi_reader_denials": {
+    "ape_service.service_tickets": true,
+    "ape_service.amc_contracts": true,
+    "staging.ingestion_batch_log": true
+  }
+}

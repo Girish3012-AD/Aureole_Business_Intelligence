@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_007",
+  "column_count": 14,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM11",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "CSV",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM11/PM11_BATCH_20261209_007_9379d282.csv",
+  "file_size_bytes": 37564,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "210 synthetic engineer assignment/visit records across 15 engineers (INDEPENDENT_DEMO isolated from real SCR)",
+  "original_filename": "PM11_BATCH_20261209_007_9379d282.csv",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_007/PM11_BATCH_20261209_007_9379d282.csv",
+  "received_date": "2026-12-09",
+  "row_count": 210,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "9379d282f92511c0e17956fe53c464b94287a8435abf4011a8336b2a250c1764",
+  "source_system_tag": "DEMO_SYNTH_FIELD_OPS",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

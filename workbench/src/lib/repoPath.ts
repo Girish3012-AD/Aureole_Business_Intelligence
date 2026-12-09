@@ -5,6 +5,7 @@ export const ALLOWED_READ_PREFIXES = [
   '00_Project_Management/Production_Readiness/',
   '00_Project_Management/Business_Acceptance/',
   '03_Database_Architecture/',
+  '04_Independent_Demo_Platform/',
   'AureoleBI_Synthetic_Stage3B_DryRun/',
   'scripts/ingestion/fixtures/',
   'AureoleBI_Project_Handover/',

@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_106",
+  "column_count": 1,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM04",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "PDF",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM04/PM04_BATCH_20261209_106_f88055a4.pdf",
+  "file_size_bytes": 763,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "SYNTHETIC fictional PM04 warranty policy (24m) for Lab Autoclave Benchtop",
+  "original_filename": "PM04_BATCH_20261209_106_f88055a4.pdf",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_106/PM04_BATCH_20261209_106_f88055a4.pdf",
+  "received_date": "2026-12-09",
+  "row_count": 8,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "f88055a4f52cf8b76bebba48e653bf9b5b4488dd9a034dc65a0f11ec17f76e21",
+  "source_system_tag": "DEMO_SYNTH_POLICY_DOC",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}

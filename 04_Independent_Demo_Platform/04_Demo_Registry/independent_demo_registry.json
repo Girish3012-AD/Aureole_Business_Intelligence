@@ -1,0 +1,51 @@
+{
+  "registry_mode": "INDEPENDENT_DEMO",
+  "registry_version": "1.0",
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "real_company_data_permitted": false,
+  "real_mc01_to_mc06_status": "PENDING",
+  "real_scr_authorization_enabled": false,
+  "governance_note": "Authorizes SYNTHETIC demo datasets ONLY under INDEPENDENT_DEMO mode. Real APE extracts and real MC-01..MC-06 / SCR approvals remain strictly PENDING.",
+  "demo_authorizations": [
+    {
+      "demo_auth_ref": "DEMO-AUTH-20261209-001",
+      "status": "DEMO_APPROVED",
+      "synthetic_only": true,
+      "real_company_data_permitted": false,
+      "target_entity_code": "APE",
+      "allowed_datasets": [
+        "PM01",
+        "PM04",
+        "PM05",
+        "PM06",
+        "PM11",
+        "PM12"
+      ],
+      "demo_optional_datasets_enabled": true,
+      "isolated_from_real_scr": true,
+      "allowed_batches": [
+        "BATCH_20261209_001",
+        "BATCH_20261209_002",
+        "BATCH_20261209_003",
+        "BATCH_20261209_004",
+        "BATCH_20261209_005",
+        "BATCH_20261209_006",
+        "BATCH_20261209_007",
+        "BATCH_20261209_008",
+        "BATCH_20261209_009",
+        "BATCH_20261209_010",
+        "BATCH_20261209_101",
+        "BATCH_20261209_102",
+        "BATCH_20261209_103",
+        "BATCH_20261209_104",
+        "BATCH_20261209_105",
+        "BATCH_20261209_106",
+        "BATCH_20261209_107",
+        "BATCH_20261209_108",
+        "BATCH_20261209_911",
+        "BATCH_20261209_912"
+      ],
+      "issued_at_utc": "2026-12-09T00:00:00Z"
+    }
+  ]
+}

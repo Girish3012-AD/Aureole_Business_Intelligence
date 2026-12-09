@@ -1,0 +1,23 @@
+{
+  "batch_id": "BATCH_20261209_001",
+  "column_count": 22,
+  "data_classification": "SYNTHETIC_INDEPENDENT_DEMO",
+  "dataset_id": "PM01",
+  "demo_auth_ref": "DEMO-AUTH-20261209-001",
+  "file_format": "CSV",
+  "file_relpath": "01_Synthetic_Source_Datasets/PM01/PM01_BATCH_20261209_001_ce751fc5.csv",
+  "file_size_bytes": 27662,
+  "generated_at_utc": "2026-12-09T00:00:00Z",
+  "mc06_release_ref": "DEMO-NO-MC06",
+  "notes": "120 synthetic equipment records across 40 synthetic customers and 4 families (CSV UTF-8 BOM)",
+  "original_filename": "PM01_BATCH_20261209_001_ce751fc5.csv",
+  "random_seed": 20261209,
+  "raw_storage_relpath": "demo/raw/BATCH_20261209_001/PM01_BATCH_20261209_001_ce751fc5.csv",
+  "received_date": "2026-12-09",
+  "row_count": 120,
+  "schema_version": "ape_service_v2.0_demo_collection_v1.0",
+  "sha256_checksum": "ce751fc5f3b41bbcce84e6a08941ec49e4d7ba3b9395b8e4b6bffd7a6ac05473",
+  "source_system_tag": "DEMO_SYNTH_ERP_EQUIP",
+  "synthetic_label": "SYNTHETIC",
+  "target_entity_code": "APE"
+}
