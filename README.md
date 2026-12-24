@@ -42,3 +42,6 @@ An isolated synthetic engineering sandbox (`aureole_synth`, `29` tables, `14,861
 
 
 <img width="1886" height="957" alt="Screenshot 2026-12-14 222938" src="https://github.com/user-attachments/assets/efa68726-74fd-41bb-8f04-8ff170cc8614" />
+<img width="1902" height="960" alt="Screenshot 2026-12-14 223006" src="https://github.com/user-attachments/assets/e6d5c551-9b24-4f07-b883-c5d46f900d08" />
+<img width="1866" height="967" alt="Screenshot 2026-12-14 222952" src="https://github.com/user-attachments/assets/b832960b-dff6-46cc-9a17-dbd4f583f694" />
+
