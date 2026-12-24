@@ -38,3 +38,8 @@ An isolated synthetic engineering sandbox (`aureole_synth`, `29` tables, `14,861
 2. **Pre-Validation KPI & BI Guard (`DEC-023` / `DEC-024`):** Batch 4 Slice 4 delivered proposed technical specifications only — **`0/9` KPIs are management-approved** (`7` `PROPOSED — TECHNICAL SPEC ONLY`, `REQ-KPI-03` [`MTBF`] = `BLOCKED — PENDING DEFINITION` with zero SQL, and `REQ-KPI-09` = `CONDITIONAL TIER 2` disabled pending `PM12` & `SCR`), and Stage 5 dashboards remain `NOT STARTED`.
 3. **Strict Track Isolation (`DEC-016`):** Never merge `AureoleBI_Project_Handover/` synthetic data or its 29-table `aureole_synth` schema into Track 1 (`ape_service`), and never cite illustrative sandbox ROI figures as Aureole estimates.
 4. **Entity Isolation (`CP-04`) & Mandatory Anonymisation (`CP-02`):** Keep APE isolated in `ape_service`; enforce surrogate keys (`CUST_*`, `ENG_*`) and preserve `SMAP-123` & `SMAP-125` permanently retired without reuse.
+
+
+<img width="1886" height="957" alt="Screenshot 2026-12-14 222938" src="https://github.com/user-attachments/assets/62ffb3b8-5882-46e7-a0e6-aaff6ef3583e" />
+<img width="1886" height="957" alt="Screenshot 2026-12-14 222938" src="https://github.com/user-attachments/assets/ec38defb-4aab-4880-892a-2cac36b6c05d" />
+<img width="1886" height="957" alt="Screenshot 2026-12-14 222938" src="https://github.com/user-attachments/assets/efa68726-74fd-41bb-8f04-8ff170cc8614" />
